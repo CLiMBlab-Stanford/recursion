@@ -1,0 +1,289 @@
+model,Condition,Preamble,accuracy
+Gemini 3 (Flash),"animate- 
+ animate",The lawyer who the juror who,1
+Gemini 3 (Flash),"animate- 
+ animate",The priest who the telemarketer who,0.6666666666666666
+Gemini 3 (Flash),"animate- 
+ animate",The reporter who the professor who,1
+Gemini 3 (Flash),"animate- 
+ animate",The soldier who the student who,1
+Gemini 3 (Flash),"animate- 
+ animate",The waiter who the customer who,0.6666666666666666
+Gemini 3 (Flash),"animate- 
+ animate",The window-washer who the teacher who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The ballad which the singer who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The dollar which the biochemist who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The manuscript which the student who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The map which the weatherman who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The pen which the orthodontist who,1
+Gemini 3 (Flash),"inanimate- 
+ animate",The trap which the soldier who,1
+Gemini 3 (Flash),"object 
+ RC",The bowler who the,1
+Gemini 3 (Flash),"object 
+ RC",The farmer who the,1
+Gemini 3 (Flash),"object 
+ RC",The nurse who the,1
+Gemini 3 (Flash),"object 
+ RC",The paralegal who the,1
+Gemini 3 (Flash),"object 
+ RC",The sociologist who the,1
+Gemini 3 (Flash),"object 
+ RC",The veterinarian who the,1
+Gemini 3 (Flash),"subject 
+ RC",The biochemist who,1
+Gemini 3 (Flash),"subject 
+ RC",The fencer who,1
+Gemini 3 (Flash),"subject 
+ RC",The jockey who,1
+Gemini 3 (Flash),"subject 
+ RC",The ranger who,1
+Gemini 3 (Flash),"subject 
+ RC",The umpire who,1
+Gemini 3 (Flash),"subject 
+ RC",The voter who,1
+Gemma 3 (27B),"animate- 
+ animate",The lawyer who the juror who,0
+Gemma 3 (27B),"animate- 
+ animate",The priest who the telemarketer who,0.3333333333333333
+Gemma 3 (27B),"animate- 
+ animate",The reporter who the professor who,0
+Gemma 3 (27B),"animate- 
+ animate",The soldier who the student who,0
+Gemma 3 (27B),"animate- 
+ animate",The waiter who the customer who,0
+Gemma 3 (27B),"animate- 
+ animate",The window-washer who the teacher who,0
+Gemma 3 (27B),"inanimate- 
+ animate",The ballad which the singer who,0
+Gemma 3 (27B),"inanimate- 
+ animate",The dollar which the biochemist who,1
+Gemma 3 (27B),"inanimate- 
+ animate",The manuscript which the student who,1
+Gemma 3 (27B),"inanimate- 
+ animate",The map which the weatherman who,0
+Gemma 3 (27B),"inanimate- 
+ animate",The pen which the orthodontist who,1
+Gemma 3 (27B),"inanimate- 
+ animate",The trap which the soldier who,1
+Gemma 3 (27B),"object 
+ RC",The bowler who the,1
+Gemma 3 (27B),"object 
+ RC",The farmer who the,1
+Gemma 3 (27B),"object 
+ RC",The nurse who the,1
+Gemma 3 (27B),"object 
+ RC",The paralegal who the,1
+Gemma 3 (27B),"object 
+ RC",The sociologist who the,1
+Gemma 3 (27B),"object 
+ RC",The veterinarian who the,1
+Gemma 3 (27B),"subject 
+ RC",The biochemist who,1
+Gemma 3 (27B),"subject 
+ RC",The fencer who,1
+Gemma 3 (27B),"subject 
+ RC",The jockey who,0
+Gemma 3 (27B),"subject 
+ RC",The ranger who,1
+Gemma 3 (27B),"subject 
+ RC",The umpire who,1
+Gemma 3 (27B),"subject 
+ RC",The voter who,1
+GPT 5,"animate- 
+ animate",The lawyer who the juror who,0.6666666666666666
+GPT 5,"animate- 
+ animate",The priest who the telemarketer who,1
+GPT 5,"animate- 
+ animate",The reporter who the professor who,1
+GPT 5,"animate- 
+ animate",The soldier who the student who,0.6666666666666666
+GPT 5,"animate- 
+ animate",The waiter who the customer who,1
+GPT 5,"animate- 
+ animate",The window-washer who the teacher who,0.6666666666666666
+GPT 5,"inanimate- 
+ animate",The ballad which the singer who,1
+GPT 5,"inanimate- 
+ animate",The dollar which the biochemist who,0.3333333333333333
+GPT 5,"inanimate- 
+ animate",The manuscript which the student who,0.6666666666666666
+GPT 5,"inanimate- 
+ animate",The map which the weatherman who,0.6666666666666666
+GPT 5,"inanimate- 
+ animate",The pen which the orthodontist who,1
+GPT 5,"inanimate- 
+ animate",The trap which the soldier who,1
+GPT 5,"object 
+ RC",The bowler who the,1
+GPT 5,"object 
+ RC",The farmer who the,1
+GPT 5,"object 
+ RC",The nurse who the,1
+GPT 5,"object 
+ RC",The paralegal who the,0.6666666666666666
+GPT 5,"object 
+ RC",The sociologist who the,1
+GPT 5,"object 
+ RC",The veterinarian who the,1
+GPT 5,"subject 
+ RC",The biochemist who,0.6666666666666666
+GPT 5,"subject 
+ RC",The fencer who,1
+GPT 5,"subject 
+ RC",The jockey who,0.3333333333333333
+GPT 5,"subject 
+ RC",The ranger who,1
+GPT 5,"subject 
+ RC",The umpire who,1
+GPT 5,"subject 
+ RC",The voter who,1
+GPT OSS (20B),"animate- 
+ animate",The lawyer who the juror who,0.3333333333333333
+GPT OSS (20B),"animate- 
+ animate",The priest who the telemarketer who,0
+GPT OSS (20B),"animate- 
+ animate",The reporter who the professor who,0
+GPT OSS (20B),"animate- 
+ animate",The soldier who the student who,0
+GPT OSS (20B),"animate- 
+ animate",The waiter who the customer who,0
+GPT OSS (20B),"animate- 
+ animate",The window-washer who the teacher who,0
+GPT OSS (20B),"inanimate- 
+ animate",The ballad which the singer who,0.6666666666666666
+GPT OSS (20B),"inanimate- 
+ animate",The dollar which the biochemist who,0
+GPT OSS (20B),"inanimate- 
+ animate",The manuscript which the student who,0
+GPT OSS (20B),"inanimate- 
+ animate",The map which the weatherman who,0
+GPT OSS (20B),"inanimate- 
+ animate",The pen which the orthodontist who,0
+GPT OSS (20B),"inanimate- 
+ animate",The trap which the soldier who,0
+GPT OSS (20B),"object 
+ RC",The bowler who the,0
+GPT OSS (20B),"object 
+ RC",The farmer who the,1
+GPT OSS (20B),"object 
+ RC",The nurse who the,1
+GPT OSS (20B),"object 
+ RC",The paralegal who the,1
+GPT OSS (20B),"object 
+ RC",The sociologist who the,1
+GPT OSS (20B),"object 
+ RC",The veterinarian who the,1
+GPT OSS (20B),"subject 
+ RC",The biochemist who,1
+GPT OSS (20B),"subject 
+ RC",The fencer who,1
+GPT OSS (20B),"subject 
+ RC",The jockey who,1
+GPT OSS (20B),"subject 
+ RC",The ranger who,1
+GPT OSS (20B),"subject 
+ RC",The umpire who,1
+GPT OSS (20B),"subject 
+ RC",The voter who,1
+Qwen 3.5 (9B),"animate- 
+ animate",The lawyer who the juror who,0
+Qwen 3.5 (9B),"animate- 
+ animate",The priest who the telemarketer who,0
+Qwen 3.5 (9B),"animate- 
+ animate",The reporter who the professor who,0
+Qwen 3.5 (9B),"animate- 
+ animate",The soldier who the student who,0
+Qwen 3.5 (9B),"animate- 
+ animate",The waiter who the customer who,0
+Qwen 3.5 (9B),"animate- 
+ animate",The window-washer who the teacher who,0
+Qwen 3.5 (9B),"inanimate- 
+ animate",The ballad which the singer who,1
+Qwen 3.5 (9B),"inanimate- 
+ animate",The dollar which the biochemist who,1
+Qwen 3.5 (9B),"inanimate- 
+ animate",The manuscript which the student who,1
+Qwen 3.5 (9B),"inanimate- 
+ animate",The map which the weatherman who,1
+Qwen 3.5 (9B),"inanimate- 
+ animate",The pen which the orthodontist who,1
+Qwen 3.5 (9B),"inanimate- 
+ animate",The trap which the soldier who,1
+Qwen 3.5 (9B),"object 
+ RC",The bowler who the,1
+Qwen 3.5 (9B),"object 
+ RC",The farmer who the,0
+Qwen 3.5 (9B),"object 
+ RC",The nurse who the,1
+Qwen 3.5 (9B),"object 
+ RC",The paralegal who the,1
+Qwen 3.5 (9B),"object 
+ RC",The sociologist who the,1
+Qwen 3.5 (9B),"object 
+ RC",The veterinarian who the,1
+Qwen 3.5 (9B),"subject 
+ RC",The biochemist who,0
+Qwen 3.5 (9B),"subject 
+ RC",The fencer who,1
+Qwen 3.5 (9B),"subject 
+ RC",The jockey who,1
+Qwen 3.5 (9B),"subject 
+ RC",The ranger who,1
+Qwen 3.5 (9B),"subject 
+ RC",The umpire who,1
+Qwen 3.5 (9B),"subject 
+ RC",The voter who,1
+Human,"animate- 
+ animate",The lawyer who the juror who,0.1837270341207349
+Human,"animate- 
+ animate",The priest who the telemarketer who,0.1732283464566929
+Human,"animate- 
+ animate",The reporter who the professor who,0.23036649214659685
+Human,"animate- 
+ animate",The soldier who the student who,0.21693121693121692
+Human,"animate- 
+ animate",The waiter who the customer who,0.16052631578947368
+Human,"animate- 
+ animate",The window-washer who the teacher who,0.23218997361477572
+Human,"inanimate- 
+ animate",The ballad which the singer who,0.22691292875989447
+Human,"inanimate- 
+ animate",The dollar which the biochemist who,0.2388451443569554
+Human,"inanimate- 
+ animate",The manuscript which the student who,0.2650918635170604
+Human,"inanimate- 
+ animate",The map which the weatherman who,0.2650918635170604
+Human,"inanimate- 
+ animate",The pen which the orthodontist who,0.28421052631578947
+Human,"inanimate- 
+ animate",The trap which the soldier who,0.29133858267716534
+Human,"object 
+ RC",The bowler who the,0.8105263157894737
+Human,"object 
+ RC",The farmer who the,0.8188976377952756
+Human,"object 
+ RC",The nurse who the,0.8473684210526315
+Human,"object 
+ RC",The paralegal who the,0.8713910761154856
+Human,"object 
+ RC",The sociologist who the,0.8342105263157895
+Human,"object 
+ RC",The veterinarian who the,0.8451443569553806
+Human,"subject 
+ RC",The biochemist who,0.862796833773087
+Human,"subject 
+ RC",The fencer who,0.8848167539267016
+Human,"subject 
+ RC",The jockey who,0.8923884514435696
+Human,"subject 
+ RC",The ranger who,0.868421052631579
+Human,"subject 
+ RC",The umpire who,0.8766404199475065
+Human,"subject 
+ RC",The voter who,0.863517060367454

@@ -1,0 +1,18 @@
+Imagine that you are a creative writer and English linguist. Each word in this list describes a topic or a scene. Your job is to use this scene to create a string of connected sentences that center around the topic. Write sentences for each scene in this way: 
+
+    -  Each sentence should be a simple transitive sentence that is grammatical and makes sense.
+    -  Both the subject and the object should be noun phrases starting with "the", in the format of "the NP".
+    -  The singularity/plurality of subjects/objects should depend on what is more common in the scene.
+    -  The verb should be in present tense and there should just be one word. Do not use verb phrases.
+    -  The verb should grammatically agree with the subject in number feature.
+    -  The object of a sentence should be the subject of the next sentence.
+    -  There are no duplicated subjects across the sentences.
+    -  Write 11 simple transitive sentences for each scene.
+    -  Make sure the 11 transitive sentences are semantically coherent and plausible according to world knowledge.
+
+
+Here is 1 example:
+
+For the theme "marriage": The audience sees the couple. The couple hugs the parents. The parents kiss the bride. The bride loves the groom. The groom carries the wine. The wine pleases the visitors. The visitors like the hotel. The hotel hosts the wedding. The wedding attracts the relatives. The relatives greet the father. The father wipes the tears.
+
+NOW, write those sentences and store the 11-sentence string into a string, and store the result in a dictionary in json, with the following structure {"word":"sentence strings"}.

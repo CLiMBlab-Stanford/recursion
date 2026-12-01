@@ -1,0 +1,2881 @@
+Model,Condition,temperature,instruction,Preamble,accuracy
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,1
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0.6666666666666666
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,1
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0.6666666666666666
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0.6666666666666666
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,1
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,1
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0.3333333333333333
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+OLMo 2 (32B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+OLMo 2 (32B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,1
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.6666666666666666
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.3333333333333333
+OLMo 2 (32B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,1
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The bowler who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The farmer who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0
+OLMo 2 (32B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The nurse who the,1
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,1
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,1
+OLMo 2 (32B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,1
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The bowler who the,0.3333333333333333
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The farmer who the,0.3333333333333333
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The nurse who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The paralegal who the,0.3333333333333333
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The sociologist who the,0
+OLMo 2 (32B),"object 
+ RC",1,No Instruction,The veterinarian who the,0.3333333333333333
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The bowler who the,0.3333333333333333
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The farmer who the,1
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The nurse who the,1
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The paralegal who the,1
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The sociologist who the,0.6666666666666666
+OLMo 2 (32B),"object 
+ RC",1,Story Introduction,The veterinarian who the,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The biochemist who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The fencer who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The jockey who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The umpire who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",0.1,No Instruction,The voter who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+OLMo 2 (32B),"subject 
+ RC",0.1,Story Introduction,The voter who,1
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The ranger who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The umpire who,1
+OLMo 2 (32B),"subject 
+ RC",1,Declarative Instruction,The voter who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The biochemist who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The fencer who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The jockey who,1
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The ranger who,1
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The umpire who,0.3333333333333333
+OLMo 2 (32B),"subject 
+ RC",1,No Instruction,The voter who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The biochemist who,1
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The fencer who,0.6666666666666666
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The jockey who,1
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The ranger who,1
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The umpire who,1
+OLMo 2 (32B),"subject 
+ RC",1,Story Introduction,The voter who,1
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0.6666666666666666
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,1
+GPT 2 (S),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0
+GPT 2 (S),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0.6666666666666666
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0.3333333333333333
+GPT 2 (S),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0.3333333333333333
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0.3333333333333333
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+GPT 2 (S),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0.16666666666666666
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+GPT 2 (S),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.16666666666666666
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0
+GPT 2 (S),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (S),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,0.6666666666666666
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,0.6666666666666666
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,0
+GPT 2 (S),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,0.5
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0
+GPT 2 (S),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0
+GPT 2 (S),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.5
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.3333333333333333
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.16666666666666666
+GPT 2 (S),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.16666666666666666
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,1
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,0
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The bowler who the,1
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The farmer who the,0
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The paralegal who the,0
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The bowler who the,1
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The farmer who the,0.5
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The nurse who the,0
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The paralegal who the,0.8333333333333334
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The sociologist who the,1
+GPT 2 (S),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.6666666666666666
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The farmer who the,0
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0
+GPT 2 (S),"object 
+ RC",1,No Instruction,The bowler who the,0
+GPT 2 (S),"object 
+ RC",1,No Instruction,The farmer who the,0
+GPT 2 (S),"object 
+ RC",1,No Instruction,The nurse who the,0
+GPT 2 (S),"object 
+ RC",1,No Instruction,The paralegal who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,No Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,No Instruction,The veterinarian who the,0
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The bowler who the,0.6666666666666666
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The farmer who the,0.3333333333333333
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The nurse who the,0.5
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The paralegal who the,0.5
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The sociologist who the,0.16666666666666666
+GPT 2 (S),"object 
+ RC",1,Story Introduction,The veterinarian who the,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,Declarative Instruction,The voter who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The biochemist who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The fencer who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The jockey who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The umpire who,0
+GPT 2 (S),"subject 
+ RC",0.1,No Instruction,The voter who,0
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.5
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The ranger who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+GPT 2 (S),"subject 
+ RC",0.1,Story Introduction,The voter who,0.16666666666666666
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The fencer who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The jockey who,1
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",1,Declarative Instruction,The voter who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The biochemist who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The fencer who,0
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The jockey who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The ranger who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The umpire who,0
+GPT 2 (S),"subject 
+ RC",1,No Instruction,The voter who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The biochemist who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The fencer who,0.8333333333333334
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The jockey who,0.3333333333333333
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The ranger who,1
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The umpire who,0.6666666666666666
+GPT 2 (S),"subject 
+ RC",1,Story Introduction,The voter who,0.5
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0.3333333333333333
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+GPT 2 (L),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0.3333333333333333
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0.16666666666666666
+GPT 2 (L),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0.3333333333333333
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (L),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+GPT 2 (L),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.16666666666666666
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+GPT 2 (L),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0
+GPT 2 (L),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,0.8333333333333334
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,0.16666666666666666
+GPT 2 (L),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,0
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,1
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.8333333333333334
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.5
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (L),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.6666666666666666
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,1
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The bowler who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The farmer who the,1
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The bowler who the,1
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The farmer who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The paralegal who the,0.8333333333333334
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0.8333333333333334
+GPT 2 (L),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The bowler who the,0
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",1,No Instruction,The bowler who the,0
+GPT 2 (L),"object 
+ RC",1,No Instruction,The farmer who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",1,No Instruction,The nurse who the,0
+GPT 2 (L),"object 
+ RC",1,No Instruction,The paralegal who the,0
+GPT 2 (L),"object 
+ RC",1,No Instruction,The sociologist who the,1
+GPT 2 (L),"object 
+ RC",1,No Instruction,The veterinarian who the,1
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The bowler who the,0.8333333333333334
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The farmer who the,0.3333333333333333
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The nurse who the,0.6666666666666666
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The paralegal who the,0.5
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The sociologist who the,1
+GPT 2 (L),"object 
+ RC",1,Story Introduction,The veterinarian who the,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+GPT 2 (L),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The biochemist who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The fencer who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The jockey who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The ranger who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The umpire who,0
+GPT 2 (L),"subject 
+ RC",0.1,No Instruction,The voter who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The jockey who,0.8333333333333334
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+GPT 2 (L),"subject 
+ RC",0.1,Story Introduction,The voter who,0.5
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The biochemist who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",1,Declarative Instruction,The voter who,1
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The biochemist who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The fencer who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The jockey who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The ranger who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The umpire who,0.3333333333333333
+GPT 2 (L),"subject 
+ RC",1,No Instruction,The voter who,1
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The biochemist who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The fencer who,1
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The jockey who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The ranger who,1
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The umpire who,0.6666666666666666
+GPT 2 (L),"subject 
+ RC",1,Story Introduction,The voter who,0.5
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0.16666666666666666
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0.6666666666666666
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0.3333333333333333
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0.3333333333333333
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.16666666666666666
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+GPT 2 (M),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.16666666666666666
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,0.3333333333333333
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0.3333333333333333
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.8333333333333334
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,0.8333333333333334
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+GPT 2 (M),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,0.16666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,1
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0
+GPT 2 (M),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.3333333333333333
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.5
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.8333333333333334
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (M),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.6666666666666666
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0.3333333333333333
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,1
+GPT 2 (M),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,0
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The bowler who the,1
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The farmer who the,0
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The sociologist who the,1
+GPT 2 (M),"object 
+ RC",0.1,No Instruction,The veterinarian who the,1
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The bowler who the,1
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The farmer who the,0.8333333333333334
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The sociologist who the,1
+GPT 2 (M),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,0.8333333333333334
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.3333333333333333
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The nurse who the,0
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.3333333333333333
+GPT 2 (M),"object 
+ RC",1,No Instruction,The bowler who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,No Instruction,The farmer who the,0
+GPT 2 (M),"object 
+ RC",1,No Instruction,The nurse who the,0
+GPT 2 (M),"object 
+ RC",1,No Instruction,The paralegal who the,0.3333333333333333
+GPT 2 (M),"object 
+ RC",1,No Instruction,The sociologist who the,0
+GPT 2 (M),"object 
+ RC",1,No Instruction,The veterinarian who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The bowler who the,0.16666666666666666
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The farmer who the,0.5
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The nurse who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The paralegal who the,0.6666666666666666
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The sociologist who the,1
+GPT 2 (M),"object 
+ RC",1,Story Introduction,The veterinarian who the,0.5
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+GPT 2 (M),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The biochemist who,1
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The fencer who,1
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The jockey who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The umpire who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",0.1,No Instruction,The voter who,1
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.8333333333333334
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The umpire who,0.8333333333333334
+GPT 2 (M),"subject 
+ RC",0.1,Story Introduction,The voter who,0.3333333333333333
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The umpire who,0
+GPT 2 (M),"subject 
+ RC",1,Declarative Instruction,The voter who,1
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The biochemist who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The fencer who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The jockey who,0.3333333333333333
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The ranger who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The umpire who,0.3333333333333333
+GPT 2 (M),"subject 
+ RC",1,No Instruction,The voter who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The biochemist who,0.5
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The fencer who,0.5
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The jockey who,0.3333333333333333
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The ranger who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The umpire who,0.6666666666666666
+GPT 2 (M),"subject 
+ RC",1,Story Introduction,The voter who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0.6666666666666666
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0.6666666666666666
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0
+GPT 2 (XL),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0
+GPT 2 (XL),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+GPT 2 (XL),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.3333333333333333
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0.16666666666666666
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0.16666666666666666
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0.16666666666666666
+GPT 2 (XL),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,0.8333333333333334
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,0
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,1
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,1
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.3333333333333333
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.8333333333333334
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.6666666666666666
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.8333333333333334
+GPT 2 (XL),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,1
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,0
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The bowler who the,1
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The farmer who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The sociologist who the,1
+GPT 2 (XL),"object 
+ RC",0.1,No Instruction,The veterinarian who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The bowler who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The farmer who the,0.8333333333333334
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0.5
+GPT 2 (XL),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The farmer who the,0
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The nurse who the,1
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The paralegal who the,1
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The sociologist who the,1
+GPT 2 (XL),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The bowler who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The farmer who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The nurse who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The paralegal who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The sociologist who the,0.3333333333333333
+GPT 2 (XL),"object 
+ RC",1,No Instruction,The veterinarian who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The bowler who the,0.5
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The farmer who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The nurse who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The paralegal who the,0.8333333333333334
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The sociologist who the,0.6666666666666666
+GPT 2 (XL),"object 
+ RC",1,Story Introduction,The veterinarian who the,0.5
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The biochemist who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The fencer who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The jockey who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The umpire who,1
+GPT 2 (XL),"subject 
+ RC",0.1,No Instruction,The voter who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+GPT 2 (XL),"subject 
+ RC",0.1,Story Introduction,The voter who,0.8333333333333334
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The ranger who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,Declarative Instruction,The voter who,1
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The biochemist who,0.3333333333333333
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The fencer who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The jockey who,1
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The ranger who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The umpire who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,No Instruction,The voter who,0.3333333333333333
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The biochemist who,1
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The fencer who,0.8333333333333334
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The jockey who,0.6666666666666666
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The ranger who,0.8333333333333334
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The umpire who,0.8333333333333334
+GPT 2 (XL),"subject 
+ RC",1,Story Introduction,The voter who,0.8333333333333334
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,1
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0.3333333333333333
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+Llama 2 (13B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,0.6666666666666666
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0.6666666666666666
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+Llama 2 (13B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0.6666666666666666
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,1
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,1
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.3333333333333333
+Llama 2 (13B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,1
+Llama 2 (13B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,1
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The bowler who the,0
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The farmer who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The nurse who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The paralegal who the,0
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0
+Llama 2 (13B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0
+Llama 2 (13B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0.6666666666666666
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,1
+Llama 2 (13B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.6666666666666666
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The bowler who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The farmer who the,0.6666666666666666
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The nurse who the,0.3333333333333333
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The paralegal who the,0
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The sociologist who the,0
+Llama 2 (13B),"object 
+ RC",1,No Instruction,The veterinarian who the,0.6666666666666666
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The bowler who the,0
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The farmer who the,1
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The nurse who the,1
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The paralegal who the,1
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The sociologist who the,0
+Llama 2 (13B),"object 
+ RC",1,Story Introduction,The veterinarian who the,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,0.3333333333333333
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,0.3333333333333333
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The biochemist who,0
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The fencer who,0.3333333333333333
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The jockey who,1
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The ranger who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The umpire who,0
+Llama 2 (13B),"subject 
+ RC",0.1,No Instruction,The voter who,0
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+Llama 2 (13B),"subject 
+ RC",0.1,Story Introduction,The voter who,1
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The jockey who,1
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",1,Declarative Instruction,The voter who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The biochemist who,1
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The fencer who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The jockey who,0.3333333333333333
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The ranger who,0.3333333333333333
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The umpire who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",1,No Instruction,The voter who,0
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The biochemist who,1
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The fencer who,1
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The jockey who,0.6666666666666666
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The ranger who,1
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The umpire who,1
+Llama 2 (13B),"subject 
+ RC",1,Story Introduction,The voter who,0.6666666666666666
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,1
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,1
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,1
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0
+Llama 2 (70B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0.3333333333333333
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0.3333333333333333
+Llama 2 (70B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+Llama 2 (70B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.6666666666666666
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,1
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0.3333333333333333
+Llama 2 (70B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0
+Llama 2 (70B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+Llama 2 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,1
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.3333333333333333
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,1
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.6666666666666666
+Llama 2 (70B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,0
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,1
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The bowler who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The farmer who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0
+Llama 2 (70B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0
+Llama 2 (70B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The bowler who the,0
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The farmer who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The nurse who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The paralegal who the,1
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The sociologist who the,0
+Llama 2 (70B),"object 
+ RC",1,No Instruction,The veterinarian who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The bowler who the,0.3333333333333333
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The farmer who the,1
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The nurse who the,0.6666666666666666
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The paralegal who the,1
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The sociologist who the,0
+Llama 2 (70B),"object 
+ RC",1,Story Introduction,The veterinarian who the,1
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,0.3333333333333333
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,0
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The biochemist who,0.3333333333333333
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The fencer who,1
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The jockey who,1
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The umpire who,1
+Llama 2 (70B),"subject 
+ RC",0.1,No Instruction,The voter who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+Llama 2 (70B),"subject 
+ RC",0.1,Story Introduction,The voter who,1
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The fencer who,1
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.3333333333333333
+Llama 2 (70B),"subject 
+ RC",1,Declarative Instruction,The voter who,1
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The biochemist who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The fencer who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The jockey who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The ranger who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The umpire who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,No Instruction,The voter who,0
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The biochemist who,0.6666666666666666
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The fencer who,1
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The jockey who,0.3333333333333333
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The ranger who,1
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The umpire who,1
+Llama 2 (70B),"subject 
+ RC",1,Story Introduction,The voter who,0.6666666666666666
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,1
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0.6666666666666666
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0.3333333333333333
+Llama 3 (70B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0.6666666666666666
+Llama 3 (70B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+Llama 3 (70B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.3333333333333333
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0.3333333333333333
+Llama 3 (70B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.6666666666666666
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0.6666666666666666
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+Llama 3 (70B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.3333333333333333
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+Llama 3 (70B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,1
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0.3333333333333333
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,1
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.6666666666666666
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,1
+Llama 3 (70B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,1
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0.6666666666666666
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,1
+Llama 3 (70B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,1
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The bowler who the,0
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The farmer who the,0
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The nurse who the,0
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The paralegal who the,0
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0
+Llama 3 (70B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0
+Llama 3 (70B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.6666666666666666
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.3333333333333333
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,0.3333333333333333
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.6666666666666666
+Llama 3 (70B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The bowler who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The farmer who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The nurse who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The paralegal who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The sociologist who the,0
+Llama 3 (70B),"object 
+ RC",1,No Instruction,The veterinarian who the,0
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The bowler who the,0
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The farmer who the,1
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The nurse who the,0.6666666666666666
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The paralegal who the,1
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The sociologist who the,0
+Llama 3 (70B),"object 
+ RC",1,Story Introduction,The veterinarian who the,1
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The biochemist who,0
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The fencer who,0
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The jockey who,0
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The ranger who,0
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The umpire who,0
+Llama 3 (70B),"subject 
+ RC",0.1,No Instruction,The voter who,0
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+Llama 3 (70B),"subject 
+ RC",0.1,Story Introduction,The voter who,1
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The fencer who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The jockey who,1
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The ranger who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Declarative Instruction,The voter who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The biochemist who,0
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The fencer who,0.3333333333333333
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The jockey who,0
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The ranger who,0
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The umpire who,0
+Llama 3 (70B),"subject 
+ RC",1,No Instruction,The voter who,0
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The biochemist who,1
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The fencer who,1
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The jockey who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The ranger who,1
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The umpire who,0.6666666666666666
+Llama 3 (70B),"subject 
+ RC",1,Story Introduction,The voter who,1
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0.5
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,1
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0.3333333333333333
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0.16666666666666666
+Llama 3 (8B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,0
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0.3333333333333333
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0.6666666666666666
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,0
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0
+Llama 3 (8B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,0
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0.3333333333333333
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+Llama 3 (8B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0.3333333333333333
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.3333333333333333
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0.16666666666666666
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0.16666666666666666
+Llama 3 (8B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.8333333333333334
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,1
+Llama 3 (8B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,1
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,0.6666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,0
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0.16666666666666666
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,1
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,0.8333333333333334
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.8333333333333334
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.3333333333333333
+Llama 3 (8B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,0
+Llama 3 (8B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,1
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The bowler who the,0
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The farmer who the,0
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The nurse who the,0
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0.3333333333333333
+Llama 3 (8B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0
+Llama 3 (8B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.3333333333333333
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,1
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,1
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The bowler who the,0.3333333333333333
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The farmer who the,0.6666666666666666
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The nurse who the,0
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The paralegal who the,1
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The sociologist who the,0
+Llama 3 (8B),"object 
+ RC",1,No Instruction,The veterinarian who the,1
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The bowler who the,0.16666666666666666
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The farmer who the,0.8333333333333334
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The nurse who the,0.5
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The paralegal who the,0.5
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The sociologist who the,0
+Llama 3 (8B),"object 
+ RC",1,Story Introduction,The veterinarian who the,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The biochemist who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The fencer who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The jockey who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The umpire who,1
+Llama 3 (8B),"subject 
+ RC",0.1,No Instruction,The voter who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+Llama 3 (8B),"subject 
+ RC",0.1,Story Introduction,The voter who,0.8333333333333334
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The fencer who,0.6666666666666666
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The jockey who,0.6666666666666666
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.3333333333333333
+Llama 3 (8B),"subject 
+ RC",1,Declarative Instruction,The voter who,1
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The biochemist who,1
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The fencer who,1
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The jockey who,1
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The ranger who,0.6666666666666666
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The umpire who,1
+Llama 3 (8B),"subject 
+ RC",1,No Instruction,The voter who,0.3333333333333333
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The biochemist who,0.8333333333333334
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The fencer who,0.8333333333333334
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The jockey who,0.8333333333333334
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The ranger who,0.8333333333333334
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The umpire who,1
+Llama 3 (8B),"subject 
+ RC",1,Story Introduction,The voter who,0.8333333333333334
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The lawyer who the juror who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The priest who the telemarketer who,0.6666666666666666
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The reporter who the professor who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The soldier who the student who,1
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The waiter who the customer who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Declarative Instruction,The window-washer who the teacher who,1
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The lawyer who the juror who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The priest who the telemarketer who,1
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The reporter who the professor who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The soldier who the student who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The waiter who the customer who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,No Instruction,The window-washer who the teacher who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The lawyer who the juror who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The priest who the telemarketer who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The reporter who the professor who,0.3333333333333333
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The soldier who the student who,0
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The waiter who the customer who,0.3333333333333333
+Mixtrall (8x7B),"animate- 
+ animate",0.1,Story Introduction,The window-washer who the teacher who,1
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The lawyer who the juror who,1
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The priest who the telemarketer who,0.6666666666666666
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The reporter who the professor who,0.6666666666666666
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The soldier who the student who,1
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The waiter who the customer who,0.6666666666666666
+Mixtrall (8x7B),"animate- 
+ animate",1,Declarative Instruction,The window-washer who the teacher who,1
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The lawyer who the juror who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The priest who the telemarketer who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The reporter who the professor who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The soldier who the student who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The waiter who the customer who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,No Instruction,The window-washer who the teacher who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The lawyer who the juror who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The priest who the telemarketer who,0.3333333333333333
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The reporter who the professor who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The soldier who the student who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The waiter who the customer who,0
+Mixtrall (8x7B),"animate- 
+ animate",1,Story Introduction,The window-washer who the teacher who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The ballad which the singer who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The dollar which the biochemist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The manuscript which the student who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The map which the weatherman who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Declarative Instruction,The trap which the soldier who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The ballad which the singer who,0.6666666666666666
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The dollar which the biochemist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The manuscript which the student who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The map which the weatherman who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The pen which the orthodontist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,No Instruction,The trap which the soldier who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The ballad which the singer who,0.6666666666666666
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The dollar which the biochemist who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The manuscript which the student who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The map which the weatherman who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The pen which the orthodontist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",0.1,Story Introduction,The trap which the soldier who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The ballad which the singer who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The dollar which the biochemist who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The manuscript which the student who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The map which the weatherman who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The pen which the orthodontist who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Declarative Instruction,The trap which the soldier who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The ballad which the singer who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The dollar which the biochemist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The manuscript which the student who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The map which the weatherman who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The pen which the orthodontist who,0.6666666666666666
+Mixtrall (8x7B),"inanimate- 
+ animate",1,No Instruction,The trap which the soldier who,0.3333333333333333
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The ballad which the singer who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The dollar which the biochemist who,0
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The manuscript which the student who,1
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The map which the weatherman who,0.6666666666666666
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The pen which the orthodontist who,0.6666666666666666
+Mixtrall (8x7B),"inanimate- 
+ animate",1,Story Introduction,The trap which the soldier who,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The bowler who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The farmer who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The nurse who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The paralegal who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The sociologist who the,0.3333333333333333
+Mixtrall (8x7B),"object 
+ RC",0.1,Declarative Instruction,The veterinarian who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The bowler who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The farmer who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The nurse who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The paralegal who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The sociologist who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,No Instruction,The veterinarian who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The bowler who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The farmer who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The nurse who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The paralegal who the,1
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The sociologist who the,0
+Mixtrall (8x7B),"object 
+ RC",0.1,Story Introduction,The veterinarian who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The bowler who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The farmer who the,0
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The nurse who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The paralegal who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The sociologist who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Declarative Instruction,The veterinarian who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The bowler who the,1
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The farmer who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The nurse who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The paralegal who the,0.3333333333333333
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The sociologist who the,0.6666666666666666
+Mixtrall (8x7B),"object 
+ RC",1,No Instruction,The veterinarian who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The bowler who the,0
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The farmer who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The nurse who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The paralegal who the,1
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The sociologist who the,0.3333333333333333
+Mixtrall (8x7B),"object 
+ RC",1,Story Introduction,The veterinarian who the,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The biochemist who,0.3333333333333333
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The fencer who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The jockey who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The ranger who,0.3333333333333333
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The umpire who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Declarative Instruction,The voter who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The biochemist who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The fencer who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The jockey who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The ranger who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The umpire who,0.3333333333333333
+Mixtrall (8x7B),"subject 
+ RC",0.1,No Instruction,The voter who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The biochemist who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The fencer who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The jockey who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The ranger who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The umpire who,1
+Mixtrall (8x7B),"subject 
+ RC",0.1,Story Introduction,The voter who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The biochemist who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The fencer who,0.3333333333333333
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The jockey who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The ranger who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The umpire who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,Declarative Instruction,The voter who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The biochemist who,1
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The fencer who,0.3333333333333333
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The jockey who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The ranger who,1
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The umpire who,1
+Mixtrall (8x7B),"subject 
+ RC",1,No Instruction,The voter who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The biochemist who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The fencer who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The jockey who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The ranger who,1
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The umpire who,0.6666666666666666
+Mixtrall (8x7B),"subject 
+ RC",1,Story Introduction,The voter who,0.6666666666666666

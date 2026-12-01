@@ -1,0 +1,9 @@
+{
+  "model": "gpt-6-astra",
+  "sentence_col": "sentence",
+  "result_col": "gpt6",
+  "reasoning": "yes",
+  "max_tokens": 16384,
+  "row_count": 2000,
+  "source_basename": "claude_deep_synthetic.csv"
+}

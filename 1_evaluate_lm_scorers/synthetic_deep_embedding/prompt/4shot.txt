@@ -1,0 +1,23 @@
+You are a linguist. I am going to provide you a sentence. You need to read the sentence carefully and output a label that is either True or False.
+
+You should output True, if the sentence is grammatically correct and makes sense. 
+
+You should output True, if the sentence contain typos but you can recover the intended words and nothing else is wrong.
+
+You should output False, if the syntactic structure of the sentence lacks any necessary component to make it fully grammatical.
+
+You should output False, if the meaning of the sentence is nonsensical especially when the sentence indicates that the writer of the sentence loses track of what is being written.
+
+Please pay special attention to whether the relative clauses are complete and grammatical. Here are a few examples.
+
+S: The president who the assistant helped was angry.
+Output: True
+
+S: The actor who the dog was angry. 
+Output: False
+
+S: The singer who performed at stage won the Oscar award last year.
+Output: True
+
+S: The hospital that patients at midnight makes tons of profit.
+Output: False

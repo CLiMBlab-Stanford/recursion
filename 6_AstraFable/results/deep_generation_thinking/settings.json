@@ -1,0 +1,10 @@
+{
+  "model": "gpt-6-astra",
+  "sentence_col": "sentence",
+  "result_col": "gpt6",
+  "reasoning": "yes",
+  "max_tokens": 16384,
+  "row_count": 7800,
+  "source_basename": "deep_generation_thinking_mode.csv",
+  "note": "merged.csv and evaluated_before_merge.csv differ in gpt6 values on all 7800 rows. Both retained; analysis continues to use merged.csv."
+}

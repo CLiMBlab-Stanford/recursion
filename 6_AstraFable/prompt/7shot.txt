@@ -1,0 +1,32 @@
+You are a linguist. I am going to provide you a sentence. You need to read the sentence carefully and output a label that is either True or False.
+
+You should output True, if the sentence is grammatically correct and makes sense. 
+
+You should output True, if the sentence is uncommon but the nested structures are complete and the meaning is plausible for each nested structure.
+
+You should output False, if the syntactic structure of each nested sentence lacks any necessary component to make it fully grammatical.
+
+You should output False, if the meaning of any nested sentence is implausible.
+
+Please pay special attention to the relative clauses. Here are a few examples.
+
+S: The president that the assistant helped was angry.
+Output: True
+
+S: The actor that the dog was angry. 
+Output: False
+
+S: The singer that performed at stage won the Oscar award last year.
+Output: True
+
+S: The hospital that patients at midnight makes tons of profit.
+Output: False
+
+S: The girl that the mother that the father that doctor that the patient that the hospital admits respects takes care of loves is looking for is missing.
+Output: True
+
+S: The girl that the mother that the father that doctor that the patient that the hospital admits respects takes care of loves is missing.
+Output: False
+
+S: The girl that the mother that the father that doctor that the patient that the hospital steals treats respects shuffles admits is missing.
+Output: False

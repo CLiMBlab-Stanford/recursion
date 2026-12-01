@@ -1,0 +1,5702 @@
+[
+    [
+        {
+            "sub": "the school",
+            "vb": "pleased",
+            "obj": "the success"
+        },
+        {
+            "sub": "the parents",
+            "vb": "revealed",
+            "obj": "the school"
+        },
+        {
+            "sub": "the results",
+            "vb": "graded",
+            "obj": "the parents"
+        },
+        {
+            "sub": "the papers",
+            "vb": "impressed",
+            "obj": "the results"
+        },
+        {
+            "sub": "the teachers",
+            "vb": "absorbed",
+            "obj": "the papers"
+        },
+        {
+            "sub": "the knowledge",
+            "vb": "challenged",
+            "obj": "the teachers"
+        },
+        {
+            "sub": "the minds",
+            "vb": "completed",
+            "obj": "the knowledge"
+        },
+        {
+            "sub": "the exam",
+            "vb": "gathered",
+            "obj": "the minds"
+        },
+        {
+            "sub": "the students",
+            "vb": "announced",
+            "obj": "the exam"
+        },
+        {
+            "sub": "the assembly",
+            "vb": "celebrated",
+            "obj": "the students"
+        },
+        {
+            "sub": "the principal",
+            "vb": "supported",
+            "obj": "the assembly"
+        }
+    ],
+    [
+        {
+            "sub": "the hospital",
+            "vb": "affected",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the community",
+            "vb": "cured",
+            "obj": "the hospital"
+        },
+        {
+            "sub": "the illness",
+            "vb": "recommended",
+            "obj": "the community"
+        },
+        {
+            "sub": "the treatment",
+            "vb": "consulted",
+            "obj": "the illness"
+        },
+        {
+            "sub": "the specialist",
+            "vb": "worried",
+            "obj": "the treatment"
+        },
+        {
+            "sub": "the family",
+            "vb": "relieved",
+            "obj": "the specialist"
+        },
+        {
+            "sub": "the pain",
+            "vb": "prepared",
+            "obj": "the family"
+        },
+        {
+            "sub": "the medication",
+            "vb": "thanked",
+            "obj": "the pain"
+        },
+        {
+            "sub": "the nurse",
+            "vb": "examined",
+            "obj": "the medication"
+        },
+        {
+            "sub": "the patient",
+            "vb": "appreciated",
+            "obj": "the nurse"
+        },
+        {
+            "sub": "the doctor",
+            "vb": "supported",
+            "obj": "the patient"
+        }
+    ],
+    [
+        {
+            "sub": "the budget",
+            "vb": "informed",
+            "obj": "the department"
+        },
+        {
+            "sub": "the board",
+            "vb": "completed",
+            "obj": "the budget"
+        },
+        {
+            "sub": "the report",
+            "vb": "rewarded",
+            "obj": "the board"
+        },
+        {
+            "sub": "the employee",
+            "vb": "benefited",
+            "obj": "the report"
+        },
+        {
+            "sub": "the company",
+            "vb": "signed",
+            "obj": "the employee"
+        },
+        {
+            "sub": "the contract",
+            "vb": "impressed",
+            "obj": "the company"
+        },
+        {
+            "sub": "the client",
+            "vb": "discussed",
+            "obj": "the contract"
+        },
+        {
+            "sub": "the project",
+            "vb": "organized",
+            "obj": "the client"
+        },
+        {
+            "sub": "the meeting",
+            "vb": "promoted",
+            "obj": "the project"
+        },
+        {
+            "sub": "the assistant",
+            "vb": "funded",
+            "obj": "the meeting"
+        },
+        {
+            "sub": "the manager",
+            "vb": "approved",
+            "obj": "the assistant"
+        }
+    ],
+    [
+        {
+            "sub": "the parrots",
+            "vb": "refreshed",
+            "obj": "the zookeeper"
+        },
+        {
+            "sub": "the elephants",
+            "vb": "splashed",
+            "obj": "the parrots"
+        },
+        {
+            "sub": "the water",
+            "vb": "watched",
+            "obj": "the elephants"
+        },
+        {
+            "sub": "the penguins",
+            "vb": "entertained",
+            "obj": "the water"
+        },
+        {
+            "sub": "the children",
+            "vb": "shaded",
+            "obj": "the penguins"
+        },
+        {
+            "sub": "the monkeys",
+            "vb": "nibbled",
+            "obj": "the children"
+        },
+        {
+            "sub": "the leaves",
+            "vb": "admired",
+            "obj": "the monkeys"
+        },
+        {
+            "sub": "the giraffe",
+            "vb": "roared at",
+            "obj": "the leaves"
+        },
+        {
+            "sub": "the visitors",
+            "vb": "fed",
+            "obj": "the giraffe"
+        },
+        {
+            "sub": "the lion",
+            "vb": "mimicked",
+            "obj": "the visitors"
+        },
+        {
+            "sub": "the zookeeper",
+            "vb": "trumpeted to",
+            "obj": "the lion"
+        }
+    ],
+    [
+        {
+            "sub": "the spill",
+            "vb": "stained",
+            "obj": "the cleaner"
+        },
+        {
+            "sub": "the napkin",
+            "vb": "spilled",
+            "obj": "the spill"
+        },
+        {
+            "sub": "the juice",
+            "vb": "delighted",
+            "obj": "the napkin"
+        },
+        {
+            "sub": "the child",
+            "vb": "held",
+            "obj": "the juice"
+        },
+        {
+            "sub": "the food",
+            "vb": "supported",
+            "obj": "the child"
+        },
+        {
+            "sub": "the dishes",
+            "vb": "cleaned",
+            "obj": "the food"
+        },
+        {
+            "sub": "the table",
+            "vb": "complimented",
+            "obj": "the dishes"
+        },
+        {
+            "sub": "the host",
+            "vb": "satisfied",
+            "obj": "the table"
+        },
+        {
+            "sub": "the guest",
+            "vb": "prepared",
+            "obj": "the host"
+        },
+        {
+            "sub": "the meal",
+            "vb": "worried",
+            "obj": "the guest"
+        },
+        {
+            "sub": "the chef",
+            "vb": "covered",
+            "obj": "the meal"
+        }
+    ],
+    [
+        {
+            "sub": "the court",
+            "vb": "convinced",
+            "obj": "the session"
+        },
+        {
+            "sub": "the prosecutor",
+            "vb": "examined",
+            "obj": "the court"
+        },
+        {
+            "sub": "the evidence",
+            "vb": "hired",
+            "obj": "the prosecutor"
+        },
+        {
+            "sub": "the investigator",
+            "vb": "surprised",
+            "obj": "the evidence"
+        },
+        {
+            "sub": "the defendant",
+            "vb": "deliberated",
+            "obj": "the investigator"
+        },
+        {
+            "sub": "the verdict",
+            "vb": "shocked",
+            "obj": "the defendant"
+        },
+        {
+            "sub": "the jury",
+            "vb": "described",
+            "obj": "the verdict"
+        },
+        {
+            "sub": "the crime",
+            "vb": "questioned",
+            "obj": "the jury"
+        },
+        {
+            "sub": "the witness",
+            "vb": "summoned",
+            "obj": "the crime"
+        },
+        {
+            "sub": "the lawyer",
+            "vb": "adjourned",
+            "obj": "the witness"
+        },
+        {
+            "sub": "the judge",
+            "vb": "addressed",
+            "obj": "the lawyer"
+        }
+    ],
+    [
+        {
+            "sub": "the customers",
+            "vb": "filled",
+            "obj": "the farmer"
+        },
+        {
+            "sub": "the baskets",
+            "vb": "carried",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the produce",
+            "vb": "pulled",
+            "obj": "the baskets"
+        },
+        {
+            "sub": "the wagon",
+            "vb": "sheltered",
+            "obj": "the produce"
+        },
+        {
+            "sub": "the horses",
+            "vb": "admired",
+            "obj": "the wagon"
+        },
+        {
+            "sub": "the barn",
+            "vb": "attracted",
+            "obj": "the horses"
+        },
+        {
+            "sub": "the visitors",
+            "vb": "fed",
+            "obj": "the barn"
+        },
+        {
+            "sub": "the animals",
+            "vb": "grew",
+            "obj": "the visitors"
+        },
+        {
+            "sub": "the crops",
+            "vb": "plowed",
+            "obj": "the animals"
+        },
+        {
+            "sub": "the field",
+            "vb": "thanked",
+            "obj": "the crops"
+        },
+        {
+            "sub": "the farmer",
+            "vb": "delighted",
+            "obj": "the field"
+        }
+    ],
+    [
+        {
+            "sub": "the officers",
+            "vb": "protected",
+            "obj": "the strategy"
+        },
+        {
+            "sub": "the camp",
+            "vb": "guarded",
+            "obj": "the officers"
+        },
+        {
+            "sub": "the perimeter",
+            "vb": "led",
+            "obj": "the camp"
+        },
+        {
+            "sub": "the platoon",
+            "vb": "respected",
+            "obj": "the perimeter"
+        },
+        {
+            "sub": "the captain",
+            "vb": "challenged",
+            "obj": "the platoon"
+        },
+        {
+            "sub": "the soldiers",
+            "vb": "supported",
+            "obj": "the captain"
+        },
+        {
+            "sub": "the mission",
+            "vb": "housed",
+            "obj": "the soldiers"
+        },
+        {
+            "sub": "the equipment",
+            "vb": "secured",
+            "obj": "the mission"
+        },
+        {
+            "sub": "the base",
+            "vb": "commanded",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the troops",
+            "vb": "planned",
+            "obj": "the base"
+        },
+        {
+            "sub": "the general",
+            "vb": "hosted",
+            "obj": "the troops"
+        }
+    ],
+    [
+        {
+            "sub": "the pianist",
+            "vb": "strummed",
+            "obj": "the concert"
+        },
+        {
+            "sub": "the chords",
+            "vb": "supported",
+            "obj": "the pianist"
+        },
+        {
+            "sub": "the guitarist",
+            "vb": "thanked",
+            "obj": "the chords"
+        },
+        {
+            "sub": "the band",
+            "vb": "applauded",
+            "obj": "the guitarist"
+        },
+        {
+            "sub": "the singer",
+            "vb": "enchanted",
+            "obj": "the band"
+        },
+        {
+            "sub": "the audience",
+            "vb": "played",
+            "obj": "the singer"
+        },
+        {
+            "sub": "the melody",
+            "vb": "led",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the orchestra",
+            "vb": "inspired",
+            "obj": "the melody"
+        },
+        {
+            "sub": "the conductor",
+            "vb": "wrote",
+            "obj": "the orchestra"
+        },
+        {
+            "sub": "the symphony",
+            "vb": "closed",
+            "obj": "the conductor"
+        },
+        {
+            "sub": "the composer",
+            "vb": "resonated with",
+            "obj": "the symphony"
+        }
+    ],
+    [
+        {
+            "sub": "the framework",
+            "vb": "lifted",
+            "obj": "the building"
+        },
+        {
+            "sub": "the beams",
+            "vb": "powered",
+            "obj": "the framework"
+        },
+        {
+            "sub": "the crane",
+            "vb": "housed",
+            "obj": "the beams"
+        },
+        {
+            "sub": "the equipment",
+            "vb": "supported",
+            "obj": "the crane"
+        },
+        {
+            "sub": "the structure",
+            "vb": "built",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the foundation",
+            "vb": "organized",
+            "obj": "the structure"
+        },
+        {
+            "sub": "the crew",
+            "vb": "instructed",
+            "obj": "the foundation"
+        },
+        {
+            "sub": "the foreman",
+            "vb": "guided",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the engineer",
+            "vb": "designed",
+            "obj": "the foreman"
+        },
+        {
+            "sub": "the blueprint",
+            "vb": "completed",
+            "obj": "the engineer"
+        },
+        {
+            "sub": "the architect",
+            "vb": "formed",
+            "obj": "the blueprint"
+        }
+    ],
+    [
+        {
+            "sub": "the scholars",
+            "vb": "preserved",
+            "obj": "the institution"
+        },
+        {
+            "sub": "the manuscripts",
+            "vb": "housed",
+            "obj": "the scholars"
+        },
+        {
+            "sub": "the archives",
+            "vb": "constructed",
+            "obj": "the manuscripts"
+        },
+        {
+            "sub": "the annex",
+            "vb": "guided",
+            "obj": "the archives"
+        },
+        {
+            "sub": "the builders",
+            "vb": "designed",
+            "obj": "the annex"
+        },
+        {
+            "sub": "the blueprint",
+            "vb": "impressed",
+            "obj": "the builders"
+        },
+        {
+            "sub": "the architect",
+            "vb": "supported",
+            "obj": "the blueprint"
+        },
+        {
+            "sub": "the structure",
+            "vb": "filled",
+            "obj": "the architect"
+        },
+        {
+            "sub": "the shelves",
+            "vb": "organized",
+            "obj": "the structure"
+        },
+        {
+            "sub": "the books",
+            "vb": "praised",
+            "obj": "the shelves"
+        },
+        {
+            "sub": "the librarian",
+            "vb": "fascinated",
+            "obj": "the books"
+        }
+    ],
+    [
+        {
+            "sub": "the chef",
+            "vb": "bought",
+            "obj": "the pie"
+        },
+        {
+            "sub": "the cake",
+            "vb": "satisfied",
+            "obj": "the chef"
+        },
+        {
+            "sub": "the friend",
+            "vb": "shared",
+            "obj": "the cake"
+        },
+        {
+            "sub": "the cookie",
+            "vb": "delighted",
+            "obj": "the friend"
+        },
+        {
+            "sub": "the child",
+            "vb": "praised",
+            "obj": "the cookie"
+        },
+        {
+            "sub": "the pastry",
+            "vb": "pleased",
+            "obj": "the child"
+        },
+        {
+            "sub": "the customer",
+            "vb": "baked",
+            "obj": "the pastry"
+        },
+        {
+            "sub": "the bread",
+            "vb": "filled",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the oven",
+            "vb": "prepared",
+            "obj": "the bread"
+        },
+        {
+            "sub": "the dough",
+            "vb": "decorated",
+            "obj": "the oven"
+        },
+        {
+            "sub": "the baker",
+            "vb": "impressed",
+            "obj": "the dough"
+        }
+    ],
+    [
+        {
+            "sub": "the groceries",
+            "vb": "filled",
+            "obj": "the family"
+        },
+        {
+            "sub": "the bags",
+            "vb": "purchased",
+            "obj": "the groceries"
+        },
+        {
+            "sub": "the items",
+            "vb": "attracted",
+            "obj": "the bags"
+        },
+        {
+            "sub": "the customers",
+            "vb": "held",
+            "obj": "the items"
+        },
+        {
+            "sub": "the products",
+            "vb": "stocked",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the shelves",
+            "vb": "supplied",
+            "obj": "the products"
+        },
+        {
+            "sub": "the store",
+            "vb": "transported",
+            "obj": "the shelves"
+        },
+        {
+            "sub": "the goods",
+            "vb": "assembled",
+            "obj": "the store"
+        },
+        {
+            "sub": "the car",
+            "vb": "produced",
+            "obj": "the goods"
+        },
+        {
+            "sub": "the machinery",
+            "vb": "fed",
+            "obj": "the car"
+        },
+        {
+            "sub": "the factory",
+            "vb": "carried",
+            "obj": "the machinery"
+        }
+    ],
+    [
+        {
+            "sub": "the professor",
+            "vb": "puzzled",
+            "obj": "the solution"
+        },
+        {
+            "sub": "the researcher",
+            "vb": "revealed",
+            "obj": "the professor"
+        },
+        {
+            "sub": "the anomaly",
+            "vb": "analyzed",
+            "obj": "the researcher"
+        },
+        {
+            "sub": "the data",
+            "vb": "repaired",
+            "obj": "the anomaly"
+        },
+        {
+            "sub": "the equipment",
+            "vb": "alerted",
+            "obj": "the data"
+        },
+        {
+            "sub": "the technician",
+            "vb": "triggered",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the alarm",
+            "vb": "infected",
+            "obj": "the technician"
+        },
+        {
+            "sub": "the cell",
+            "vb": "contained",
+            "obj": "the alarm"
+        },
+        {
+            "sub": "the virus",
+            "vb": "examined",
+            "obj": "the cell"
+        },
+        {
+            "sub": "the specimen",
+            "vb": "proposed",
+            "obj": "the virus"
+        },
+        {
+            "sub": "the scientist",
+            "vb": "consulted",
+            "obj": "the specimen"
+        }
+    ],
+    [
+        {
+            "sub": "the staff",
+            "vb": "pleased",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the children",
+            "vb": "served",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the refreshments",
+            "vb": "visited",
+            "obj": "the children"
+        },
+        {
+            "sub": "the lounge",
+            "vb": "welcomed",
+            "obj": "the refreshments"
+        },
+        {
+            "sub": "the travelers",
+            "vb": "prepared",
+            "obj": "the lounge"
+        },
+        {
+            "sub": "the cabin",
+            "vb": "transported",
+            "obj": "the travelers"
+        },
+        {
+            "sub": "the crew",
+            "vb": "boarded",
+            "obj": "the cabin"
+        },
+        {
+            "sub": "the shuttle",
+            "vb": "carried",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "flew",
+            "obj": "the shuttle"
+        },
+        {
+            "sub": "the airplane",
+            "vb": "assisted",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the pilot",
+            "vb": "entertained",
+            "obj": "the airplane"
+        }
+    ],
+    [
+        {
+            "sub": "the merger",
+            "vb": "attended",
+            "obj": "the company"
+        },
+        {
+            "sub": "the meeting",
+            "vb": "pleased",
+            "obj": "the merger"
+        },
+        {
+            "sub": "the shareholder",
+            "vb": "suggested",
+            "obj": "the meeting"
+        },
+        {
+            "sub": "the investment",
+            "vb": "consulted",
+            "obj": "the shareholder"
+        },
+        {
+            "sub": "the advisor",
+            "vb": "worried",
+            "obj": "the investment"
+        },
+        {
+            "sub": "the manager",
+            "vb": "calculated",
+            "obj": "the advisor"
+        },
+        {
+            "sub": "the expenses",
+            "vb": "visited",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the accountant",
+            "vb": "helped",
+            "obj": "the expenses"
+        },
+        {
+            "sub": "the businessman",
+            "vb": "approved",
+            "obj": "the accountant"
+        },
+        {
+            "sub": "the loan",
+            "vb": "benefited",
+            "obj": "the businessman"
+        },
+        {
+            "sub": "the bank",
+            "vb": "discussed",
+            "obj": "the loan"
+        }
+    ],
+    [
+        {
+            "sub": "the historian",
+            "vb": "showcased",
+            "obj": "the discovery"
+        },
+        {
+            "sub": "the artifact",
+            "vb": "explored",
+            "obj": "the historian"
+        },
+        {
+            "sub": "the gallery",
+            "vb": "fascinated",
+            "obj": "the artifact"
+        },
+        {
+            "sub": "the children",
+            "vb": "donated",
+            "obj": "the gallery"
+        },
+        {
+            "sub": "the sculpture",
+            "vb": "inspired",
+            "obj": "the children"
+        },
+        {
+            "sub": "the artist",
+            "vb": "depicted",
+            "obj": "the sculpture"
+        },
+        {
+            "sub": "the landscape",
+            "vb": "admired",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the painting",
+            "vb": "attracted",
+            "obj": "the landscape"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "organized",
+            "obj": "the painting"
+        },
+        {
+            "sub": "the exhibition",
+            "vb": "documented",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the curator",
+            "vb": "intrigued",
+            "obj": "the exhibition"
+        }
+    ],
+    [
+        {
+            "sub": "the shore",
+            "vb": "scuttled to",
+            "obj": "the seagulls"
+        },
+        {
+            "sub": "the tide",
+            "vb": "sheltered",
+            "obj": "the shore"
+        },
+        {
+            "sub": "the crabs",
+            "vb": "splashed",
+            "obj": "the tide"
+        },
+        {
+            "sub": "the rocks",
+            "vb": "photographed",
+            "obj": "the crabs"
+        },
+        {
+            "sub": "the waves",
+            "vb": "impressed",
+            "obj": "the rocks"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "built",
+            "obj": "the waves"
+        },
+        {
+            "sub": "the castle",
+            "vb": "fascinated",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the children",
+            "vb": "covered",
+            "obj": "the castle"
+        },
+        {
+            "sub": "the shells",
+            "vb": "warmed",
+            "obj": "the children"
+        },
+        {
+            "sub": "the sand",
+            "vb": "welcomed",
+            "obj": "the shells"
+        },
+        {
+            "sub": "the sun",
+            "vb": "reached",
+            "obj": "the sand"
+        }
+    ],
+    [
+        {
+            "sub": "the trail",
+            "vb": "welcomed",
+            "obj": "the expedition"
+        },
+        {
+            "sub": "the hiker",
+            "vb": "sheltered",
+            "obj": "the trail"
+        },
+        {
+            "sub": "the village",
+            "vb": "explored",
+            "obj": "the hiker"
+        },
+        {
+            "sub": "the valley",
+            "vb": "captivated",
+            "obj": "the village"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "painted",
+            "obj": "the valley"
+        },
+        {
+            "sub": "the landscape",
+            "vb": "inspired",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the artist",
+            "vb": "admired",
+            "obj": "the landscape"
+        },
+        {
+            "sub": "the view",
+            "vb": "challenged",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the adventurer",
+            "vb": "ascended",
+            "obj": "the view"
+        },
+        {
+            "sub": "the peak",
+            "vb": "led",
+            "obj": "the adventurer"
+        },
+        {
+            "sub": "the climber",
+            "vb": "discovered",
+            "obj": "the peak"
+        }
+    ],
+    [
+        {
+            "sub": "the traveler",
+            "vb": "concealed",
+            "obj": "the dune"
+        },
+        {
+            "sub": "the scorpion",
+            "vb": "dashed past",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the bush",
+            "vb": "startled",
+            "obj": "the scorpion"
+        },
+        {
+            "sub": "the rabbit",
+            "vb": "sheltered",
+            "obj": "the bush"
+        },
+        {
+            "sub": "the snake",
+            "vb": "crawled over",
+            "obj": "the rabbit"
+        },
+        {
+            "sub": "the rock",
+            "vb": "hunted",
+            "obj": "the snake"
+        },
+        {
+            "sub": "the beetle",
+            "vb": "provided shade for",
+            "obj": "the rock"
+        },
+        {
+            "sub": "the lizard",
+            "vb": "buried",
+            "obj": "the beetle"
+        },
+        {
+            "sub": "the cactus",
+            "vb": "scorched",
+            "obj": "the lizard"
+        },
+        {
+            "sub": "the sand",
+            "vb": "crossed",
+            "obj": "the cactus"
+        },
+        {
+            "sub": "the sun",
+            "vb": "stung",
+            "obj": "the sand"
+        }
+    ],
+    [
+        {
+            "sub": "the meadow",
+            "vb": "quenched",
+            "obj": "the birds"
+        },
+        {
+            "sub": "the deer",
+            "vb": "cooled",
+            "obj": "the meadow"
+        },
+        {
+            "sub": "the stream",
+            "vb": "provided",
+            "obj": "the deer"
+        },
+        {
+            "sub": "the shade",
+            "vb": "supported",
+            "obj": "the stream"
+        },
+        {
+            "sub": "the trees",
+            "vb": "nourished",
+            "obj": "the shade"
+        },
+        {
+            "sub": "the soil",
+            "vb": "hid",
+            "obj": "the trees"
+        },
+        {
+            "sub": "the mushrooms",
+            "vb": "roamed",
+            "obj": "the soil"
+        },
+        {
+            "sub": "the underbrush",
+            "vb": "sheltered",
+            "obj": "the mushrooms"
+        },
+        {
+            "sub": "the animals",
+            "vb": "explored",
+            "obj": "the underbrush"
+        },
+        {
+            "sub": "the forest",
+            "vb": "attracted",
+            "obj": "the animals"
+        },
+        {
+            "sub": "the ranger",
+            "vb": "grazed",
+            "obj": "the forest"
+        }
+    ],
+    [
+        {
+            "sub": "the suite",
+            "vb": "praised",
+            "obj": "the family"
+        },
+        {
+            "sub": "the staff",
+            "vb": "impressed",
+            "obj": "the suite"
+        },
+        {
+            "sub": "the manager",
+            "vb": "applauded",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the performance",
+            "vb": "entertained",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the attendees",
+            "vb": "hosted",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the event",
+            "vb": "illuminated",
+            "obj": "the attendees"
+        },
+        {
+            "sub": "the ballroom",
+            "vb": "featured",
+            "obj": "the event"
+        },
+        {
+            "sub": "the chandelier",
+            "vb": "admired",
+            "obj": "the ballroom"
+        },
+        {
+            "sub": "the lobby",
+            "vb": "welcomed",
+            "obj": "the chandelier"
+        },
+        {
+            "sub": "the guest",
+            "vb": "accommodated",
+            "obj": "the lobby"
+        },
+        {
+            "sub": "the concierge",
+            "vb": "cleaned",
+            "obj": "the guest"
+        }
+    ],
+    [
+        {
+            "sub": "the toddlers",
+            "vb": "flew over",
+            "obj": "the castle"
+        },
+        {
+            "sub": "the sandbox",
+            "vb": "startled",
+            "obj": "the toddlers"
+        },
+        {
+            "sub": "the birds",
+            "vb": "hit",
+            "obj": "the sandbox"
+        },
+        {
+            "sub": "the slide",
+            "vb": "chased",
+            "obj": "the birds"
+        },
+        {
+            "sub": "the ball",
+            "vb": "supported",
+            "obj": "the slide"
+        },
+        {
+            "sub": "the kids",
+            "vb": "held",
+            "obj": "the ball"
+        },
+        {
+            "sub": "the seats",
+            "vb": "strained",
+            "obj": "the kids"
+        },
+        {
+            "sub": "the chains",
+            "vb": "creaked under",
+            "obj": "the seats"
+        },
+        {
+            "sub": "the weight",
+            "vb": "occupied",
+            "obj": "the chains"
+        },
+        {
+            "sub": "the swings",
+            "vb": "built",
+            "obj": "the weight"
+        },
+        {
+            "sub": "the children",
+            "vb": "entertained",
+            "obj": "the swings"
+        }
+    ],
+    [
+        {
+            "sub": "the routine",
+            "vb": "joined",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the class",
+            "vb": "supported",
+            "obj": "the routine"
+        },
+        {
+            "sub": "the newcomer",
+            "vb": "inspired",
+            "obj": "the class"
+        },
+        {
+            "sub": "the team",
+            "vb": "praised",
+            "obj": "the newcomer"
+        },
+        {
+            "sub": "the effort",
+            "vb": "impressed",
+            "obj": "the team"
+        },
+        {
+            "sub": "the coach",
+            "vb": "strengthened",
+            "obj": "the effort"
+        },
+        {
+            "sub": "the body",
+            "vb": "challenged",
+            "obj": "the coach"
+        },
+        {
+            "sub": "the muscles",
+            "vb": "lifted",
+            "obj": "the body"
+        },
+        {
+            "sub": "the weights",
+            "vb": "instructed",
+            "obj": "the muscles"
+        },
+        {
+            "sub": "the athlete",
+            "vb": "improved",
+            "obj": "the weights"
+        },
+        {
+            "sub": "the trainer",
+            "vb": "followed",
+            "obj": "the athlete"
+        }
+    ],
+    [
+        {
+            "sub": "the bread",
+            "vb": "supplied",
+            "obj": "the guest"
+        },
+        {
+            "sub": "the cook",
+            "vb": "filled",
+            "obj": "the bread"
+        },
+        {
+            "sub": "the pantry",
+            "vb": "stored",
+            "obj": "the cook"
+        },
+        {
+            "sub": "the ingredients",
+            "vb": "cleaned",
+            "obj": "the pantry"
+        },
+        {
+            "sub": "the kitchen",
+            "vb": "praised",
+            "obj": "the ingredients"
+        },
+        {
+            "sub": "the staff",
+            "vb": "thanked",
+            "obj": "the kitchen"
+        },
+        {
+            "sub": "the manager",
+            "vb": "tipped",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the waiter",
+            "vb": "delighted",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the customer",
+            "vb": "prepared",
+            "obj": "the waiter"
+        },
+        {
+            "sub": "the meal",
+            "vb": "satisfied",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the chef",
+            "vb": "baked",
+            "obj": "the meal"
+        }
+    ],
+    [
+        {
+            "sub": "the cafe",
+            "vb": "attracted",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "organized",
+            "obj": "the cafe"
+        },
+        {
+            "sub": "the event",
+            "vb": "thanked",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the manager",
+            "vb": "hugged",
+            "obj": "the event"
+        },
+        {
+            "sub": "the mother",
+            "vb": "delighted",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the child",
+            "vb": "served",
+            "obj": "the mother"
+        },
+        {
+            "sub": "the pastry",
+            "vb": "tipped",
+            "obj": "the child"
+        },
+        {
+            "sub": "the waiter",
+            "vb": "warmed",
+            "obj": "the pastry"
+        },
+        {
+            "sub": "the customer",
+            "vb": "brewed",
+            "obj": "the waiter"
+        },
+        {
+            "sub": "the coffee",
+            "vb": "inspired",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the barista",
+            "vb": "filled",
+            "obj": "the coffee"
+        }
+    ],
+    [
+        {
+            "sub": "the backdrop",
+            "vb": "featured",
+            "obj": "the scene"
+        },
+        {
+            "sub": "the set designer",
+            "vb": "praised",
+            "obj": "the backdrop"
+        },
+        {
+            "sub": "the production",
+            "vb": "impressed",
+            "obj": "the set designer"
+        },
+        {
+            "sub": "the critic",
+            "vb": "applauded",
+            "obj": "the production"
+        },
+        {
+            "sub": "the performance",
+            "vb": "captivated",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the audience",
+            "vb": "memorized",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the lines",
+            "vb": "cast",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the actor",
+            "vb": "inspired",
+            "obj": "the lines"
+        },
+        {
+            "sub": "the director",
+            "vb": "wrote",
+            "obj": "the actor"
+        },
+        {
+            "sub": "the script",
+            "vb": "enhanced",
+            "obj": "the director"
+        },
+        {
+            "sub": "the playwright",
+            "vb": "crafted",
+            "obj": "the script"
+        }
+    ],
+    [
+        {
+            "sub": "the award",
+            "vb": "reviewed",
+            "obj": "the director"
+        },
+        {
+            "sub": "the film",
+            "vb": "impressed",
+            "obj": "the award"
+        },
+        {
+            "sub": "the critic",
+            "vb": "applauded",
+            "obj": "the film"
+        },
+        {
+            "sub": "the performance",
+            "vb": "attracted",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the audience",
+            "vb": "funded",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the project",
+            "vb": "praised",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the producer",
+            "vb": "inspired",
+            "obj": "the project"
+        },
+        {
+            "sub": "the writer",
+            "vb": "memorized",
+            "obj": "the producer"
+        },
+        {
+            "sub": "the script",
+            "vb": "instructed",
+            "obj": "the writer"
+        },
+        {
+            "sub": "the actor",
+            "vb": "honored",
+            "obj": "the script"
+        },
+        {
+            "sub": "the director",
+            "vb": "won",
+            "obj": "the actor"
+        }
+    ],
+    [
+        {
+            "sub": "the manager",
+            "vb": "tipped",
+            "obj": "the salon"
+        },
+        {
+            "sub": "the assistant",
+            "vb": "impressed",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the customer",
+            "vb": "illuminated",
+            "obj": "the assistant"
+        },
+        {
+            "sub": "the products",
+            "vb": "reflected",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the light",
+            "vb": "admired",
+            "obj": "the products"
+        },
+        {
+            "sub": "the mirror",
+            "vb": "held",
+            "obj": "the light"
+        },
+        {
+            "sub": "the client",
+            "vb": "supported",
+            "obj": "the mirror"
+        },
+        {
+            "sub": "the chair",
+            "vb": "covered",
+            "obj": "the client"
+        },
+        {
+            "sub": "the floor",
+            "vb": "trimmed",
+            "obj": "the chair"
+        },
+        {
+            "sub": "the hair",
+            "vb": "closed",
+            "obj": "the floor"
+        },
+        {
+            "sub": "the stylist",
+            "vb": "thanked",
+            "obj": "the hair"
+        }
+    ],
+    [
+        {
+            "sub": "the visitors",
+            "vb": "illuminated",
+            "obj": "the stained glass"
+        },
+        {
+            "sub": "the chapel",
+            "vb": "held",
+            "obj": "the visitors"
+        },
+        {
+            "sub": "the candles",
+            "vb": "blessed",
+            "obj": "the chapel"
+        },
+        {
+            "sub": "the altar",
+            "vb": "assisted",
+            "obj": "the candles"
+        },
+        {
+            "sub": "the priest",
+            "vb": "moved",
+            "obj": "the altar"
+        },
+        {
+            "sub": "the deacon",
+            "vb": "delivered",
+            "obj": "the priest"
+        },
+        {
+            "sub": "the sermon",
+            "vb": "praised",
+            "obj": "the deacon"
+        },
+        {
+            "sub": "the pastor",
+            "vb": "inspired",
+            "obj": "the sermon"
+        },
+        {
+            "sub": "the congregation",
+            "vb": "sang",
+            "obj": "the pastor"
+        },
+        {
+            "sub": "the hymn",
+            "vb": "admired",
+            "obj": "the congregation"
+        },
+        {
+            "sub": "the choir",
+            "vb": "welcomed",
+            "obj": "the hymn"
+        }
+    ],
+    [
+        {
+            "sub": "the novice",
+            "vb": "illuminated",
+            "obj": "the tradition"
+        },
+        {
+            "sub": "the scripture",
+            "vb": "supported",
+            "obj": "the novice"
+        },
+        {
+            "sub": "the candle",
+            "vb": "admired",
+            "obj": "the scripture"
+        },
+        {
+            "sub": "the altar",
+            "vb": "blessed",
+            "obj": "the candle"
+        },
+        {
+            "sub": "the congregation",
+            "vb": "pleased",
+            "obj": "the altar"
+        },
+        {
+            "sub": "the priest",
+            "vb": "donated",
+            "obj": "the congregation"
+        },
+        {
+            "sub": "the offering",
+            "vb": "inspired",
+            "obj": "the priest"
+        },
+        {
+            "sub": "the pilgrim",
+            "vb": "housed",
+            "obj": "the offering"
+        },
+        {
+            "sub": "the statue",
+            "vb": "entered",
+            "obj": "the pilgrim"
+        },
+        {
+            "sub": "the temple",
+            "vb": "respected",
+            "obj": "the statue"
+        },
+        {
+            "sub": "the monk",
+            "vb": "guided",
+            "obj": "the temple"
+        }
+    ],
+    [
+        {
+            "sub": "the scenes",
+            "vb": "impressed",
+            "obj": "the essence"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "displayed",
+            "obj": "the scenes"
+        },
+        {
+            "sub": "the crafts",
+            "vb": "visited",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the stalls",
+            "vb": "satisfied",
+            "obj": "the crafts"
+        },
+        {
+            "sub": "the families",
+            "vb": "carried",
+            "obj": "the stalls"
+        },
+        {
+            "sub": "the groceries",
+            "vb": "filled",
+            "obj": "the families"
+        },
+        {
+            "sub": "the baskets",
+            "vb": "bought",
+            "obj": "the groceries"
+        },
+        {
+            "sub": "the vegetables",
+            "vb": "attracted",
+            "obj": "the baskets"
+        },
+        {
+            "sub": "the customers",
+            "vb": "sold",
+            "obj": "the vegetables"
+        },
+        {
+            "sub": "the apples",
+            "vb": "captured",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the vendor",
+            "vb": "photographed",
+            "obj": "the apples"
+        }
+    ],
+    [
+        {
+            "sub": "the friend",
+            "vb": "hugged",
+            "obj": "the shopper"
+        },
+        {
+            "sub": "the teddy bear",
+            "vb": "delighted",
+            "obj": "the friend"
+        },
+        {
+            "sub": "the child",
+            "vb": "purchased",
+            "obj": "the teddy bear"
+        },
+        {
+            "sub": "the gift",
+            "vb": "impressed",
+            "obj": "the child"
+        },
+        {
+            "sub": "the customer",
+            "vb": "displayed",
+            "obj": "the gift"
+        },
+        {
+            "sub": "the merchandise",
+            "vb": "visited",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the store",
+            "vb": "attracted",
+            "obj": "the merchandise"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "hosted",
+            "obj": "the store"
+        },
+        {
+            "sub": "the event",
+            "vb": "entered",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the mall",
+            "vb": "thanked",
+            "obj": "the event"
+        },
+        {
+            "sub": "the shopper",
+            "vb": "comforted",
+            "obj": "the mall"
+        }
+    ],
+    [
+        {
+            "sub": "the exhibit",
+            "vb": "fascinated",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the visitor",
+            "vb": "showcased",
+            "obj": "the exhibit"
+        },
+        {
+            "sub": "the sculpture",
+            "vb": "praised",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the gallery",
+            "vb": "impressed",
+            "obj": "the sculpture"
+        },
+        {
+            "sub": "the critic",
+            "vb": "constructed",
+            "obj": "the gallery"
+        },
+        {
+            "sub": "the model",
+            "vb": "guided",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the architect",
+            "vb": "sketched",
+            "obj": "the model"
+        },
+        {
+            "sub": "the blueprint",
+            "vb": "inspired",
+            "obj": "the architect"
+        },
+        {
+            "sub": "the designer",
+            "vb": "painted",
+            "obj": "the blueprint"
+        },
+        {
+            "sub": "the canvas",
+            "vb": "captivated",
+            "obj": "the designer"
+        },
+        {
+            "sub": "the artist",
+            "vb": "photographed",
+            "obj": "the canvas"
+        }
+    ],
+    [
+        {
+            "sub": "the anchor",
+            "vb": "intrigued",
+            "obj": "the broadcast"
+        },
+        {
+            "sub": "the audience",
+            "vb": "drafted",
+            "obj": "the anchor"
+        },
+        {
+            "sub": "the story",
+            "vb": "inspired",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the writer",
+            "vb": "captured",
+            "obj": "the story"
+        },
+        {
+            "sub": "the moment",
+            "vb": "thanked",
+            "obj": "the writer"
+        },
+        {
+            "sub": "the photographer",
+            "vb": "praised",
+            "obj": "the moment"
+        },
+        {
+            "sub": "the journalist",
+            "vb": "informed",
+            "obj": "the photographer"
+        },
+        {
+            "sub": "the readers",
+            "vb": "approved",
+            "obj": "the journalist"
+        },
+        {
+            "sub": "the article",
+            "vb": "interviewed",
+            "obj": "the readers"
+        },
+        {
+            "sub": "the editor",
+            "vb": "concluded",
+            "obj": "the article"
+        },
+        {
+            "sub": "the reporter",
+            "vb": "applauded",
+            "obj": "the editor"
+        }
+    ],
+    [
+        {
+            "sub": "the shelf",
+            "vb": "leaned against",
+            "obj": "the paint cans"
+        },
+        {
+            "sub": "the wall",
+            "vb": "parked",
+            "obj": "the shelf"
+        },
+        {
+            "sub": "the bicycle",
+            "vb": "impressed",
+            "obj": "the wall"
+        },
+        {
+            "sub": "the rider",
+            "vb": "started",
+            "obj": "the bicycle"
+        },
+        {
+            "sub": "the motorcycle",
+            "vb": "charged",
+            "obj": "the rider"
+        },
+        {
+            "sub": "the battery",
+            "vb": "powered",
+            "obj": "the motorcycle"
+        },
+        {
+            "sub": "the generator",
+            "vb": "fixed",
+            "obj": "the battery"
+        },
+        {
+            "sub": "the engine",
+            "vb": "transported",
+            "obj": "the generator"
+        },
+        {
+            "sub": "the tools",
+            "vb": "repaired",
+            "obj": "the engine"
+        },
+        {
+            "sub": "the car",
+            "vb": "held",
+            "obj": "the tools"
+        },
+        {
+            "sub": "the mechanic",
+            "vb": "supported",
+            "obj": "the car"
+        }
+    ],
+    [
+        {
+            "sub": "the commentators",
+            "vb": "supported",
+            "obj": "the stadium"
+        },
+        {
+            "sub": "the game",
+            "vb": "surrounded",
+            "obj": "the commentators"
+        },
+        {
+            "sub": "the field",
+            "vb": "filled",
+            "obj": "the game"
+        },
+        {
+            "sub": "the seats",
+            "vb": "entertained",
+            "obj": "the field"
+        },
+        {
+            "sub": "the fans",
+            "vb": "inspired",
+            "obj": "the seats"
+        },
+        {
+            "sub": "the players",
+            "vb": "played",
+            "obj": "the fans"
+        },
+        {
+            "sub": "the anthem",
+            "vb": "cheered",
+            "obj": "the players"
+        },
+        {
+            "sub": "the band",
+            "vb": "thrilled",
+            "obj": "the anthem"
+        },
+        {
+            "sub": "the audience",
+            "vb": "hosted",
+            "obj": "the band"
+        },
+        {
+            "sub": "the concert",
+            "vb": "praised",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the stadium",
+            "vb": "excited",
+            "obj": "the concert"
+        }
+    ],
+    [
+        {
+            "sub": "the horse",
+            "vb": "roared at",
+            "obj": "the performer"
+        },
+        {
+            "sub": "the tamer",
+            "vb": "guided",
+            "obj": "the horse"
+        },
+        {
+            "sub": "the lion",
+            "vb": "delighted",
+            "obj": "the tamer"
+        },
+        {
+            "sub": "the trainer",
+            "vb": "mystified",
+            "obj": "the lion"
+        },
+        {
+            "sub": "the elephant",
+            "vb": "impressed",
+            "obj": "the trainer"
+        },
+        {
+            "sub": "the magician",
+            "vb": "amazed",
+            "obj": "the elephant"
+        },
+        {
+            "sub": "the juggler",
+            "vb": "applauded",
+            "obj": "the magician"
+        },
+        {
+            "sub": "the acrobat",
+            "vb": "entertained",
+            "obj": "the juggler"
+        },
+        {
+            "sub": "the audience",
+            "vb": "announced",
+            "obj": "the acrobat"
+        },
+        {
+            "sub": "the clown",
+            "vb": "carried",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the ringmaster",
+            "vb": "calmed",
+            "obj": "the clown"
+        }
+    ],
+    [
+        {
+            "sub": "the teacher",
+            "vb": "drew",
+            "obj": "the class"
+        },
+        {
+            "sub": "the picture",
+            "vb": "fascinated",
+            "obj": "the teacher"
+        },
+        {
+            "sub": "the preschooler",
+            "vb": "read",
+            "obj": "the picture"
+        },
+        {
+            "sub": "the storybook",
+            "vb": "smiled at",
+            "obj": "the preschooler"
+        },
+        {
+            "sub": "the caretaker",
+            "vb": "comforted",
+            "obj": "the storybook"
+        },
+        {
+            "sub": "the baby",
+            "vb": "hugged",
+            "obj": "the caretaker"
+        },
+        {
+            "sub": "the teddy bear",
+            "vb": "entertained",
+            "obj": "the baby"
+        },
+        {
+            "sub": "the toddlers",
+            "vb": "played with",
+            "obj": "the teddy bear"
+        },
+        {
+            "sub": "the toys",
+            "vb": "welcomed",
+            "obj": "the toddlers"
+        },
+        {
+            "sub": "the children",
+            "vb": "praised",
+            "obj": "the toys"
+        },
+        {
+            "sub": "the nursery",
+            "vb": "impressed",
+            "obj": "the children"
+        }
+    ],
+    [
+        {
+            "sub": "the classroom",
+            "vb": "thanked",
+            "obj": "the teacher"
+        },
+        {
+            "sub": "the staff",
+            "vb": "impressed",
+            "obj": "the classroom"
+        },
+        {
+            "sub": "the parents",
+            "vb": "colored",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the paper",
+            "vb": "shared",
+            "obj": "the parents"
+        },
+        {
+            "sub": "the crayons",
+            "vb": "comforted",
+            "obj": "the paper"
+        },
+        {
+            "sub": "the boy",
+            "vb": "hugged",
+            "obj": "the crayons"
+        },
+        {
+            "sub": "the teddy bear",
+            "vb": "entertained",
+            "obj": "the boy"
+        },
+        {
+            "sub": "the toddlers",
+            "vb": "played with",
+            "obj": "the teddy bear"
+        },
+        {
+            "sub": "the toys",
+            "vb": "welcomed",
+            "obj": "the toddlers"
+        },
+        {
+            "sub": "the children",
+            "vb": "inspired",
+            "obj": "the toys"
+        },
+        {
+            "sub": "the teacher",
+            "vb": "organized",
+            "obj": "the children"
+        }
+    ],
+    [
+        {
+            "sub": "the department",
+            "vb": "awarded",
+            "obj": "the success"
+        },
+        {
+            "sub": "the grant",
+            "vb": "impressed",
+            "obj": "the department"
+        },
+        {
+            "sub": "the committee",
+            "vb": "discovered",
+            "obj": "the grant"
+        },
+        {
+            "sub": "the solution",
+            "vb": "supported",
+            "obj": "the committee"
+        },
+        {
+            "sub": "the research",
+            "vb": "donated",
+            "obj": "the solution"
+        },
+        {
+            "sub": "the funds",
+            "vb": "attracted",
+            "obj": "the research"
+        },
+        {
+            "sub": "the alumni",
+            "vb": "organized",
+            "obj": "the funds"
+        },
+        {
+            "sub": "the event",
+            "vb": "taught",
+            "obj": "the alumni"
+        },
+        {
+            "sub": "the students",
+            "vb": "welcomed",
+            "obj": "the event"
+        },
+        {
+            "sub": "the professor",
+            "vb": "celebrated",
+            "obj": "the students"
+        },
+        {
+            "sub": "the university",
+            "vb": "benefited",
+            "obj": "the professor"
+        }
+    ],
+    [
+        {
+            "sub": "the talent",
+            "vb": "guided",
+            "obj": "the community"
+        },
+        {
+            "sub": "the project",
+            "vb": "respected",
+            "obj": "the talent"
+        },
+        {
+            "sub": "the mentor",
+            "vb": "motivated",
+            "obj": "the project"
+        },
+        {
+            "sub": "the class",
+            "vb": "praised",
+            "obj": "the mentor"
+        },
+        {
+            "sub": "the effort",
+            "vb": "impressed",
+            "obj": "the class"
+        },
+        {
+            "sub": "the principal",
+            "vb": "absorbed",
+            "obj": "the effort"
+        },
+        {
+            "sub": "the knowledge",
+            "vb": "challenged",
+            "obj": "the principal"
+        },
+        {
+            "sub": "the minds",
+            "vb": "completed",
+            "obj": "the knowledge"
+        },
+        {
+            "sub": "the assignment",
+            "vb": "instructed",
+            "obj": "the minds"
+        },
+        {
+            "sub": "the students",
+            "vb": "inspired",
+            "obj": "the assignment"
+        },
+        {
+            "sub": "the teacher",
+            "vb": "showcased",
+            "obj": "the students"
+        }
+    ],
+    [
+        {
+            "sub": "the professor",
+            "vb": "attended",
+            "obj": "the research"
+        },
+        {
+            "sub": "the lecture",
+            "vb": "led",
+            "obj": "the professor"
+        },
+        {
+            "sub": "the guests",
+            "vb": "decorated",
+            "obj": "the lecture"
+        },
+        {
+            "sub": "the hallway",
+            "vb": "painted",
+            "obj": "the guests"
+        },
+        {
+            "sub": "the mural",
+            "vb": "inspired",
+            "obj": "the hallway"
+        },
+        {
+            "sub": "the artist",
+            "vb": "admired",
+            "obj": "the mural"
+        },
+        {
+            "sub": "the architecture",
+            "vb": "attracted",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the visitors",
+            "vb": "organized",
+            "obj": "the architecture"
+        },
+        {
+            "sub": "the event",
+            "vb": "housed",
+            "obj": "the visitors"
+        },
+        {
+            "sub": "the students",
+            "vb": "praised",
+            "obj": "the event"
+        },
+        {
+            "sub": "the dormitory",
+            "vb": "impressed",
+            "obj": "the students"
+        }
+    ],
+    [
+        {
+            "sub": "the cat",
+            "vb": "folded",
+            "obj": "the rug"
+        },
+        {
+            "sub": "the blanket",
+            "vb": "entertained",
+            "obj": "the cat"
+        },
+        {
+            "sub": "the reader",
+            "vb": "illuminated",
+            "obj": "the blanket"
+        },
+        {
+            "sub": "the book",
+            "vb": "held",
+            "obj": "the reader"
+        },
+        {
+            "sub": "the lamp",
+            "vb": "dreamed about",
+            "obj": "the book"
+        },
+        {
+            "sub": "the nightstand",
+            "vb": "cradled",
+            "obj": "the lamp"
+        },
+        {
+            "sub": "the head",
+            "vb": "adjusted",
+            "obj": "the nightstand"
+        },
+        {
+            "sub": "the pillow",
+            "vb": "cushioned",
+            "obj": "the head"
+        },
+        {
+            "sub": "the sleeper",
+            "vb": "supported",
+            "obj": "the pillow"
+        },
+        {
+            "sub": "the mattress",
+            "vb": "purred on",
+            "obj": "the sleeper"
+        },
+        {
+            "sub": "the bed",
+            "vb": "covered",
+            "obj": "the mattress"
+        }
+    ],
+    [
+        {
+            "sub": "the garden",
+            "vb": "blocked",
+            "obj": "the bird"
+        },
+        {
+            "sub": "the window",
+            "vb": "sprayed",
+            "obj": "the garden"
+        },
+        {
+            "sub": "the curtain",
+            "vb": "illuminated",
+            "obj": "the window"
+        },
+        {
+            "sub": "the shower",
+            "vb": "reflected",
+            "obj": "the curtain"
+        },
+        {
+            "sub": "the light",
+            "vb": "dried",
+            "obj": "the shower"
+        },
+        {
+            "sub": "the mirror",
+            "vb": "soaked",
+            "obj": "the light"
+        },
+        {
+            "sub": "the towel",
+            "vb": "overflowed",
+            "obj": "the mirror"
+        },
+        {
+            "sub": "the floor",
+            "vb": "filled",
+            "obj": "the towel"
+        },
+        {
+            "sub": "the bathtub",
+            "vb": "fixed",
+            "obj": "the floor"
+        },
+        {
+            "sub": "the faucet",
+            "vb": "attracted",
+            "obj": "the bathtub"
+        },
+        {
+            "sub": "the plumber",
+            "vb": "revealed",
+            "obj": "the faucet"
+        }
+    ],
+    [
+        {
+            "sub": "the fireplace",
+            "vb": "adorned",
+            "obj": "the guests"
+        },
+        {
+            "sub": "the wall",
+            "vb": "painted",
+            "obj": "the fireplace"
+        },
+        {
+            "sub": "the portrait",
+            "vb": "inspired",
+            "obj": "the wall"
+        },
+        {
+            "sub": "the artist",
+            "vb": "framed",
+            "obj": "the portrait"
+        },
+        {
+            "sub": "the view",
+            "vb": "covered",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the windows",
+            "vb": "matched",
+            "obj": "the view"
+        },
+        {
+            "sub": "the curtains",
+            "vb": "supported",
+            "obj": "the windows"
+        },
+        {
+            "sub": "the cushions",
+            "vb": "featured",
+            "obj": "the curtains"
+        },
+        {
+            "sub": "the sofa",
+            "vb": "decorated",
+            "obj": "the cushions"
+        },
+        {
+            "sub": "the living room",
+            "vb": "warmed",
+            "obj": "the sofa"
+        },
+        {
+            "sub": "the designer",
+            "vb": "enclosed",
+            "obj": "the living room"
+        }
+    ],
+    [
+        {
+            "sub": "the heater",
+            "vb": "filled",
+            "obj": "the room"
+        },
+        {
+            "sub": "the tank",
+            "vb": "carried",
+            "obj": "the heater"
+        },
+        {
+            "sub": "the water",
+            "vb": "fixed",
+            "obj": "the tank"
+        },
+        {
+            "sub": "the pipes",
+            "vb": "contained",
+            "obj": "the water"
+        },
+        {
+            "sub": "the tools",
+            "vb": "held",
+            "obj": "the pipes"
+        },
+        {
+            "sub": "the boxes",
+            "vb": "supported",
+            "obj": "the tools"
+        },
+        {
+            "sub": "the shelves",
+            "vb": "covered",
+            "obj": "the boxes"
+        },
+        {
+            "sub": "the floor",
+            "vb": "stored",
+            "obj": "the shelves"
+        },
+        {
+            "sub": "the furniture",
+            "vb": "renovated",
+            "obj": "the floor"
+        },
+        {
+            "sub": "the basement",
+            "vb": "warmed",
+            "obj": "the furniture"
+        },
+        {
+            "sub": "the contractor",
+            "vb": "supplied",
+            "obj": "the basement"
+        }
+    ],
+    [
+        {
+            "sub": "the cat",
+            "vb": "attracted",
+            "obj": "the attic"
+        },
+        {
+            "sub": "the bats",
+            "vb": "trapped",
+            "obj": "the cat"
+        },
+        {
+            "sub": "the insects",
+            "vb": "hid",
+            "obj": "the bats"
+        },
+        {
+            "sub": "the cobwebs",
+            "vb": "explored",
+            "obj": "the insects"
+        },
+        {
+            "sub": "the corners",
+            "vb": "intrigued",
+            "obj": "the cobwebs"
+        },
+        {
+            "sub": "the child",
+            "vb": "drafted",
+            "obj": "the corners"
+        },
+        {
+            "sub": "the story",
+            "vb": "inspired",
+            "obj": "the child"
+        },
+        {
+            "sub": "the writer",
+            "vb": "contained",
+            "obj": "the story"
+        },
+        {
+            "sub": "the books",
+            "vb": "stored",
+            "obj": "the writer"
+        },
+        {
+            "sub": "the boxes",
+            "vb": "fled",
+            "obj": "the books"
+        },
+        {
+            "sub": "the attic",
+            "vb": "startled",
+            "obj": "the boxes"
+        }
+    ],
+    [
+        {
+            "sub": "the orders",
+            "vb": "processed",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the materials",
+            "vb": "operated",
+            "obj": "the orders"
+        },
+        {
+            "sub": "the machinery",
+            "vb": "housed",
+            "obj": "the materials"
+        },
+        {
+            "sub": "the workers",
+            "vb": "enclosed",
+            "obj": "the machinery"
+        },
+        {
+            "sub": "the space",
+            "vb": "lined",
+            "obj": "the workers"
+        },
+        {
+            "sub": "the walls",
+            "vb": "filled",
+            "obj": "the space"
+        },
+        {
+            "sub": "the shelves",
+            "vb": "contained",
+            "obj": "the walls"
+        },
+        {
+            "sub": "the products",
+            "vb": "supported",
+            "obj": "the shelves"
+        },
+        {
+            "sub": "the boxes",
+            "vb": "moved",
+            "obj": "the products"
+        },
+        {
+            "sub": "the pallet",
+            "vb": "satisfied",
+            "obj": "the boxes"
+        },
+        {
+            "sub": "the forklift",
+            "vb": "supplied",
+            "obj": "the pallet"
+        }
+    ],
+    [
+        {
+            "sub": "the bird",
+            "vb": "pollinated",
+            "obj": "the seeds"
+        },
+        {
+            "sub": "the fruit",
+            "vb": "attracted",
+            "obj": "the bird"
+        },
+        {
+            "sub": "the bee",
+            "vb": "held",
+            "obj": "the fruit"
+        },
+        {
+            "sub": "the flower",
+            "vb": "supported",
+            "obj": "the bee"
+        },
+        {
+            "sub": "the stem",
+            "vb": "nourished",
+            "obj": "the flower"
+        },
+        {
+            "sub": "the roots",
+            "vb": "warmed",
+            "obj": "the stem"
+        },
+        {
+            "sub": "the soil",
+            "vb": "absorbed",
+            "obj": "the roots"
+        },
+        {
+            "sub": "the sunlight",
+            "vb": "sprouted",
+            "obj": "the soil"
+        },
+        {
+            "sub": "the leaves",
+            "vb": "planted",
+            "obj": "the sunlight"
+        },
+        {
+            "sub": "the seedling",
+            "vb": "spread",
+            "obj": "the leaves"
+        },
+        {
+            "sub": "the gardener",
+            "vb": "fed",
+            "obj": "the seedling"
+        }
+    ],
+    [
+        {
+            "sub": "the findings",
+            "vb": "fascinated",
+            "obj": "the public"
+        },
+        {
+            "sub": "the scientist",
+            "vb": "magnified",
+            "obj": "the findings"
+        },
+        {
+            "sub": "the planets",
+            "vb": "housed",
+            "obj": "the scientist"
+        },
+        {
+            "sub": "the telescope",
+            "vb": "visited",
+            "obj": "the planets"
+        },
+        {
+            "sub": "the observatory",
+            "vb": "guided",
+            "obj": "the telescope"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "described",
+            "obj": "the observatory"
+        },
+        {
+            "sub": "the moon",
+            "vb": "inspired",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the poet",
+            "vb": "illuminated",
+            "obj": "the moon"
+        },
+        {
+            "sub": "the night",
+            "vb": "studied",
+            "obj": "the poet"
+        },
+        {
+            "sub": "the stars",
+            "vb": "intrigued",
+            "obj": "the night"
+        },
+        {
+            "sub": "the astronomer",
+            "vb": "published",
+            "obj": "the stars"
+        }
+    ],
+    [
+        {
+            "sub": "the trainer",
+            "vb": "watched",
+            "obj": "the seal"
+        },
+        {
+            "sub": "the dolphin",
+            "vb": "entertained",
+            "obj": "the trainer"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "fed",
+            "obj": "the dolphin"
+        },
+        {
+            "sub": "the turtle",
+            "vb": "mesmerized",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the child",
+            "vb": "admired",
+            "obj": "the turtle"
+        },
+        {
+            "sub": "the jellyfish",
+            "vb": "attracted",
+            "obj": "the child"
+        },
+        {
+            "sub": "the visitor",
+            "vb": "sheltered",
+            "obj": "the jellyfish"
+        },
+        {
+            "sub": "the fish",
+            "vb": "housed",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the coral",
+            "vb": "cleaned",
+            "obj": "the fish"
+        },
+        {
+            "sub": "the tank",
+            "vb": "taught",
+            "obj": "the coral"
+        },
+        {
+            "sub": "the diver",
+            "vb": "splashed",
+            "obj": "the tank"
+        }
+    ],
+    [
+        {
+            "sub": "the locomotive",
+            "vb": "checked",
+            "obj": "the station"
+        },
+        {
+            "sub": "the engine",
+            "vb": "waved at",
+            "obj": "the locomotive"
+        },
+        {
+            "sub": "the engineer",
+            "vb": "delighted",
+            "obj": "the engine"
+        },
+        {
+            "sub": "the children",
+            "vb": "sold",
+            "obj": "the engineer"
+        },
+        {
+            "sub": "the snacks",
+            "vb": "hosted",
+            "obj": "the children"
+        },
+        {
+            "sub": "the vendors",
+            "vb": "reached",
+            "obj": "the snacks"
+        },
+        {
+            "sub": "the platform",
+            "vb": "boarded",
+            "obj": "the vendors"
+        },
+        {
+            "sub": "the train",
+            "vb": "surprised",
+            "obj": "the platform"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "announced",
+            "obj": "the train"
+        },
+        {
+            "sub": "the arrival",
+            "vb": "departed",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the conductor",
+            "vb": "powered",
+            "obj": "the arrival"
+        }
+    ],
+    [
+        {
+            "sub": "the station",
+            "vb": "informed",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the riders",
+            "vb": "read",
+            "obj": "the station"
+        },
+        {
+            "sub": "the newspaper",
+            "vb": "cushioned",
+            "obj": "the riders"
+        },
+        {
+            "sub": "the travelers",
+            "vb": "filled",
+            "obj": "the newspaper"
+        },
+        {
+            "sub": "the seats",
+            "vb": "carried",
+            "obj": "the travelers"
+        },
+        {
+            "sub": "the commuters",
+            "vb": "supported",
+            "obj": "the seats"
+        },
+        {
+            "sub": "the train",
+            "vb": "crowded",
+            "obj": "the commuters"
+        },
+        {
+            "sub": "the platform",
+            "vb": "frustrated",
+            "obj": "the train"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "announced",
+            "obj": "the platform"
+        },
+        {
+            "sub": "the delay",
+            "vb": "welcomed",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the conductor",
+            "vb": "exited",
+            "obj": "the delay"
+        }
+    ],
+    [
+        {
+            "sub": "the stops",
+            "vb": "checked",
+            "obj": "the destination"
+        },
+        {
+            "sub": "the schedule",
+            "vb": "asked",
+            "obj": "the stops"
+        },
+        {
+            "sub": "the conductor",
+            "vb": "surprised",
+            "obj": "the schedule"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "announced",
+            "obj": "the conductor"
+        },
+        {
+            "sub": "the arrival",
+            "vb": "passed",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the station",
+            "vb": "navigated",
+            "obj": "the arrival"
+        },
+        {
+            "sub": "the route",
+            "vb": "greeted",
+            "obj": "the station"
+        },
+        {
+            "sub": "the driver",
+            "vb": "picked up",
+            "obj": "the route"
+        },
+        {
+            "sub": "the passenger",
+            "vb": "waited for",
+            "obj": "the driver"
+        },
+        {
+            "sub": "the bus",
+            "vb": "included",
+            "obj": "the passenger"
+        },
+        {
+            "sub": "the commuter",
+            "vb": "listed",
+            "obj": "the bus"
+        }
+    ],
+    [
+        {
+            "sub": "the documents",
+            "vb": "cleared",
+            "obj": "the ownership"
+        },
+        {
+            "sub": "the inspector",
+            "vb": "passed",
+            "obj": "the documents"
+        },
+        {
+            "sub": "the checkpoint",
+            "vb": "followed",
+            "obj": "the inspector"
+        },
+        {
+            "sub": "the route",
+            "vb": "led",
+            "obj": "the checkpoint"
+        },
+        {
+            "sub": "the convoy",
+            "vb": "navigated",
+            "obj": "the route"
+        },
+        {
+            "sub": "the road",
+            "vb": "admired",
+            "obj": "the convoy"
+        },
+        {
+            "sub": "the driver",
+            "vb": "transported",
+            "obj": "the road"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "powered",
+            "obj": "the driver"
+        },
+        {
+            "sub": "the vehicle",
+            "vb": "repaired",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the engine",
+            "vb": "verified",
+            "obj": "the vehicle"
+        },
+        {
+            "sub": "the mechanic",
+            "vb": "examined",
+            "obj": "the engine"
+        }
+    ],
+    [
+        {
+            "sub": "the produce",
+            "vb": "attracted",
+            "obj": "the community"
+        },
+        {
+            "sub": "the customers",
+            "vb": "reached",
+            "obj": "the produce"
+        },
+        {
+            "sub": "the market",
+            "vb": "transported",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the goods",
+            "vb": "repaired",
+            "obj": "the market"
+        },
+        {
+            "sub": "the vehicle",
+            "vb": "sold",
+            "obj": "the goods"
+        },
+        {
+            "sub": "the equipment",
+            "vb": "supplied",
+            "obj": "the vehicle"
+        },
+        {
+            "sub": "the store",
+            "vb": "filled",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the warehouse",
+            "vb": "carried",
+            "obj": "the store"
+        },
+        {
+            "sub": "the cargo",
+            "vb": "parked",
+            "obj": "the warehouse"
+        },
+        {
+            "sub": "the truck",
+            "vb": "satisfied",
+            "obj": "the cargo"
+        },
+        {
+            "sub": "the driver",
+            "vb": "bought",
+            "obj": "the truck"
+        }
+    ],
+    [
+        {
+            "sub": "the success",
+            "vb": "led",
+            "obj": "the community"
+        },
+        {
+            "sub": "the team",
+            "vb": "thanked",
+            "obj": "the success"
+        },
+        {
+            "sub": "the guide",
+            "vb": "saved",
+            "obj": "the team"
+        },
+        {
+            "sub": "the climber",
+            "vb": "involved",
+            "obj": "the guide"
+        },
+        {
+            "sub": "the rescue",
+            "vb": "coordinated",
+            "obj": "the climber"
+        },
+        {
+            "sub": "the mission",
+            "vb": "radioed",
+            "obj": "the rescue"
+        },
+        {
+            "sub": "the base",
+            "vb": "treated",
+            "obj": "the mission"
+        },
+        {
+            "sub": "the soldier",
+            "vb": "transported",
+            "obj": "the base"
+        },
+        {
+            "sub": "the medic",
+            "vb": "flew",
+            "obj": "the soldier"
+        },
+        {
+            "sub": "the helicopter",
+            "vb": "inspired",
+            "obj": "the medic"
+        },
+        {
+            "sub": "the pilot",
+            "vb": "celebrated",
+            "obj": "the helicopter"
+        }
+    ],
+    [
+        {
+            "sub": "the journey",
+            "vb": "caught",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the wind",
+            "vb": "hoisted",
+            "obj": "the journey"
+        },
+        {
+            "sub": "the sails",
+            "vb": "supported",
+            "obj": "the wind"
+        },
+        {
+            "sub": "the crew",
+            "vb": "boarded",
+            "obj": "the sails"
+        },
+        {
+            "sub": "the deck",
+            "vb": "attracted",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the pirates",
+            "vb": "secured",
+            "obj": "the deck"
+        },
+        {
+            "sub": "the treasure",
+            "vb": "filled",
+            "obj": "the pirates"
+        },
+        {
+            "sub": "the hold",
+            "vb": "carried",
+            "obj": "the treasure"
+        },
+        {
+            "sub": "the cargo",
+            "vb": "steered",
+            "obj": "the hold"
+        },
+        {
+            "sub": "the vessel",
+            "vb": "thrilled",
+            "obj": "the cargo"
+        },
+        {
+            "sub": "the captain",
+            "vb": "propelled",
+            "obj": "the vessel"
+        }
+    ],
+    [
+        {
+            "sub": "the public",
+            "vb": "documented",
+            "obj": "the expedition"
+        },
+        {
+            "sub": "the findings",
+            "vb": "amazed",
+            "obj": "the public"
+        },
+        {
+            "sub": "the scientists",
+            "vb": "celebrated",
+            "obj": "the findings"
+        },
+        {
+            "sub": "the discovery",
+            "vb": "fascinated",
+            "obj": "the scientists"
+        },
+        {
+            "sub": "the crew",
+            "vb": "contained",
+            "obj": "the discovery"
+        },
+        {
+            "sub": "the treasure",
+            "vb": "concealed",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the wreck",
+            "vb": "revealed",
+            "obj": "the treasure"
+        },
+        {
+            "sub": "the trench",
+            "vb": "explored",
+            "obj": "the wreck"
+        },
+        {
+            "sub": "the ocean",
+            "vb": "navigated",
+            "obj": "the trench"
+        },
+        {
+            "sub": "the submarine",
+            "vb": "supported",
+            "obj": "the ocean"
+        },
+        {
+            "sub": "the captain",
+            "vb": "intrigued",
+            "obj": "the submarine"
+        }
+    ],
+    [
+        {
+            "sub": "the historian",
+            "vb": "contained",
+            "obj": "the legends"
+        },
+        {
+            "sub": "the treasures",
+            "vb": "explored",
+            "obj": "the historian"
+        },
+        {
+            "sub": "the chambers",
+            "vb": "enchanted",
+            "obj": "the treasures"
+        },
+        {
+            "sub": "the visitors",
+            "vb": "surrounded",
+            "obj": "the chambers"
+        },
+        {
+            "sub": "the fountain",
+            "vb": "admired",
+            "obj": "the visitors"
+        },
+        {
+            "sub": "the garden",
+            "vb": "guarded",
+            "obj": "the fountain"
+        },
+        {
+            "sub": "the princess",
+            "vb": "sheltered",
+            "obj": "the garden"
+        },
+        {
+            "sub": "the knight",
+            "vb": "housed",
+            "obj": "the princess"
+        },
+        {
+            "sub": "the castle",
+            "vb": "ruled",
+            "obj": "the knight"
+        },
+        {
+            "sub": "the kingdom",
+            "vb": "documented",
+            "obj": "the castle"
+        },
+        {
+            "sub": "the king",
+            "vb": "fascinated",
+            "obj": "the kingdom"
+        }
+    ],
+    [
+        {
+            "sub": "the ambassador",
+            "vb": "depicted",
+            "obj": "the kingdom"
+        },
+        {
+            "sub": "the prince",
+            "vb": "admired",
+            "obj": "the ambassador"
+        },
+        {
+            "sub": "the artwork",
+            "vb": "entertained",
+            "obj": "the prince"
+        },
+        {
+            "sub": "the guests",
+            "vb": "hosted",
+            "obj": "the artwork"
+        },
+        {
+            "sub": "the banquet",
+            "vb": "illuminated",
+            "obj": "the guests"
+        },
+        {
+            "sub": "the ballroom",
+            "vb": "polished",
+            "obj": "the banquet"
+        },
+        {
+            "sub": "the chandelier",
+            "vb": "instructed",
+            "obj": "the ballroom"
+        },
+        {
+            "sub": "the servant",
+            "vb": "counseled",
+            "obj": "the chandelier"
+        },
+        {
+            "sub": "the queen",
+            "vb": "summoned",
+            "obj": "the servant"
+        },
+        {
+            "sub": "the advisor",
+            "vb": "praised",
+            "obj": "the queen"
+        },
+        {
+            "sub": "the king",
+            "vb": "greeted",
+            "obj": "the advisor"
+        }
+    ],
+    [
+        {
+            "sub": "the retreat",
+            "vb": "overwhelmed",
+            "obj": "the survivors"
+        },
+        {
+            "sub": "the commander",
+            "vb": "increased",
+            "obj": "the retreat"
+        },
+        {
+            "sub": "the pressure",
+            "vb": "weakened",
+            "obj": "the commander"
+        },
+        {
+            "sub": "the defenses",
+            "vb": "withstood",
+            "obj": "the pressure"
+        },
+        {
+            "sub": "the assault",
+            "vb": "defended",
+            "obj": "the defenses"
+        },
+        {
+            "sub": "the gate",
+            "vb": "protected",
+            "obj": "the assault"
+        },
+        {
+            "sub": "the soldiers",
+            "vb": "breached",
+            "obj": "the gate"
+        },
+        {
+            "sub": "the walls",
+            "vb": "attracted",
+            "obj": "the soldiers"
+        },
+        {
+            "sub": "the thieves",
+            "vb": "guarded",
+            "obj": "the walls"
+        },
+        {
+            "sub": "the treasure",
+            "vb": "saved",
+            "obj": "the thieves"
+        },
+        {
+            "sub": "the fortress",
+            "vb": "ordered",
+            "obj": "the treasure"
+        }
+    ],
+    [
+        {
+            "sub": "the herbs",
+            "vb": "tended",
+            "obj": "the pilgrim"
+        },
+        {
+            "sub": "the garden",
+            "vb": "instructed",
+            "obj": "the herbs"
+        },
+        {
+            "sub": "the brother",
+            "vb": "inspired",
+            "obj": "the garden"
+        },
+        {
+            "sub": "the abbot",
+            "vb": "illuminated",
+            "obj": "the brother"
+        },
+        {
+            "sub": "the scripture",
+            "vb": "held",
+            "obj": "the abbot"
+        },
+        {
+            "sub": "the candle",
+            "vb": "supported",
+            "obj": "the scripture"
+        },
+        {
+            "sub": "the altar",
+            "vb": "swept",
+            "obj": "the candle"
+        },
+        {
+            "sub": "the floor",
+            "vb": "startled",
+            "obj": "the altar"
+        },
+        {
+            "sub": "the novice",
+            "vb": "rang",
+            "obj": "the floor"
+        },
+        {
+            "sub": "the bell",
+            "vb": "healed",
+            "obj": "the novice"
+        },
+        {
+            "sub": "the monk",
+            "vb": "nourished",
+            "obj": "the bell"
+        }
+    ],
+    [
+        {
+            "sub": "the path",
+            "vb": "marked",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the plot",
+            "vb": "surrounded",
+            "obj": "the path"
+        },
+        {
+            "sub": "the tombstone",
+            "vb": "nourished",
+            "obj": "the plot"
+        },
+        {
+            "sub": "the grass",
+            "vb": "rested in",
+            "obj": "the tombstone"
+        },
+        {
+            "sub": "the soil",
+            "vb": "covered",
+            "obj": "the grass"
+        },
+        {
+            "sub": "the bones",
+            "vb": "wore",
+            "obj": "the soil"
+        },
+        {
+            "sub": "the suit",
+            "vb": "contained",
+            "obj": "the bones"
+        },
+        {
+            "sub": "the body",
+            "vb": "held",
+            "obj": "the suit"
+        },
+        {
+            "sub": "the coffin",
+            "vb": "tended",
+            "obj": "the body"
+        },
+        {
+            "sub": "the grave",
+            "vb": "led",
+            "obj": "the coffin"
+        },
+        {
+            "sub": "the caretaker",
+            "vb": "bordered",
+            "obj": "the grave"
+        }
+    ],
+    [
+        {
+            "sub": "the crow",
+            "vb": "marked",
+            "obj": "the branch"
+        },
+        {
+            "sub": "the plot",
+            "vb": "grew over",
+            "obj": "the crow"
+        },
+        {
+            "sub": "the tombstone",
+            "vb": "nourished",
+            "obj": "the plot"
+        },
+        {
+            "sub": "the grass",
+            "vb": "rested in",
+            "obj": "the tombstone"
+        },
+        {
+            "sub": "the soil",
+            "vb": "covered",
+            "obj": "the grass"
+        },
+        {
+            "sub": "the bones",
+            "vb": "wore",
+            "obj": "the soil"
+        },
+        {
+            "sub": "the suit",
+            "vb": "contained",
+            "obj": "the bones"
+        },
+        {
+            "sub": "the body",
+            "vb": "held",
+            "obj": "the suit"
+        },
+        {
+            "sub": "the coffin",
+            "vb": "tended",
+            "obj": "the body"
+        },
+        {
+            "sub": "the grave",
+            "vb": "perched on",
+            "obj": "the coffin"
+        },
+        {
+            "sub": "the caretaker",
+            "vb": "attracted",
+            "obj": "the grave"
+        }
+    ],
+    [
+        {
+            "sub": "the victory",
+            "vb": "praised",
+            "obj": "the morale"
+        },
+        {
+            "sub": "the crew",
+            "vb": "informed",
+            "obj": "the victory"
+        },
+        {
+            "sub": "the chief",
+            "vb": "contacted",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the dispatcher",
+            "vb": "housed",
+            "obj": "the chief"
+        },
+        {
+            "sub": "the office",
+            "vb": "damaged",
+            "obj": "the dispatcher"
+        },
+        {
+            "sub": "the building",
+            "vb": "extinguished",
+            "obj": "the office"
+        },
+        {
+            "sub": "the flames",
+            "vb": "carried",
+            "obj": "the building"
+        },
+        {
+            "sub": "the equipment",
+            "vb": "drove",
+            "obj": "the flames"
+        },
+        {
+            "sub": "the truck",
+            "vb": "alerted",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the firefighters",
+            "vb": "boosted",
+            "obj": "the truck"
+        },
+        {
+            "sub": "the fire station",
+            "vb": "celebrated",
+            "obj": "the firefighters"
+        }
+    ],
+    [
+        {
+            "sub": "the lawyer",
+            "vb": "reprimanded",
+            "obj": "the client"
+        },
+        {
+            "sub": "the rookie",
+            "vb": "informed",
+            "obj": "the lawyer"
+        },
+        {
+            "sub": "the sergeant",
+            "vb": "bribed",
+            "obj": "the rookie"
+        },
+        {
+            "sub": "the guard",
+            "vb": "implicated",
+            "obj": "the sergeant"
+        },
+        {
+            "sub": "the accomplice",
+            "vb": "stole",
+            "obj": "the guard"
+        },
+        {
+            "sub": "the evidence",
+            "vb": "identified",
+            "obj": "the accomplice"
+        },
+        {
+            "sub": "the thief",
+            "vb": "questioned",
+            "obj": "the evidence"
+        },
+        {
+            "sub": "the witness",
+            "vb": "confessed to",
+            "obj": "the thief"
+        },
+        {
+            "sub": "the detective",
+            "vb": "arrested",
+            "obj": "the witness"
+        },
+        {
+            "sub": "the suspect",
+            "vb": "defended",
+            "obj": "the detective"
+        },
+        {
+            "sub": "the officer",
+            "vb": "assisted",
+            "obj": "the suspect"
+        }
+    ],
+    [
+        {
+            "sub": "the gate",
+            "vb": "held",
+            "obj": "the street"
+        },
+        {
+            "sub": "the watchtower",
+            "vb": "surrounded",
+            "obj": "the gate"
+        },
+        {
+            "sub": "the yard",
+            "vb": "contained",
+            "obj": "the watchtower"
+        },
+        {
+            "sub": "the fence",
+            "vb": "led to",
+            "obj": "the yard"
+        },
+        {
+            "sub": "the courtyard",
+            "vb": "creaked in",
+            "obj": "the fence"
+        },
+        {
+            "sub": "the hallway",
+            "vb": "unlocked",
+            "obj": "the courtyard"
+        },
+        {
+            "sub": "the door",
+            "vb": "bribed",
+            "obj": "the hallway"
+        },
+        {
+            "sub": "the guard",
+            "vb": "housed",
+            "obj": "the door"
+        },
+        {
+            "sub": "the prisoner",
+            "vb": "inspected",
+            "obj": "the guard"
+        },
+        {
+            "sub": "the cell",
+            "vb": "opened to",
+            "obj": "the prisoner"
+        },
+        {
+            "sub": "the warden",
+            "vb": "overlooked",
+            "obj": "the cell"
+        }
+    ],
+    [
+        {
+            "sub": "the appeal",
+            "vb": "escorted",
+            "obj": "the judge"
+        },
+        {
+            "sub": "the prisoner",
+            "vb": "thanked",
+            "obj": "the appeal"
+        },
+        {
+            "sub": "the bailiff",
+            "vb": "pleased",
+            "obj": "the prisoner"
+        },
+        {
+            "sub": "the prosecutor",
+            "vb": "delivered",
+            "obj": "the bailiff"
+        },
+        {
+            "sub": "the verdict",
+            "vb": "shocked",
+            "obj": "the prosecutor"
+        },
+        {
+            "sub": "the jury",
+            "vb": "described",
+            "obj": "the verdict"
+        },
+        {
+            "sub": "the crime",
+            "vb": "questioned",
+            "obj": "the jury"
+        },
+        {
+            "sub": "the witness",
+            "vb": "hired",
+            "obj": "the crime"
+        },
+        {
+            "sub": "the lawyer",
+            "vb": "sentenced",
+            "obj": "the witness"
+        },
+        {
+            "sub": "the defendant",
+            "vb": "concerned",
+            "obj": "the lawyer"
+        },
+        {
+            "sub": "the judge",
+            "vb": "awaited",
+            "obj": "the defendant"
+        }
+    ],
+    [
+        {
+            "sub": "the cabinet",
+            "vb": "briefed",
+            "obj": "the policy"
+        },
+        {
+            "sub": "the minister",
+            "vb": "interviewed",
+            "obj": "the cabinet"
+        },
+        {
+            "sub": "the official",
+            "vb": "impressed",
+            "obj": "the minister"
+        },
+        {
+            "sub": "the journalist",
+            "vb": "explored",
+            "obj": "the official"
+        },
+        {
+            "sub": "the city",
+            "vb": "allowed",
+            "obj": "the journalist"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "processed",
+            "obj": "the city"
+        },
+        {
+            "sub": "the visa",
+            "vb": "visited",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the consulate",
+            "vb": "addressed",
+            "obj": "the visa"
+        },
+        {
+            "sub": "the delegation",
+            "vb": "welcomed",
+            "obj": "the consulate"
+        },
+        {
+            "sub": "the diplomat",
+            "vb": "approved",
+            "obj": "the delegation"
+        },
+        {
+            "sub": "the ambassador",
+            "vb": "informed",
+            "obj": "the diplomat"
+        }
+    ],
+    [
+        {
+            "sub": "the crisis",
+            "vb": "hosted",
+            "obj": "the government"
+        },
+        {
+            "sub": "the summit",
+            "vb": "protected",
+            "obj": "the crisis"
+        },
+        {
+            "sub": "the region",
+            "vb": "supported",
+            "obj": "the summit"
+        },
+        {
+            "sub": "the alliance",
+            "vb": "benefited",
+            "obj": "the region"
+        },
+        {
+            "sub": "the country",
+            "vb": "discussed",
+            "obj": "the alliance"
+        },
+        {
+            "sub": "the treaty",
+            "vb": "met",
+            "obj": "the country"
+        },
+        {
+            "sub": "the diplomat",
+            "vb": "allowed",
+            "obj": "the treaty"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "issued",
+            "obj": "the diplomat"
+        },
+        {
+            "sub": "the visa",
+            "vb": "visited",
+            "obj": "the traveler"
+        },
+        {
+            "sub": "the consulate",
+            "vb": "challenged",
+            "obj": "the visa"
+        },
+        {
+            "sub": "the ambassador",
+            "vb": "addressed",
+            "obj": "the consulate"
+        }
+    ],
+    [
+        {
+            "sub": "the investors",
+            "vb": "developed",
+            "obj": "the startup"
+        },
+        {
+            "sub": "the prototype",
+            "vb": "involved",
+            "obj": "the investors"
+        },
+        {
+            "sub": "the team",
+            "vb": "funded",
+            "obj": "the prototype"
+        },
+        {
+            "sub": "the project",
+            "vb": "awarded",
+            "obj": "the team"
+        },
+        {
+            "sub": "the grant",
+            "vb": "impressed",
+            "obj": "the project"
+        },
+        {
+            "sub": "the committee",
+            "vb": "highlighted",
+            "obj": "the grant"
+        },
+        {
+            "sub": "the research",
+            "vb": "applauded",
+            "obj": "the committee"
+        },
+        {
+            "sub": "the presentation",
+            "vb": "addressed",
+            "obj": "the research"
+        },
+        {
+            "sub": "the audience",
+            "vb": "invited",
+            "obj": "the presentation"
+        },
+        {
+            "sub": "the speaker",
+            "vb": "supported",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the organizer",
+            "vb": "amazed",
+            "obj": "the speaker"
+        }
+    ],
+    [
+        {
+            "sub": "the display",
+            "vb": "fascinated",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the visitor",
+            "vb": "showcased",
+            "obj": "the display"
+        },
+        {
+            "sub": "the sculpture",
+            "vb": "praised",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the gallery",
+            "vb": "impressed",
+            "obj": "the sculpture"
+        },
+        {
+            "sub": "the critic",
+            "vb": "painted",
+            "obj": "the gallery"
+        },
+        {
+            "sub": "the portrait",
+            "vb": "inspired",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the artist",
+            "vb": "admired",
+            "obj": "the portrait"
+        },
+        {
+            "sub": "the artwork",
+            "vb": "attracted",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "organized",
+            "obj": "the artwork"
+        },
+        {
+            "sub": "the exhibition",
+            "vb": "captivated",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the curator",
+            "vb": "photographed",
+            "obj": "the exhibition"
+        }
+    ],
+    [
+        {
+            "sub": "the paper",
+            "vb": "motivated",
+            "obj": "the community"
+        },
+        {
+            "sub": "the researcher",
+            "vb": "awarded",
+            "obj": "the paper"
+        },
+        {
+            "sub": "the prize",
+            "vb": "impressed",
+            "obj": "the researcher"
+        },
+        {
+            "sub": "the committee",
+            "vb": "applauded",
+            "obj": "the prize"
+        },
+        {
+            "sub": "the presentation",
+            "vb": "intrigued",
+            "obj": "the committee"
+        },
+        {
+            "sub": "the audience",
+            "vb": "explained",
+            "obj": "the presentation"
+        },
+        {
+            "sub": "the topic",
+            "vb": "questioned",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the speaker",
+            "vb": "attracted",
+            "obj": "the topic"
+        },
+        {
+            "sub": "the students",
+            "vb": "organized",
+            "obj": "the speaker"
+        },
+        {
+            "sub": "the seminar",
+            "vb": "inspired",
+            "obj": "the students"
+        },
+        {
+            "sub": "the professor",
+            "vb": "published",
+            "obj": "the seminar"
+        }
+    ],
+    [
+        {
+            "sub": "the shed",
+            "vb": "guided",
+            "obj": "the equipment"
+        },
+        {
+            "sub": "the builder",
+            "vb": "sketched",
+            "obj": "the shed"
+        },
+        {
+            "sub": "the blueprint",
+            "vb": "praised",
+            "obj": "the builder"
+        },
+        {
+            "sub": "the designer",
+            "vb": "impressed",
+            "obj": "the blueprint"
+        },
+        {
+            "sub": "the client",
+            "vb": "improved",
+            "obj": "the designer"
+        },
+        {
+            "sub": "the project",
+            "vb": "learned",
+            "obj": "the client"
+        },
+        {
+            "sub": "the techniques",
+            "vb": "assisted",
+            "obj": "the project"
+        },
+        {
+            "sub": "the apprentice",
+            "vb": "supported",
+            "obj": "the techniques"
+        },
+        {
+            "sub": "the tools",
+            "vb": "crafted",
+            "obj": "the apprentice"
+        },
+        {
+            "sub": "the table",
+            "vb": "housed",
+            "obj": "the tools"
+        },
+        {
+            "sub": "the carpenter",
+            "vb": "constructed",
+            "obj": "the table"
+        }
+    ],
+    [
+        {
+            "sub": "the director",
+            "vb": "surprised",
+            "obj": "the team"
+        },
+        {
+            "sub": "the staff",
+            "vb": "cured",
+            "obj": "the director"
+        },
+        {
+            "sub": "the illness",
+            "vb": "recommended",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the treatment",
+            "vb": "consulted",
+            "obj": "the illness"
+        },
+        {
+            "sub": "the specialist",
+            "vb": "worried",
+            "obj": "the treatment"
+        },
+        {
+            "sub": "the family",
+            "vb": "relieved",
+            "obj": "the specialist"
+        },
+        {
+            "sub": "the pain",
+            "vb": "prepared",
+            "obj": "the family"
+        },
+        {
+            "sub": "the medication",
+            "vb": "thanked",
+            "obj": "the pain"
+        },
+        {
+            "sub": "the nurse",
+            "vb": "examined",
+            "obj": "the medication"
+        },
+        {
+            "sub": "the patient",
+            "vb": "praised",
+            "obj": "the nurse"
+        },
+        {
+            "sub": "the doctor",
+            "vb": "informed",
+            "obj": "the patient"
+        }
+    ],
+    [
+        {
+            "sub": "the family",
+            "vb": "improved",
+            "obj": "the care"
+        },
+        {
+            "sub": "the condition",
+            "vb": "recommended",
+            "obj": "the family"
+        },
+        {
+            "sub": "the treatment",
+            "vb": "consulted",
+            "obj": "the condition"
+        },
+        {
+            "sub": "the specialist",
+            "vb": "worried",
+            "obj": "the treatment"
+        },
+        {
+            "sub": "the doctor",
+            "vb": "cured",
+            "obj": "the specialist"
+        },
+        {
+            "sub": "the illness",
+            "vb": "organized",
+            "obj": "the doctor"
+        },
+        {
+            "sub": "the medication",
+            "vb": "thanked",
+            "obj": "the illness"
+        },
+        {
+            "sub": "the nurse",
+            "vb": "relieved",
+            "obj": "the medication"
+        },
+        {
+            "sub": "the patient",
+            "vb": "filled",
+            "obj": "the nurse"
+        },
+        {
+            "sub": "the prescription",
+            "vb": "appreciated",
+            "obj": "the patient"
+        },
+        {
+            "sub": "the pharmacist",
+            "vb": "pleased",
+            "obj": "the prescription"
+        }
+    ],
+    [
+        {
+            "sub": "the parents",
+            "vb": "satisfied",
+            "obj": "the store"
+        },
+        {
+            "sub": "the children",
+            "vb": "appreciated",
+            "obj": "the parents"
+        },
+        {
+            "sub": "the meals",
+            "vb": "nourished",
+            "obj": "the children"
+        },
+        {
+            "sub": "the families",
+            "vb": "included",
+            "obj": "the meals"
+        },
+        {
+            "sub": "the vegetables",
+            "vb": "carried",
+            "obj": "the families"
+        },
+        {
+            "sub": "the groceries",
+            "vb": "filled",
+            "obj": "the vegetables"
+        },
+        {
+            "sub": "the carts",
+            "vb": "attracted",
+            "obj": "the groceries"
+        },
+        {
+            "sub": "the customers",
+            "vb": "held",
+            "obj": "the carts"
+        },
+        {
+            "sub": "the products",
+            "vb": "organized",
+            "obj": "the customers"
+        },
+        {
+            "sub": "the shelves",
+            "vb": "supported",
+            "obj": "the products"
+        },
+        {
+            "sub": "the manager",
+            "vb": "thanked",
+            "obj": "the shelves"
+        }
+    ],
+    [
+        {
+            "sub": "the hat",
+            "vb": "displayed",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the scarf",
+            "vb": "visited",
+            "obj": "the hat"
+        },
+        {
+            "sub": "the boutique",
+            "vb": "attracted",
+            "obj": "the scarf"
+        },
+        {
+            "sub": "the collector",
+            "vb": "showcased",
+            "obj": "the boutique"
+        },
+        {
+            "sub": "the jewelry",
+            "vb": "adorned",
+            "obj": "the collector"
+        },
+        {
+            "sub": "the model",
+            "vb": "matched",
+            "obj": "the jewelry"
+        },
+        {
+            "sub": "the shoes",
+            "vb": "purchased",
+            "obj": "the model"
+        },
+        {
+            "sub": "the handbag",
+            "vb": "impressed",
+            "obj": "the shoes"
+        },
+        {
+            "sub": "the customer",
+            "vb": "created",
+            "obj": "the handbag"
+        },
+        {
+            "sub": "the dress",
+            "vb": "fascinated",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the designer",
+            "vb": "complemented",
+            "obj": "the dress"
+        }
+    ],
+    [
+        {
+            "sub": "the visitor",
+            "vb": "captured",
+            "obj": "the artwork"
+        },
+        {
+            "sub": "the moment",
+            "vb": "featured",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the photographer",
+            "vb": "praised",
+            "obj": "the moment"
+        },
+        {
+            "sub": "the exhibition",
+            "vb": "inspired",
+            "obj": "the photographer"
+        },
+        {
+            "sub": "the critic",
+            "vb": "admired",
+            "obj": "the exhibition"
+        },
+        {
+            "sub": "the sculpture",
+            "vb": "attracted",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "displayed",
+            "obj": "the sculpture"
+        },
+        {
+            "sub": "the masterpiece",
+            "vb": "impressed",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the curator",
+            "vb": "painted",
+            "obj": "the masterpiece"
+        },
+        {
+            "sub": "the portrait",
+            "vb": "purchased",
+            "obj": "the curator"
+        },
+        {
+            "sub": "the artist",
+            "vb": "enchanted",
+            "obj": "the portrait"
+        }
+    ],
+    [
+        {
+            "sub": "the books",
+            "vb": "adorned",
+            "obj": "the students"
+        },
+        {
+            "sub": "the shelf",
+            "vb": "awarded",
+            "obj": "the books"
+        },
+        {
+            "sub": "the trophy",
+            "vb": "impressed",
+            "obj": "the shelf"
+        },
+        {
+            "sub": "the judges",
+            "vb": "applauded",
+            "obj": "the trophy"
+        },
+        {
+            "sub": "the performance",
+            "vb": "inspired",
+            "obj": "the judges"
+        },
+        {
+            "sub": "the audience",
+            "vb": "cheered",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the speaker",
+            "vb": "attracted",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "hosted",
+            "obj": "the speaker"
+        },
+        {
+            "sub": "the event",
+            "vb": "designed",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the hall",
+            "vb": "educated",
+            "obj": "the event"
+        },
+        {
+            "sub": "the architect",
+            "vb": "supported",
+            "obj": "the hall"
+        }
+    ],
+    [
+        {
+            "sub": "the gala",
+            "vb": "reviewed",
+            "obj": "the community"
+        },
+        {
+            "sub": "the venue",
+            "vb": "impressed",
+            "obj": "the gala"
+        },
+        {
+            "sub": "the critic",
+            "vb": "applauded",
+            "obj": "the venue"
+        },
+        {
+            "sub": "the performer",
+            "vb": "entertained",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "attracted",
+            "obj": "the performer"
+        },
+        {
+            "sub": "the musician",
+            "vb": "organized",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the event",
+            "vb": "thanked",
+            "obj": "the musician"
+        },
+        {
+            "sub": "the manager",
+            "vb": "tipped",
+            "obj": "the event"
+        },
+        {
+            "sub": "the waitress",
+            "vb": "served",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the patron",
+            "vb": "celebrated",
+            "obj": "the waitress"
+        },
+        {
+            "sub": "the bartender",
+            "vb": "hosted",
+            "obj": "the patron"
+        }
+    ],
+    [
+        {
+            "sub": "the crowd",
+            "vb": "renovated",
+            "obj": "the music"
+        },
+        {
+            "sub": "the pub",
+            "vb": "praised",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the owner",
+            "vb": "impressed",
+            "obj": "the pub"
+        },
+        {
+            "sub": "the critic",
+            "vb": "prepared",
+            "obj": "the owner"
+        },
+        {
+            "sub": "the meal",
+            "vb": "thanked",
+            "obj": "the critic"
+        },
+        {
+            "sub": "the chef",
+            "vb": "tipped",
+            "obj": "the meal"
+        },
+        {
+            "sub": "the waiter",
+            "vb": "satisfied",
+            "obj": "the chef"
+        },
+        {
+            "sub": "the customer",
+            "vb": "ordered",
+            "obj": "the waiter"
+        },
+        {
+            "sub": "the drink",
+            "vb": "served",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the patron",
+            "vb": "enjoyed",
+            "obj": "the drink"
+        },
+        {
+            "sub": "the bartender",
+            "vb": "attracted",
+            "obj": "the patron"
+        }
+    ],
+    [
+        {
+            "sub": "the guests",
+            "vb": "guarded",
+            "obj": "the atmosphere"
+        },
+        {
+            "sub": "the entrance",
+            "vb": "thanked",
+            "obj": "the guests"
+        },
+        {
+            "sub": "the bouncer",
+            "vb": "tipped",
+            "obj": "the entrance"
+        },
+        {
+            "sub": "the waitress",
+            "vb": "served",
+            "obj": "the bouncer"
+        },
+        {
+            "sub": "the patrons",
+            "vb": "hired",
+            "obj": "the waitress"
+        },
+        {
+            "sub": "the bartender",
+            "vb": "impressed",
+            "obj": "the patrons"
+        },
+        {
+            "sub": "the manager",
+            "vb": "cheered",
+            "obj": "the bartender"
+        },
+        {
+            "sub": "the performer",
+            "vb": "energized",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "played",
+            "obj": "the performer"
+        },
+        {
+            "sub": "the music",
+            "vb": "enjoyed",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the dj",
+            "vb": "welcomed",
+            "obj": "the music"
+        }
+    ],
+    [
+        {
+            "sub": "the tourists",
+            "vb": "housed",
+            "obj": "the sunset"
+        },
+        {
+            "sub": "the birds",
+            "vb": "explored",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the garden",
+            "vb": "relaxed",
+            "obj": "the birds"
+        },
+        {
+            "sub": "the couple",
+            "vb": "visited",
+            "obj": "the garden"
+        },
+        {
+            "sub": "the spa",
+            "vb": "impressed",
+            "obj": "the couple"
+        },
+        {
+            "sub": "the parents",
+            "vb": "built",
+            "obj": "the spa"
+        },
+        {
+            "sub": "the sandcastle",
+            "vb": "attracted",
+            "obj": "the parents"
+        },
+        {
+            "sub": "the children",
+            "vb": "enjoyed",
+            "obj": "the sandcastle"
+        },
+        {
+            "sub": "the pool",
+            "vb": "welcomed",
+            "obj": "the children"
+        },
+        {
+            "sub": "the guests",
+            "vb": "photographed",
+            "obj": "the pool"
+        },
+        {
+            "sub": "the resort",
+            "vb": "entertained",
+            "obj": "the guests"
+        }
+    ],
+    [
+        {
+            "sub": "the meal",
+            "vb": "reviewed",
+            "obj": "the diners"
+        },
+        {
+            "sub": "the restaurant",
+            "vb": "impressed",
+            "obj": "the meal"
+        },
+        {
+            "sub": "the critics",
+            "vb": "applauded",
+            "obj": "the restaurant"
+        },
+        {
+            "sub": "the performance",
+            "vb": "entertained",
+            "obj": "the critics"
+        },
+        {
+            "sub": "the attendees",
+            "vb": "hosted",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the gala",
+            "vb": "illuminated",
+            "obj": "the attendees"
+        },
+        {
+            "sub": "the ballroom",
+            "vb": "featured",
+            "obj": "the gala"
+        },
+        {
+            "sub": "the chandelier",
+            "vb": "admired",
+            "obj": "the ballroom"
+        },
+        {
+            "sub": "the lobby",
+            "vb": "welcomed",
+            "obj": "the chandelier"
+        },
+        {
+            "sub": "the guest",
+            "vb": "satisfied",
+            "obj": "the lobby"
+        },
+        {
+            "sub": "the concierge",
+            "vb": "served",
+            "obj": "the guest"
+        }
+    ],
+    [
+        {
+            "sub": "the manager",
+            "vb": "admired",
+            "obj": "the staff"
+        },
+        {
+            "sub": "the decor",
+            "vb": "refreshed",
+            "obj": "the manager"
+        },
+        {
+            "sub": "the visitor",
+            "vb": "housed",
+            "obj": "the decor"
+        },
+        {
+            "sub": "the shower",
+            "vb": "used",
+            "obj": "the visitor"
+        },
+        {
+            "sub": "the bathroom",
+            "vb": "cushioned",
+            "obj": "the shower"
+        },
+        {
+            "sub": "the guest",
+            "vb": "supported",
+            "obj": "the bathroom"
+        },
+        {
+            "sub": "the mattress",
+            "vb": "contained",
+            "obj": "the guest"
+        },
+        {
+            "sub": "the bed",
+            "vb": "provided",
+            "obj": "the mattress"
+        },
+        {
+            "sub": "the room",
+            "vb": "checked into",
+            "obj": "the bed"
+        },
+        {
+            "sub": "the motel",
+            "vb": "thanked",
+            "obj": "the room"
+        },
+        {
+            "sub": "the traveler",
+            "vb": "impressed",
+            "obj": "the motel"
+        }
+    ],
+    [
+        {
+            "sub": "the path",
+            "vb": "reflected",
+            "obj": "the hikers"
+        },
+        {
+            "sub": "the moonlight",
+            "vb": "surrounded",
+            "obj": "the path"
+        },
+        {
+            "sub": "the lake",
+            "vb": "painted",
+            "obj": "the moonlight"
+        },
+        {
+            "sub": "the landscape",
+            "vb": "inspired",
+            "obj": "the lake"
+        },
+        {
+            "sub": "the artist",
+            "vb": "admired",
+            "obj": "the landscape"
+        },
+        {
+            "sub": "the view",
+            "vb": "warmed",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the guests",
+            "vb": "housed",
+            "obj": "the view"
+        },
+        {
+            "sub": "the fireplace",
+            "vb": "decorated",
+            "obj": "the guests"
+        },
+        {
+            "sub": "the living room",
+            "vb": "sheltered",
+            "obj": "the fireplace"
+        },
+        {
+            "sub": "the family",
+            "vb": "led",
+            "obj": "the living room"
+        },
+        {
+            "sub": "the cabin",
+            "vb": "illuminated",
+            "obj": "the family"
+        }
+    ],
+    [
+        {
+            "sub": "the sunset",
+            "vb": "entertained",
+            "obj": "the day"
+        },
+        {
+            "sub": "the adults",
+            "vb": "played",
+            "obj": "the sunset"
+        },
+        {
+            "sub": "the games",
+            "vb": "pleased",
+            "obj": "the adults"
+        },
+        {
+            "sub": "the children",
+            "vb": "contained",
+            "obj": "the games"
+        },
+        {
+            "sub": "the sandwiches",
+            "vb": "invaded",
+            "obj": "the children"
+        },
+        {
+            "sub": "the basket",
+            "vb": "attracted",
+            "obj": "the sandwiches"
+        },
+        {
+            "sub": "the ants",
+            "vb": "enjoyed",
+            "obj": "the basket"
+        },
+        {
+            "sub": "the picnic",
+            "vb": "sheltered",
+            "obj": "the ants"
+        },
+        {
+            "sub": "the family",
+            "vb": "pitched",
+            "obj": "the picnic"
+        },
+        {
+            "sub": "the tent",
+            "vb": "ended",
+            "obj": "the family"
+        },
+        {
+            "sub": "the camper",
+            "vb": "watched",
+            "obj": "the tent"
+        }
+    ],
+    [
+        {
+            "sub": "the children",
+            "vb": "discovered",
+            "obj": "the stones"
+        },
+        {
+            "sub": "the waterfall",
+            "vb": "led",
+            "obj": "the children"
+        },
+        {
+            "sub": "the adventurers",
+            "vb": "explored",
+            "obj": "the waterfall"
+        },
+        {
+            "sub": "the trail",
+            "vb": "satisfied",
+            "obj": "the adventurers"
+        },
+        {
+            "sub": "the hikers",
+            "vb": "cooked",
+            "obj": "the trail"
+        },
+        {
+            "sub": "the meal",
+            "vb": "warmed",
+            "obj": "the hikers"
+        },
+        {
+            "sub": "the group",
+            "vb": "started",
+            "obj": "the meal"
+        },
+        {
+            "sub": "the fire",
+            "vb": "sheltered",
+            "obj": "the group"
+        },
+        {
+            "sub": "the family",
+            "vb": "pitched",
+            "obj": "the fire"
+        },
+        {
+            "sub": "the tent",
+            "vb": "collected",
+            "obj": "the family"
+        },
+        {
+            "sub": "the camper",
+            "vb": "amazed",
+            "obj": "the tent"
+        }
+    ],
+    [
+        {
+            "sub": "the insect",
+            "vb": "nibbled",
+            "obj": "the ground"
+        },
+        {
+            "sub": "the leaf",
+            "vb": "slithered towards",
+            "obj": "the insect"
+        },
+        {
+            "sub": "the mouse",
+            "vb": "spotted",
+            "obj": "the leaf"
+        },
+        {
+            "sub": "the snake",
+            "vb": "housed",
+            "obj": "the mouse"
+        },
+        {
+            "sub": "the bird",
+            "vb": "nourished",
+            "obj": "the snake"
+        },
+        {
+            "sub": "the tree",
+            "vb": "drank",
+            "obj": "the bird"
+        },
+        {
+            "sub": "the water",
+            "vb": "stalked",
+            "obj": "the tree"
+        },
+        {
+            "sub": "the deer",
+            "vb": "sheltered",
+            "obj": "the water"
+        },
+        {
+            "sub": "the panther",
+            "vb": "discovered",
+            "obj": "the deer"
+        },
+        {
+            "sub": "the cave",
+            "vb": "crawled on",
+            "obj": "the panther"
+        },
+        {
+            "sub": "the explorer",
+            "vb": "shaded",
+            "obj": "the cave"
+        }
+    ],
+    [
+        {
+            "sub": "the ground",
+            "vb": "alerted",
+            "obj": "the tree"
+        },
+        {
+            "sub": "the herd",
+            "vb": "frightened",
+            "obj": "the ground"
+        },
+        {
+            "sub": "the meerkat",
+            "vb": "hid",
+            "obj": "the herd"
+        },
+        {
+            "sub": "the snake",
+            "vb": "trampled",
+            "obj": "the meerkat"
+        },
+        {
+            "sub": "the bush",
+            "vb": "annoyed",
+            "obj": "the snake"
+        },
+        {
+            "sub": "the elephant",
+            "vb": "sheltered",
+            "obj": "the bush"
+        },
+        {
+            "sub": "the insect",
+            "vb": "grazed",
+            "obj": "the elephant"
+        },
+        {
+            "sub": "the grass",
+            "vb": "startled",
+            "obj": "the insect"
+        },
+        {
+            "sub": "the zebra",
+            "vb": "chased",
+            "obj": "the grass"
+        },
+        {
+            "sub": "the antelope",
+            "vb": "supported",
+            "obj": "the zebra"
+        },
+        {
+            "sub": "the lion",
+            "vb": "stampeded",
+            "obj": "the antelope"
+        }
+    ],
+    [
+        {
+            "sub": "the mountains",
+            "vb": "threatened",
+            "obj": "the secrets"
+        },
+        {
+            "sub": "the wildlife",
+            "vb": "fueled",
+            "obj": "the mountains"
+        },
+        {
+            "sub": "the fire",
+            "vb": "engulfed",
+            "obj": "the wildlife"
+        },
+        {
+            "sub": "the forest",
+            "vb": "studied",
+            "obj": "the fire"
+        },
+        {
+            "sub": "the lava",
+            "vb": "dispatched",
+            "obj": "the forest"
+        },
+        {
+            "sub": "the scientists",
+            "vb": "alerted",
+            "obj": "the lava"
+        },
+        {
+            "sub": "the authorities",
+            "vb": "evacuated",
+            "obj": "the scientists"
+        },
+        {
+            "sub": "the town",
+            "vb": "frightened",
+            "obj": "the authorities"
+        },
+        {
+            "sub": "the villagers",
+            "vb": "shook",
+            "obj": "the town"
+        },
+        {
+            "sub": "the island",
+            "vb": "concealed",
+            "obj": "the villagers"
+        },
+        {
+            "sub": "the eruption",
+            "vb": "fled",
+            "obj": "the island"
+        }
+    ],
+    [
+        {
+            "sub": "the travelers",
+            "vb": "sold",
+            "obj": "the memories"
+        },
+        {
+            "sub": "the souvenirs",
+            "vb": "visited",
+            "obj": "the travelers"
+        },
+        {
+            "sub": "the market",
+            "vb": "impressed",
+            "obj": "the souvenirs"
+        },
+        {
+            "sub": "the parents",
+            "vb": "built",
+            "obj": "the market"
+        },
+        {
+            "sub": "the sandcastles",
+            "vb": "fascinated",
+            "obj": "the parents"
+        },
+        {
+            "sub": "the children",
+            "vb": "revealed",
+            "obj": "the sandcastles"
+        },
+        {
+            "sub": "the shells",
+            "vb": "explored",
+            "obj": "the children"
+        },
+        {
+            "sub": "the beaches",
+            "vb": "attracted",
+            "obj": "the shells"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "hosted",
+            "obj": "the beaches"
+        },
+        {
+            "sub": "the festival",
+            "vb": "cherished",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the island",
+            "vb": "reminded",
+            "obj": "the festival"
+        }
+    ],
+    [
+        {
+            "sub": "the audience",
+            "vb": "hugged",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the mascot",
+            "vb": "surprised",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the child",
+            "vb": "bought",
+            "obj": "the mascot"
+        },
+        {
+            "sub": "the gift",
+            "vb": "impressed",
+            "obj": "the child"
+        },
+        {
+            "sub": "the customer",
+            "vb": "displayed",
+            "obj": "the gift"
+        },
+        {
+            "sub": "the merchandise",
+            "vb": "visited",
+            "obj": "the customer"
+        },
+        {
+            "sub": "the store",
+            "vb": "attracted",
+            "obj": "the merchandise"
+        },
+        {
+            "sub": "the crowd",
+            "vb": "hosted",
+            "obj": "the store"
+        },
+        {
+            "sub": "the event",
+            "vb": "entered",
+            "obj": "the crowd"
+        },
+        {
+            "sub": "the mall",
+            "vb": "applauded",
+            "obj": "the event"
+        },
+        {
+            "sub": "the shopper",
+            "vb": "entertained",
+            "obj": "the mall"
+        }
+    ],
+    [
+        {
+            "sub": "the community",
+            "vb": "celebrated",
+            "obj": "the river"
+        },
+        {
+            "sub": "the culture",
+            "vb": "applauded",
+            "obj": "the community"
+        },
+        {
+            "sub": "the performance",
+            "vb": "captivated",
+            "obj": "the culture"
+        },
+        {
+            "sub": "the audience",
+            "vb": "painted",
+            "obj": "the performance"
+        },
+        {
+            "sub": "the scene",
+            "vb": "inspired",
+            "obj": "the audience"
+        },
+        {
+            "sub": "the artist",
+            "vb": "photographed",
+            "obj": "the scene"
+        },
+        {
+            "sub": "the landscape",
+            "vb": "attracted",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "sheltered",
+            "obj": "the landscape"
+        },
+        {
+            "sub": "the wildlife",
+            "vb": "carved",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the canyon",
+            "vb": "protected",
+            "obj": "the wildlife"
+        },
+        {
+            "sub": "the river",
+            "vb": "influenced",
+            "obj": "the canyon"
+        }
+    ],
+    [
+        {
+            "sub": "the festival",
+            "vb": "embraced",
+            "obj": "the fisherman"
+        },
+        {
+            "sub": "the village",
+            "vb": "nourished",
+            "obj": "the festival"
+        },
+        {
+            "sub": "the valley",
+            "vb": "fed",
+            "obj": "the village"
+        },
+        {
+            "sub": "the river",
+            "vb": "drank from",
+            "obj": "the valley"
+        },
+        {
+            "sub": "the stream",
+            "vb": "housed",
+            "obj": "the river"
+        },
+        {
+            "sub": "the deer",
+            "vb": "sheltered",
+            "obj": "the stream"
+        },
+        {
+            "sub": "the forest",
+            "vb": "reflected",
+            "obj": "the deer"
+        },
+        {
+            "sub": "the mountains",
+            "vb": "swam in",
+            "obj": "the forest"
+        },
+        {
+            "sub": "the lake",
+            "vb": "caught",
+            "obj": "the mountains"
+        },
+        {
+            "sub": "the trout",
+            "vb": "honored",
+            "obj": "the lake"
+        },
+        {
+            "sub": "the fisherman",
+            "vb": "celebrated",
+            "obj": "the trout"
+        }
+    ],
+    [
+        {
+            "sub": "the book",
+            "vb": "fascinated",
+            "obj": "the students"
+        },
+        {
+            "sub": "the historian",
+            "vb": "displayed",
+            "obj": "the book"
+        },
+        {
+            "sub": "the artifacts",
+            "vb": "visited",
+            "obj": "the historian"
+        },
+        {
+            "sub": "the museum",
+            "vb": "amazed",
+            "obj": "the artifacts"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "painted",
+            "obj": "the museum"
+        },
+        {
+            "sub": "the landscape",
+            "vb": "inspired",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the artist",
+            "vb": "admired",
+            "obj": "the landscape"
+        },
+        {
+            "sub": "the view",
+            "vb": "carried",
+            "obj": "the artist"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "flew",
+            "obj": "the view"
+        },
+        {
+            "sub": "the airplane",
+            "vb": "educated",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the pilot",
+            "vb": "wrote",
+            "obj": "the airplane"
+        }
+    ],
+    [
+        {
+            "sub": "the island",
+            "vb": "refreshed",
+            "obj": "the crew"
+        },
+        {
+            "sub": "the tourists",
+            "vb": "served",
+            "obj": "the island"
+        },
+        {
+            "sub": "the drinks",
+            "vb": "impressed",
+            "obj": "the tourists"
+        },
+        {
+            "sub": "the waiter",
+            "vb": "prepared",
+            "obj": "the drinks"
+        },
+        {
+            "sub": "the dessert",
+            "vb": "delighted",
+            "obj": "the waiter"
+        },
+        {
+            "sub": "the chef",
+            "vb": "featured",
+            "obj": "the dessert"
+        },
+        {
+            "sub": "the seafood",
+            "vb": "enjoyed",
+            "obj": "the chef"
+        },
+        {
+            "sub": "the buffet",
+            "vb": "carried",
+            "obj": "the seafood"
+        },
+        {
+            "sub": "the passengers",
+            "vb": "steered",
+            "obj": "the buffet"
+        },
+        {
+            "sub": "the ship",
+            "vb": "amazed",
+            "obj": "the passengers"
+        },
+        {
+            "sub": "the captain",
+            "vb": "explored",
+            "obj": "the ship"
+        }
+    ]
+]

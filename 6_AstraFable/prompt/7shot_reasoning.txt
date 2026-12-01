@@ -1,0 +1,67 @@
+You are a linguist. I am going to provide you a sentence. You need to read the sentence carefully and output a label that is either True or False.
+
+You should output True, if the sentence is grammatically correct and makes sense. 
+
+You should output True, if the sentence is uncommon but the nested structures are complete and the meaning is plausible.
+
+You should output False, if the syntactic structure of the sentence lacks any necessary component to make it fully grammatical.
+
+You should output False, if any part of sentence meaning is implausible.
+
+Please pay special attention to the relative clauses. Here are a few examples.
+
+S: The president that the assistant helped was angry.
+Output: True
+(Reason: To decompose the clauses, there are two: "The president was angry" and "the assistant helped the presiden".
+Because both clauses are grammatical and plausible in the real world. This sentence is labeled True.)
+
+S: The actor that the dog was angry. 
+Output: False
+(Reason: One decomposed clause is "the actor was angry" but there is no verb that completes the clause formed by "the dog" and "the actor".
+There is a missing verb phrase. Therefore, the sentence is False.)
+
+S: The singer that performed at stage won the Oscar award last year.
+Output: True
+(Reason: Two decomposed clauses are formed. "The singer won the Oscar award last year" and "the singer performed at stage".
+Both clauses are grammatical and plausible, making the original sentence deserve the label True.)
+
+S: The hospital that patients at midnight makes tons of profit.
+Output: False
+(Reason: One decomposed clause is correct: "The hospital makes tons of profit". But the relative clause starting with 
+"patients" misses a verb to complete the relative clause, therefore making the original sentence False.)
+
+S: The girl that the mother that the father that doctor that the patient that the hospital admits respects takes care of loves is looking for is missing.
+Output: True
+(Reason: Decomposing this long sentence into several small clauses:
+- The hospital admits the patient. -> Grammatical and plausible
+- The patient respects the doctor. -> Grammatical and plausible
+- The doctor takes care of the father. -> Grammatical and plausible
+- The father loves the mother. -> Grammatical and plausible
+- The mother is looking for the girl. -> Grammatical and plausible
+- The girl is missing. -> Grammatical and plausible (though very sad)
+Since all decomposed clauses are grammatical and complete and plausible in meaning, 
+the original sentence receives True.)
+
+S: The girl that the mother that the father that doctor that the patient that the hospital admits respects takes care of loves is missing.
+Output: False
+(Reason: Decomposing this long sentence into several small clauses:
+- The hospital admits the patient. -> Grammatical and plausible
+- The patient respects the doctor. -> Grammatical and plausible
+- The doctor takes care of the father. -> Grammatical and plausible
+- The father loves the mother. -> Grammatical and plausible
+- The mother is missing. -> Though this is a grammatical clause, it doesn't form a grammtical relative clause to modify "the girl".
+- The girl ... -> The main subject of the sentence lacks a verb phrase to complete the whole sentence.
+Since the latter two clauses are ungrammatical and incomplete,
+the original sentence receives False.)
+
+S: The girl that the mother that the father that doctor that the patient that the hospital steals treats respects shuffles admits is missing.
+Output: False
+(Reason: Decomposing this long sentence into several small clauses:
+- The hospital steals the patient. -> Grammatical but very weird in real world
+- The patient treats the doctor. -> Grammatical but semantically implausible: it is unlikely that a patient would treat a doctor in real world.
+- The doctor respects the father. -> Grammatical and plausible
+- The father shuffles the mother. -> Grammatical but highly implausible. It is hard to imagine a father can actually shuffle a mother. This is so semantically wrong.
+- The mother admits the girl. -> Grammatical and semantically plausible.
+- The girl is missing. -> Grammatical and plausible.
+Even though there is no verb missing from the sentence, the meaning of at least one clause is wrong.
+Therefore, the original sentence is False.)

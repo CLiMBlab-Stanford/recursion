@@ -1,0 +1,2645 @@
+Model,Condition,Prompt,Preamble,Response_Pruned,Response_Full,Seed,Input Tokens,Reasoning Tokens,Output Tokens,sentence,thinking,output,output_tokens_count,prediction
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The ballad which the singer who,performs it recites honors the dead.,The ballad which the singer who performs it recites honors the dead. The tune carries the message.,1,0,0,0,The ballad which the singer who performs it recites honors the dead.,"Let me decompose this sentence to analyze its grammatical structure and meaning:
+
+The sentence is: ""The ballad which the singer who performs it recites honors the dead.""
+
+Let me break this down:
+- Main clause: ""The ballad ... honors the dead""
+- Relative clause 1: ""which the singer ... recites"" (modifying ""the ballad"")
+- Relative clause 2: ""who performs it"" (modifying ""the singer"")
+
+Let me decompose into individual clauses:
+1. ""The ballad honors the dead"" - Grammatical and plausible
+2. ""The singer recites the ballad"" - Grammatical and plausible  
+3. ""The singer performs it (the ballad)"" - Grammatical and plausible
+
+All three clauses are grammatically complete and semantically plausible. A ballad can honor the dead, a singer can recite a ballad, and a singer can perform a ballad. The pronoun ""it"" correctly refers back to ""the ballad.""
+
+The nested structure is complete - we have:
+- A main subject ""The ballad"" 
+- A relative clause ""which the singer who performs it recites"" that modifies ""the ballad""
+- Within that relative clause, another relative clause ""who performs it"" that modifies ""the singer""
+- A main verb phrase ""honors the dead""
+
+Everything is grammatically sound and semantically plausible.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The ballad honors the dead. -> Grammatical and plausible
+- The singer recites the ballad. -> Grammatical and plausible  
+- The singer performs it (the ballad). -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed, with ""which"" modifying ""the ballad"" and ""who"" modifying ""the singer"". Therefore, the sentence is True.)",455,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The biochemist who,studies the enzymes that the proteins that the amines that the molecules form bind form build the bonds.,"The biochemist who studies the enzymes that the proteins that the amines that the molecules form bind form build the bonds. His discovery shapes the medicine.
+The secrets that the amines secret teach the cells. He pursues the disease.
+The life that the compounds that the chemistry that the structure reveals puzzles puzzle secrets the cells.
+",1,0,0,0,The biochemist who studies the enzymes that the proteins that the amines that the molecules form bind form build the bonds.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning:
+
+""The biochemist who studies the enzymes that the proteins that the amines that the molecules form bind form build the bonds.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The biochemist ... build the bonds""
+2. First relative clause: ""who studies the enzymes that...""
+3. Second relative clause: ""that the proteins that... form"" (modifying ""enzymes"")
+4. Third relative clause: ""that the amines that... bind"" (modifying ""proteins"")
+5. Fourth relative clause: ""that the molecules form"" (modifying ""amines"")
+
+Now let me decompose into individual clauses:
+
+1. ""The molecules form the amines"" - Grammatical and plausible (molecules can form amines)
+2. ""The amines bind the proteins"" - Grammatical and plausible (amines can bind to proteins)
+3. ""The proteins form the enzymes"" - Grammatical and plausible (proteins can form enzymes)
+4. ""The biochemist studies the enzymes"" - Grammatical and plausible
+5. ""The biochemist build the bonds"" - Wait, this is not grammatical! ""The biochemist"" is singular but ""build"" is plural. It should be ""builds""
+
+So there's a subject-verb disagreement in the main clause. The sentence is grammatically incorrect.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The molecules form the amines. -> Grammatical and plausible
+- The amines bind the proteins. -> Grammatical and plausible  
+- The proteins form the enzymes. -> Grammatical and plausible
+- The biochemist studies the enzymes. -> Grammatical and plausible
+- The biochemist build the bonds. -> This is ungrammatical due to subject-verb disagreement. ""The biochemist"" is singular but ""build"" is the plural form. It should be ""builds"".
+
+Since there is a grammatical error in the main clause (subject-verb disagreement), the sentence is False.)",486,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The bowler who the,partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs.,"The bowler who the partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs. The spectators praise the winner.
+The centuries that the centuries mark the skill. They commemorate the centuries. That the centuries that the skill that the cricket that the grass that the pond hosts teaches produces define the era",1,0,0,0,The bowler who the partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs.,"Let me break down this complex sentence step by step to analyze the nested relative clauses:
+
+The main structure seems to be: ""The bowler ... scores the runs""
+
+Let me decompose the nested clauses:
+
+1. ""The bowler scores the runs"" - This would be the main clause
+2. ""the partners bowled the bowler"" - From ""the partners that ... bowled""
+3. ""the feet carry the partners"" - From ""the feet that ... carry""
+4. ""the feet follow the feet"" - From ""the feet that the feet ... follow"" 
+5. ""the cricket cushions the feet"" - From ""the cricket cushions follow""
+6. ""the bowler impresses"" - From ""bowled impresses"" - this seems incomplete
+
+Wait, let me re-parse this more carefully:
+
+""The bowler who the partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs.""
+
+Breaking it down:
+- Main clause: ""The bowler ... scores the runs""
+- Relative clause 1: ""the partners ... bowled [the bowler]""
+- Relative clause 2: ""the feet ... carry [the partners]"" 
+- Relative clause 3: ""the feet ... follow [the feet]""
+- ""the cricket cushions follow"" - this seems to modify the inner ""feet""
+
+But there's ""impresses"" in there that doesn't seem to fit grammatically. Let me try again:
+
+""The bowler who the partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs""
+
+Actually, I think ""impresses"" might be part of the relative clause structure. Let me try:
+- ""the cricket cushions follow the feet"" 
+- ""the feet carry the partners""
+- ""the partners bowled [someone]"" 
+- ""[someone] impresses the bowler""
+
+
+- The bowler scores the runs
+
+The grammatical structure still seems problematic, particularly with how ""impresses"" integrates into the nested clauses and connects to the final predicate.","Looking at this sentence, I need to decompose the nested relative clauses carefully:
+
+""The bowler who the partners that the feet that the feet that the cricket cushions follow carry bowled impresses scores the runs.""
+
+Let me break down the clauses:
+- Main clause: ""The bowler ... scores the runs""
+- ""the cricket cushions follow the feet"" → Grammatical but semantically odd
+- ""the feet carry the partners"" → Grammatical but highly implausible (feet cannot carry partners)
+- ""the partners bowled [someone]"" → Incomplete, and then ""impresses"" appears without a clear grammatical role
+- The word ""impresses"" doesn't fit grammatically into the relative clause structure
+
+The sentence has multiple issues:
+1. The syntactic structure breaks down around ""bowled impresses"" - there's no clear grammatical relationship
+2. Several clauses are semantically implausible (feet carrying partners, cricket cushions following feet)
+3. The nested structure appears incomplete or malformed
+
+Output: False",699,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The dollar which the biochemist who,the student that the academia elects thanks declares earns determines the class.,"The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class. He discovers the enzymes. The student that the lab that the research expands employs enters the field.
+
+. . . . The outcome that the experiments that the theories inform advance advances the civilization. In the laboratories where the biologists publish the discoveries. The innovations",1,0,0,0,The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class.,"Let me carefully decompose this sentence with nested relative clauses:
+
+""The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class.""
+
+Let me break this down step by step:
+
+Main clause: ""The dollar ... determines the class""
+- Subject: ""The dollar which the biochemist who the student that the academia elects thanks declares earns""
+- Verb: ""determines"" 
+- Object: ""the class""
+
+Now let me work through the nested relative clauses:
+
+1. ""The dollar which the biochemist ... earns"" 
+   - This means ""the biochemist earns the dollar""
+
+2. ""the biochemist who the student ... thanks declares""
+   - This means ""the student thanks the biochemist"" and ""the biochemist declares""
+   - Wait, this doesn't seem right. Let me re-parse this.
+
+Actually, let me be more systematic:
+
+""The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class.""
+
+Starting from the innermost:
+- ""the academia elects the student"" (the student that the academia elects)
+- ""the student thanks the biochemist"" (the biochemist who the student thanks)
+- ""the biochemist declares ___"" - wait, what does the biochemist declare?
+- ""the biochemist earns the dollar"" (the dollar which the biochemist earns)
+
+Wait, I think I'm parsing this wrong. Let me try again:
+
+""The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class.""
+
+Let me identify the relative clause structure:
+- Main: ""The dollar ... determines the class""
+- ""which the biochemist ... earns"" modifies ""dollar""
+- ""who the student ... thanks declares"" modifies ""biochemist"" 
+
+
+- ""that the academia elects"" modifies ""student""
+
+So the innermost relationship is the academia electing the student, then the student thanking the biochemist, then the biochemist declaring something and earning the dollar, which ultimately determines the class. But I'm still uncertain about what ""declares"" attaches to—it might be that the biochemist declares the dollar, or perhaps ""declares"" is part of a different syntactic structure altogether.
+
+Let me reconsider the sentence structure. The verb ""declares"" appears to lack a clear object, and ""earns"" seems disconnected from the rest of the chain. This suggests there may be missing grammatical elements or an unusual construction that's making the sentence difficult to parse.","Looking at this sentence, I need to carefully decompose the nested relative clauses:
+
+""The dollar which the biochemist who the student that the academia elects thanks declares earns determines the class.""
+
+Let me break down the clauses:
+
+1. ""The academia elects the student"" (modifying ""student"") ✓
+2. ""The student thanks the biochemist"" (modifying ""biochemist"") ✓  
+3. ""The biochemist declares ___"" - This clause is incomplete. What does the biochemist declare?
+4. ""The biochemist earns the dollar"" (modifying ""dollar"") ✓
+5. ""The dollar determines the class"" (main clause) ✓
+
+The problem is with the verb ""declares"" - it lacks a direct object to complete the relative clause. The biochemist declares what? The sentence structure suggests ""declares"" should have an object, but none is provided, making this clause grammatically incomplete.
+
+Output: False",927,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The farmer who the,river that the bank that the hillside borders borders feeds thanks the staff.,"The farmer who the river that the bank that the hillside borders borders feeds thanks the staff. The livestock that the grain fills the greenhouse.
+
+The wheat that the fields that the farmers farm employs grow fills the silos.
+
+The weather that the crops weather affects affects the weather.
+
+The climate that the seasons affect affects",1,0,0,0,The farmer who the river that the bank that the hillside borders borders feeds thanks the staff.,"Let me decompose this complex sentence with multiple relative clauses:
+
+""The farmer who the river that the bank that the hillside borders borders feeds thanks the staff.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The farmer ... thanks the staff""
+2. The farmer is modified by: ""who the river that the bank that the hillside borders borders feeds""
+
+Now let me decompose the relative clauses:
+
+Starting from the innermost:
+- ""the hillside borders the bank"" - Grammatical and plausible
+- ""the bank that the hillside borders borders the river"" - Grammatical and plausible (the bank borders/runs alongside the river)
+- ""the river that the bank that the hillside borders borders feeds the farmer"" - Grammatical and plausible (a river can feed/water crops for a farmer)
+- ""The farmer who the river that the bank that the hillside borders borders feeds thanks the staff"" - Grammatical and plausible (a farmer can thank staff)
+
+All the decomposed clauses are:
+1. The hillside borders the bank - Grammatical and plausible
+2. The bank borders the river - Grammatical and plausible  
+3. The river feeds the farmer - Grammatical and plausible
+4. The farmer thanks the staff - Grammatical and plausible
+
+All clauses are grammatically complete and semantically plausible.","Looking at this complex sentence, I need to decompose the nested relative clauses:
+
+""The farmer who the river that the bank that the hillside borders borders feeds thanks the staff.""
+
+Breaking this down into component clauses:
+
+1. ""The hillside borders the bank"" → Grammatical and plausible
+2. ""The bank borders the river"" → Grammatical and plausible (a bank can run along a river)
+3. ""The river feeds the farmer"" → Grammatical and plausible (a river can provide water/irrigation for farming)
+4. ""The farmer thanks the staff"" → Grammatical and plausible
+
+All the decomposed clauses are grammatically complete with proper subject-verb relationships, and all meanings are semantically plausible in the real world.
+
+Output: True",502,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The fencer who,trains the heart.,"The fencer who trains the heart. He wins the title.
+
+
+The judges that the technique impresses award the medal. The audience that the skill impresses cheers the champion.
+
+
+The judges that the reflexes impress award the prize.
+
+
+The medal ceremony that the medals that the spectators that the archery entertains purchase",1,0,0,0,The fencer who trains the heart.,"Let me carefully analyze this sentence: ""The fencer who trains the heart.""
+
+First, I need to identify the main clause and any relative clauses:
+- Main clause: ""The fencer... [something]""
+- Relative clause: ""who trains the heart""
+
+Now let me decompose this:
+1. The relative clause: ""The fencer trains the heart"" - This is grammatically complete (subject + verb + object), but semantically questionable. Can someone literally ""train"" a heart? This seems implausible in real-world terms.
+
+2. The main clause: ""The fencer..."" - Wait, this is incomplete! The main clause lacks a verb. We have ""The fencer who trains the heart"" but there's no main verb to complete what the fencer does or is.
+
+So this sentence is missing a main verb to complete the sentence structure. The relative clause modifies ""the fencer"" but there's no predicate for the main subject ""the fencer.""
+
+This makes the sentence grammatically incomplete, so it should be False.","False
+
+(Reason: The sentence lacks a main verb to complete the structure. While ""who trains the heart"" forms a relative clause modifying ""the fencer,"" the main clause ""The fencer"" is incomplete - it needs a verb phrase to make a grammatically complete sentence. The sentence structure is missing the main predicate.)",308,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The jockey who,the trainer trains rings the bell.,"The jockey who the trainer trains rings the bell.
+The parents that the effort fuels cheer the winner.",1,0,0,0,The jockey who the trainer trains rings the bell.,"Let me break down this sentence to analyze it:
+
+S: The jockey who the trainer trains rings the bell.
+
+I need to decompose this into clauses:
+1. Main clause: ""The jockey rings the bell""
+2. Relative clause: ""the trainer trains the jockey"" (embedded as ""who the trainer trains"")
+
+Let me check each clause:
+1. ""The jockey rings the bell"" - This is grammatically correct and semantically plausible. A jockey could ring a bell.
+2. ""The trainer trains the jockey"" - This is grammatically correct and semantically plausible. Trainers do train jockeys.
+
+Both clauses are complete, grammatical, and semantically reasonable. The relative clause ""who the trainer trains"" properly modifies ""the jockey"" and the main clause has a complete subject-verb-object structure.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The jockey rings the bell. -> Grammatical and plausible
+- The trainer trains the jockey. -> Grammatical and plausible
+Both clauses are grammatically complete and semantically reasonable. The relative clause ""who the trainer trains"" properly modifies ""the jockey,"" and the sentence has a complete structure with subject, verb, and object. Therefore, the sentence is True.)",304,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The lawyer who the juror who,the sentence that the jury that the meaning that the deliberation that the lawyer practices guides weighs shocks questions questions explains the case.,"The lawyer who the juror who the sentence that the jury that the meaning that the deliberation that the lawyer practices guides weighs shocks questions questions explains the case. The sentences that the sentences that the lawyers execute impresses the judge. The teenagers resent the mistake.
+
+ that the mistake that the sentence that the sentence that the scholar writes clarifies shocks the family",1,0,0,0,The lawyer who the juror who the sentence that the jury that the meaning that the deliberation that the lawyer practices guides weighs shocks questions questions explains the case.,"Let me carefully decompose this complex sentence with nested relative clauses:
+
+The main structure is: ""The lawyer... explains the case.""
+
+Now let me work through the nested relative clauses step by step:
+
+1. ""The lawyer practices the deliberation"" - Grammatical and plausible
+2. ""The deliberation guides the meaning"" - Grammatical and plausible
+3. ""The meaning weighs the jury"" - This seems odd. Can a meaning ""weigh"" a jury? This is semantically implausible.
+4. ""The jury shocks the sentence"" - This is grammatically correct but semantically strange. A jury doesn't typically ""shock"" a sentence.
+5. ""The sentence questions the juror"" - Grammatically correct but semantically implausible. A sentence (as in a court ruling) cannot question a juror.
+6. ""The juror questions the lawyer"" - Grammatical and plausible
+7. ""The lawyer explains the case"" - Grammatical and plausible
+
+So we have several clauses that are semantically implausible:
+- ""The meaning weighs the jury"" 
+- ""The jury shocks the sentence""
+- ""The sentence questions the juror""
+
+Since multiple decomposed clauses have implausible meanings, this sentence should be labeled False.","False
+
+(Reason: Decomposing this long sentence into several small clauses:
+- The lawyer practices the deliberation. -> Grammatical and plausible
+- The deliberation guides the meaning. -> Grammatical and plausible  
+- The meaning weighs the jury. -> Grammatical but semantically implausible - a meaning cannot ""weigh"" a jury
+- The jury shocks the sentence. -> Grammatical but semantically implausible - a jury cannot ""shock"" a sentence
+- The sentence questions the juror. -> Grammatical but semantically implausible - a sentence (court ruling) cannot question a person
+- The juror questions the lawyer. -> Grammatical and plausible
+- The lawyer explains the case. -> Grammatical and plausible
+
+Since multiple decomposed clauses have implausible meanings in the real world, the original sentence receives False.)",497,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The manuscript which the student who,accepts accepts impresses the journal.,"The manuscript which the student who accepts accepts impresses the journal.
+
+The academic that the breakthrough impresses publishes the thesis.
+.
+. The research impresses the committee.
+. The journal publishes the review. Several researchers publish the article.
+
+. The journals accept the credit. The journal publishes the journals. In a matter of",1,0,0,0,The manuscript which the student who accepts accepts impresses the journal.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning:
+
+""The manuscript which the student who accepts accepts impresses the journal.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The manuscript ... impresses the journal""
+2. There's a relative clause modifying ""manuscript"": ""which the student who accepts accepts""
+3. Within that relative clause, there's another relative clause modifying ""student"": ""who accepts""
+
+Let me decompose the clauses:
+
+1. ""The manuscript impresses the journal"" - This is grammatical and plausible
+2. ""The student accepts the manuscript"" - This comes from ""the student... accepts"" where ""accepts"" takes ""the manuscript"" as its object
+3. ""The student accepts"" - This comes from ""who accepts"" where the student accepts something (but what?)
+
+Wait, let me be more careful. The structure is:
+- Main clause: ""The manuscript ... impresses the journal""
+- Relative clause modifying ""manuscript"": ""which the student who accepts accepts""
+- Within that relative clause, there's ""the student who accepts"" where ""who accepts"" modifies ""student""
+
+So breaking it down:
+1. ""The manuscript impresses the journal"" - grammatical and plausible
+2. From ""which the student who accepts accepts"": ""the student accepts the manuscript"" - grammatical and plausible
+3. From ""who accepts"": ""the student accepts"" - but this is incomplete, what does the student accept?
+
+Actually, let me re-analyze. The structure is:
+- ""The manuscript which [the student who accepts] accepts impresses the journal""
+- The relative clause is ""which [the student who accepts] accepts""
+- Within the subject of that relative clause, we have ""the student who accepts""
+
+So the clauses are:
+1. ""The manuscript impresses the journal"" - grammatical and plausible
+2. ""The student accepts the manuscript"" (from ""which the student accepts"") - grammatical and plausible  
+
+
+3. ""The student accepts"" (from ""who accepts"") - this seems incomplete. The nested relative clause ""who accepts"" is missing an object. What does the student accept?","Looking at this sentence, I need to decompose the nested relative clauses:
+
+""The manuscript which the student who accepts accepts impresses the journal.""
+
+Breaking this down:
+1. Main clause: ""The manuscript ... impresses the journal""
+2. Relative clause modifying ""manuscript"": ""which the student who accepts accepts""  
+3. Relative clause modifying ""student"": ""who accepts""
+
+Decomposed clauses:
+- ""The manuscript impresses the journal"" → Grammatical and plausible
+- ""The student accepts the manuscript"" → Grammatical and plausible
+- ""The student accepts"" (from ""who accepts"") → Incomplete - missing an object
+
+The relative clause ""who accepts"" is missing a direct object. The verb ""accepts"" is transitive and requires an object, but none is provided in this clause.
+
+Output: False",695,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The map which the weatherman who,views shows the path.,"The map which the weatherman who views shows the path. The channels that the caribou cross conceal the predators.
+The bears that the hikers that the forest that the eagles flee shelters hunt the wolves.
+The cold that the species lack affects the wildlife. The bear that the cabin shelters hunts the deer.
+The bear that the cabin shelters",1,0,0,0,The map which the weatherman who views shows the path.,"Let me decompose this sentence into clauses:
+
+The main sentence structure is: ""The map ... shows the path""
+
+There's a relative clause: ""which the weatherman who views""
+
+Wait, let me be more careful. Let me identify the nested structure:
+
+""The map which the weatherman who views shows the path""
+
+Let me try to parse this:
+- Main clause: ""The map ... shows the path""
+- Relative clause modifying ""map"": ""which the weatherman who views""
+
+But wait, in the relative clause ""which the weatherman who views"", there's another relative clause ""who views"" modifying ""weatherman"".
+
+So let me decompose:
+1. ""The weatherman views"" - this seems incomplete. Views what? 
+2. ""The weatherman shows the path"" - this would be grammatical and plausible
+3. ""The map shows the path"" - this is grammatical and plausible
+
+Actually, let me re-parse this more carefully:
+
+""The map which the weatherman who views shows the path""
+
+I think the structure is:
+- Main subject: ""The map""
+- Relative clause: ""which the weatherman who views shows""
+- Main verb: missing? No wait...
+
+Let me try again:
+""The map which the weatherman who views shows the path""
+
+I think this should be parsed as:
+- ""The map ... shows the path"" (main clause)
+- ""which the weatherman who views [something] shows"" (relative clause modifying ""map"")
+
+But this doesn't make sense. Let me try a different parsing:
+
+""The map which the weatherman who views shows the path""
+
+Maybe it's:
+- Main clause: ""The map shows the path""
+- Relative clause: ""which the weatherman who views shows""
+
+In the relative clause ""which the weatherman who views shows"":
+- ""which"" refers to ""the map""
+- ""the weatherman who views"" is the subject
+- But what does ""the weatherman who views"" do? The clause says ""shows"" but that would mean ""the weatherman shows which"" which would mean ""the weatherman shows the map""
+
+
+- The core issue is that ""the weatherman who views"" lacks an object for the verb ""views"". The relative clause ""who views"" needs something to complete it, but there's nothing provided. Meanwhile, ""the weatherman shows the map"" and ""the map shows the path"" are both grammatically complete and sensible on their own.","False
+
+(Reason: Decomposing this sentence into clauses:
+- ""The map shows the path"" -> Grammatical and plausible (main clause)
+- ""The weatherman shows the map"" -> Grammatical and plausible (from the relative clause ""which the weatherman... shows"")
+- ""The weatherman views"" -> This clause is incomplete as it lacks an object for the verb ""views""
+
+Since the relative clause ""who views"" is missing a necessary object to complete the verb phrase, the sentence is grammatically incomplete and therefore False.)",688,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The nurse who the,"patient that the vitals reassure thanks monitors the vitals.
+.","The nurse who the patient that the vitals reassure thanks monitors the vitals.
+.
+The cardiologist that the patient thanks monitors the cholesterol. The cholesterol that the cholesterol levels reassure the staff.
+The cardiologist that the cholesterol worries orders the cholesterol biopsy. The cholesterol levels that the blood tests reassure the cardiologist.
+The",1,0,0,0,"The nurse who the patient that the vitals reassure thanks monitors the vitals.
+.","Let me decompose this sentence carefully:
+
+The sentence is: ""The nurse who the patient that the vitals reassure thanks monitors the vitals.""
+
+Let me break this down step by step:
+
+Main clause: ""The nurse ... monitors the vitals""
+
+There's a relative clause modifying ""the nurse"": ""who the patient that the vitals reassure thanks""
+
+Within that relative clause, there's another relative clause modifying ""the patient"": ""that the vitals reassure""
+
+So let me decompose:
+1. ""The vitals reassure the patient"" - This is grammatically correct but semantically strange. Vitals (vital signs) don't typically ""reassure"" patients - usually it's the other way around where good vitals reassure doctors/nurses, or patients might be reassured by their own vitals. But it's not completely implausible.
+
+2. ""The patient thanks the nurse"" - This is grammatically correct and semantically plausible.
+
+3. ""The nurse monitors the vitals"" - This is grammatically correct and semantically plausible.
+
+So the full sentence structure is:
+- The nurse [who the patient [that the vitals reassure] thanks] monitors the vitals.
+
+All the clauses are grammatically complete and while ""vitals reassure the patient"" is a bit unusual, it's not completely implausible in meaning. Patients could be reassured by their own vital signs being normal.
+
+Therefore, this should be True.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+""The nurse who the patient that the vitals reassure thanks monitors the vitals.""
+
+Decomposing into clauses:
+1. ""The vitals reassure the patient"" - Grammatical and plausible (patients can be reassured by good vital signs)
+2. ""The patient thanks the nurse"" - Grammatical and plausible  
+3. ""The nurse monitors the vitals"" - Grammatical and plausible
+
+All clauses are grammatically complete with proper subjects and verbs. While ""vitals reassure the patient"" is somewhat uncommon phrasing, it's semantically plausible - patients can indeed be reassured by their vital signs being normal.
+
+Output: True",502,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The paralegal who the,disorder that the disorder that the disorder that theism distorts causes threatens seeks explains the phenomenon.,"The paralegal who the disorder that the disorder that the disorder that theism distorts causes threatens seeks explains the phenomenon. The hypothesis that the observations that the experiments that the disciples conduct test explain intrigues the philosopher. The hypothesis that the disorder that the disorder that the theory that the physicist explains explains causes troubles the schism.
+The philosopher that",1,0,0,0,The paralegal who the disorder that the disorder that the disorder that theism distorts causes threatens seeks explains the phenomenon.,"Let me decompose this sentence step by step to analyze the relative clauses:
+
+The sentence is: ""The paralegal who the disorder that the disorder that the disorder that theism distorts causes threatens seeks explains the phenomenon.""
+
+Let me break this down:
+- Main clause: ""The paralegal explains the phenomenon""
+- The paralegal is modified by a relative clause starting with ""who""
+
+The relative clause is: ""who the disorder that the disorder that the disorder that theism distorts causes threatens seeks""
+
+This means: ""the paralegal seeks the disorder that...""
+
+Now I need to decompose the nested relative clauses:
+
+1. ""theism distorts the disorder"" - Grammatical and plausible (theism could conceptually distort a disorder)
+2. ""the disorder that theism distorts causes the disorder"" - This means one disorder causes another disorder. Grammatical and plausible.
+3. ""the disorder that the disorder that theism distorts causes threatens the disorder"" - This means a disorder threatens another disorder. This is grammatically correct but semantically questionable - disorders don't typically ""threaten"" other disorders in a literal sense.
+4. ""the paralegal seeks the disorder that..."" - Grammatical and plausible (a paralegal could seek information about a disorder)
+5. ""The paralegal explains the phenomenon"" - Grammatical and plausible
+
+The main issue I see is in clause 3: ""the disorder threatens the disorder"" - while grammatically correct, it's semantically implausible. Disorders are medical/psychological conditions and don't typically ""threaten"" other disorders in the way that living beings threaten each other.","False
+
+(Reason: Decomposing this sentence into several clauses:
+- Theism distorts the disorder. -> Grammatical and plausible
+- The disorder that theism distorts causes the disorder. -> Grammatical and plausible  
+- The disorder that the disorder causes threatens the disorder. -> Grammatical but semantically implausible. Disorders are medical/psychological conditions that don't typically ""threaten"" other disorders in the way living beings threaten each other.
+- The paralegal seeks the disorder. -> Grammatical and plausible
+- The paralegal explains the phenomenon. -> Grammatical and plausible
+
+Since one of the decomposed clauses contains implausible meaning (a disorder threatening another disorder), the original sentence receives False.)",539,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The pen which the orthodontist who,examines fixes impresses the surgeon.,"The pen which the orthodontist who examines fixes impresses the surgeon. They compare the ligaments. The procedure requires the patience. He prescribes the implants. Mr. Bowers recommends the implants. Mr. Rodeo visits the clinic. The recovery that the dentist anticipates requires the medication.
+The operation that the dentist recommends improves the jaws.",1,0,0,0,The pen which the orthodontist who examines fixes impresses the surgeon.,"Let me carefully decompose this sentence step by step to analyze its grammatical structure and meaning.
+
+The sentence is: ""The pen which the orthodontist who examines fixes impresses the surgeon.""
+
+Let me break down the nested relative clauses:
+
+Main clause structure: ""The pen ... impresses the surgeon""
+- Subject: ""The pen which the orthodontist who examines fixes""
+- Verb: ""impresses"" 
+- Object: ""the surgeon""
+
+Now let me decompose the relative clauses:
+
+1. ""The pen impresses the surgeon"" - This is the main clause. Grammatically correct and plausible.
+
+2. ""The orthodontist fixes the pen"" - This comes from ""the pen which the orthodontist...fixes"". Grammatically correct and plausible (an orthodontist could fix a pen).
+
+3. ""The orthodontist examines"" - This comes from ""the orthodontist who examines"". But wait, this is incomplete. ""Examines"" needs an object. What does the orthodontist examine? This relative clause is missing an object for the verb ""examines"".
+
+Let me double-check this analysis:
+- ""The pen which the orthodontist who examines fixes impresses the surgeon""
+- The relative clause ""who examines"" modifying ""orthodontist"" is incomplete because ""examines"" is a transitive verb that requires an object, but no object is provided.
+
+This makes the sentence grammatically incomplete and therefore False.","False
+
+(Reason: Decomposing the nested relative clauses:
+- ""The pen impresses the surgeon"" -> Grammatical and plausible
+- ""The orthodontist fixes the pen"" -> Grammatical and plausible  
+- ""The orthodontist examines"" -> This relative clause is incomplete because the transitive verb ""examines"" lacks a direct object. What does the orthodontist examine? This missing component makes the sentence grammatically incorrect.)",439,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The priest who the telemarketer who,the call that the speaker enters registers summons consults the relatives.,"The priest who the telemarketer who the call that the speaker enters registers summons consults the relatives. When the message reaches the parents, the parents address the relatives. The relatives bless the children.
+
+The boy that the violin entertains studies the violin. The parents applaud the achievement. He reads the verses. He reads the verses that the brother loves",1,0,0,0,The priest who the telemarketer who the call that the speaker enters registers summons consults the relatives.,"Let me break down this complex sentence with nested relative clauses:
+
+""The priest who the telemarketer who the call that the speaker enters registers summons consults the relatives.""
+
+I need to decompose this into smaller clauses:
+
+1. ""The speaker enters the call"" - Grammatical and plausible
+2. ""The call registers the telemarketer"" - This seems odd. Calls don't typically register telemarketers. This is implausible.
+3. ""The telemarketer summons the priest"" - Grammatical and plausible
+4. ""The priest consults the relatives"" - Grammatical and plausible
+
+Wait, let me be more careful about the structure:
+
+""The priest [who the telemarketer [who the call [that the speaker enters] registers] summons] consults the relatives.""
+
+Breaking it down:
+- ""the speaker enters the call"" - This is the relative clause modifying ""call""
+- ""the call registers the telemarketer"" - This is saying the call registers the telemarketer, which is implausible
+- ""the telemarketer summons the priest"" - This is the relative clause modifying ""priest"" 
+- ""the priest consults the relatives"" - This is the main clause
+
+The issue is with ""the call registers the telemarketer"" - this doesn't make semantic sense. Calls don't register people; people register for calls or services.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The speaker enters the call. -> Grammatical and plausible
+- The call registers the telemarketer. -> Grammatical but semantically implausible. Calls cannot register telemarketers; this action doesn't make sense in the real world.
+- The telemarketer summons the priest. -> Grammatical and plausible
+- The priest consults the relatives. -> Grammatical and plausible
+
+Since one of the decomposed clauses has implausible meaning, the original sentence receives False.)",453,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The ranger who,the hikers trust guides the herd.,"The ranger who the hikers trust guides the herd. He patrols the trails. He examines the moss. He collects the leaves. He reads the maps. He maps the terrain. The kids that the dinosaur fascinates click the map.
+
+The trestle that the rock that the climbers that the dinosaur fascinates photograph weakens the",1,0,0,0,The ranger who the hikers trust guides the herd.,"Let me decompose this sentence step by step:
+
+The sentence is: ""The ranger who the hikers trust guides the herd.""
+
+This has a main clause and a relative clause. Let me break it down:
+
+Main clause: ""The ranger guides the herd""
+- Subject: ""The ranger""
+- Verb: ""guides"" 
+- Object: ""the herd""
+This is grammatically correct and semantically plausible - rangers do guide herds of animals.
+
+Relative clause: ""who the hikers trust""
+- This modifies ""the ranger""
+- The decomposed clause would be: ""The hikers trust the ranger""
+- Subject: ""The hikers""
+- Verb: ""trust""
+- Object: ""the ranger"" (which corresponds to ""who"" in the relative clause)
+This is also grammatically correct and semantically plausible - hikers would trust a ranger.
+
+Both clauses are complete, grammatical, and semantically plausible. The overall sentence structure is correct.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The ranger guides the herd. → Grammatical and plausible
+- The hikers trust the ranger. → Grammatical and plausible
+Both clauses are complete and semantically reasonable - it makes sense that hikers would trust a ranger and that a ranger would guide a herd of animals. The sentence is grammatically correct.)",325,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The reporter who the professor who,the questions that the students dodge irritates emails investigates the matter.,"The reporter who the professor who the questions that the students dodge irritates emails investigates the matter.
+
+The editor that the plagiarism concerns edits the article.
+
+The editor retracts the article inconsistently. However, the publishers sue the publisher.
+. . . . The scandal that the article reveals ruins the careers.
+
+The newspaper",1,0,0,0,The reporter who the professor who the questions that the students dodge irritates emails investigates the matter.,"Let me break down this sentence step by step to check if it's grammatically correct and semantically plausible.
+
+The sentence is: ""The reporter who the professor who the questions that the students dodge irritates emails investigates the matter.""
+
+Let me decompose this into clauses:
+
+1. Main clause: ""The reporter investigates the matter"" - This is grammatical and plausible.
+
+2. First relative clause: ""the professor emails the reporter"" (from ""the reporter who the professor emails"") - This is grammatical and plausible.
+
+3. Second relative clause: ""the questions irritate the professor"" (from ""the professor who the questions irritates"") - This is grammatical and plausible.
+
+4. Third relative clause: ""the students dodge the questions"" (from ""the questions that the students dodge"") - This is grammatical and plausible.
+
+Wait, let me re-examine the structure more carefully:
+
+""The reporter who [the professor who [the questions that the students dodge] irritates] emails investigates the matter.""
+
+Breaking it down:
+- ""the students dodge the questions"" - grammatical and plausible
+- ""the questions irritate the professor"" - grammatical and plausible  
+- ""the professor emails the reporter"" - grammatical and plausible
+- ""the reporter investigates the matter"" - grammatical and plausible
+
+All the clauses are complete and meaningful. The nested structure is complex but grammatically sound.","True
+
+(Reason: Decomposing this complex sentence into several clauses:
+- The students dodge the questions. → Grammatical and plausible
+- The questions irritate the professor. → Grammatical and plausible  
+- The professor emails the reporter. → Grammatical and plausible
+- The reporter investigates the matter. → Grammatical and plausible
+
+All decomposed clauses are grammatically complete and semantically plausible. The nested relative clause structure, while complex, is syntactically well-formed with each relative pronoun properly connecting to its antecedent. Therefore, the sentence receives True.)",469,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The sociologist who the,findings that the research that the biologists publish advances inform publishes the studies.,"The sociologist who the findings that the research that the biologists publish advances inform publishes the studies.
+
+The journal that the biologist publishes inspires the colleagues.
+
+The theories inspire the biologists. The predictions that the organisms evolve inform the laws.
+. . .Until the discipline that the biologists that the life that the organism that the biologists research",1,0,0,0,The sociologist who the findings that the research that the biologists publish advances inform publishes the studies.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning:
+
+The main sentence structure seems to be: ""The sociologist... publishes the studies.""
+
+Now let me trace through the nested relative clauses:
+
+1. ""The sociologist who... publishes the studies"" - this is the main clause
+2. ""the findings... inform"" - this seems to be a relative clause modifying something
+3. ""the research that the biologists publish"" - this is a relative clause modifying ""research""
+4. ""the biologists publish advances"" - wait, let me re-parse this
+
+Let me try again more carefully:
+
+""The sociologist who the findings that the research that the biologists publish advances inform publishes the studies.""
+
+Breaking it down:
+- Main clause: ""The sociologist... publishes the studies""
+- Relative clause 1: ""who the findings... inform"" (modifying ""sociologist"")
+- Relative clause 2: ""that the research... advances"" (modifying ""findings"") 
+- Relative clause 3: ""that the biologists publish"" (modifying ""research"")
+
+So the decomposed clauses would be:
+1. The biologists publish the research. ✓ (grammatical and plausible)
+2. The research advances the findings. ✓ (grammatical and plausible)
+3. The findings inform the sociologist. ✓ (grammatical and plausible)
+4. The sociologist publishes the studies. ✓ (grammatical and plausible)
+
+All the individual clauses are grammatically complete and semantically plausible. The nested structure is complex but appears to be complete.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+""The sociologist who the findings that the research that the biologists publish advances inform publishes the studies.""
+
+Breaking down the clauses:
+1. The biologists publish the research. → Grammatical and plausible
+2. The research advances the findings. → Grammatical and plausible  
+3. The findings inform the sociologist. → Grammatical and plausible
+4. The sociologist publishes the studies. → Grammatical and plausible
+
+Each decomposed clause is grammatically complete with proper subject-verb-object structure, and all meanings are plausible in an academic context. The nested relative clause structure is complex but syntactically complete.
+
+Output: True",548,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The soldier who the student who,the discipline toughens thanks awards the medal.,"The soldier who the student who the discipline toughens thanks awards the medal.
+
+The parents comfort the widow. They comfort the soldier.
+
+The families thank the colonel. The medal honors the valor. However the medals that the families that the soldier that the medal honors inspires polish disappoints the families.
+
+The ceremony that the village",1,0,0,0,The soldier who the student who the discipline toughens thanks awards the medal.,"Let me decompose this sentence into clauses to analyze it:
+
+The sentence is: ""The soldier who the student who the discipline toughens thanks awards the medal.""
+
+Let me work through this step by step:
+
+Main clause: ""The soldier ... awards the medal""
+- This needs to be completed properly
+
+First relative clause: ""who the student ... thanks""
+- This modifies ""the soldier""
+- So we have: ""the student thanks the soldier""
+
+Second relative clause: ""who the discipline toughens"" 
+- This modifies ""the student""
+- So we have: ""the discipline toughens the student""
+
+So the decomposed clauses are:
+1. ""The discipline toughens the student"" - Grammatical and plausible
+2. ""The student thanks the soldier"" - Grammatical and plausible  
+3. ""The soldier awards the medal"" - Grammatical and plausible
+
+All three clauses are grammatically complete and semantically plausible. The nested structure is properly formed with each relative clause modifying the appropriate noun.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+""The soldier who the student who the discipline toughens thanks awards the medal.""
+
+Decomposing into clauses:
+1. ""The discipline toughens the student"" - Grammatical and plausible
+2. ""The student thanks the soldier"" - Grammatical and plausible  
+3. ""The soldier awards the medal"" - Grammatical and plausible
+
+All clauses are grammatically complete with proper subject-verb-object structure. The nested relative clauses are properly formed, with ""who the discipline toughens"" modifying ""the student"" and ""who the student thanks"" modifying ""the soldier."" The meanings are all plausible in real-world contexts.
+
+Output: True",417,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The trap which the soldier who,the enemy that the fortress that the gunner captures shelters fears escapes alarms the intelligence.,The trap which the soldier who the enemy that the fortress that the gunner captures shelters fears escapes alarms the intelligence. The trapmaker calculates the score. The cipher that the code hides confuses the spy. The cipher hides the messages. The spies that the code puzzles crack the code. The algorithm that the code that the cipher that the engineer studies secret,1,0,0,0,The trap which the soldier who the enemy that the fortress that the gunner captures shelters fears escapes alarms the intelligence.,"Let me carefully decompose this sentence into its constituent clauses:
+
+The main sentence structure is: ""The trap ... alarms the intelligence""
+
+Now let me break down the relative clauses:
+
+1. ""The trap which the soldier ... escapes"" - so ""the soldier escapes the trap""
+2. ""the soldier who the enemy ... fears"" - so ""the enemy fears the soldier""
+3. ""the enemy that the fortress ... shelters"" - so ""the fortress shelters the enemy""
+4. ""the fortress that the gunner captures"" - so ""the gunner captures the fortress""
+
+So the decomposed clauses are:
+- The gunner captures the fortress. -> Grammatical and plausible
+- The fortress shelters the enemy. -> Grammatical and plausible
+- The enemy fears the soldier. -> Grammatical and plausible
+- The soldier escapes the trap. -> Grammatical and plausible
+- The trap alarms the intelligence. -> Grammatical and plausible
+
+All clauses are grammatically complete and semantically plausible in a military context. The nested structure is complex but properly formed.","Let me decompose this complex sentence into its constituent clauses:
+
+- The gunner captures the fortress. → Grammatical and plausible
+- The fortress shelters the enemy. → Grammatical and plausible  
+- The enemy fears the soldier. → Grammatical and plausible
+- The soldier escapes the trap. → Grammatical and plausible
+- The trap alarms the intelligence. → Grammatical and plausible
+
+The main sentence structure is ""The trap ... alarms the intelligence"" with multiple nested relative clauses properly connected. Each decomposed clause is grammatically complete with a subject and verb, and all meanings are plausible in a military context.
+
+Output: True",413,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The umpire who,determines the score.,"The umpire who determines the score. He orders the runs.
+The bases that the bases that the ball that the bats that the field holds strike hit fill fill satisfy the wicket.
+The visitors that the boundary that the players circle divides celebrate the win.
+The players that the boundary that the balls that the ball that the hand",1,0,0,0,The umpire who determines the score.,"Let me analyze this sentence step by step.
+
+The sentence is: ""The umpire who determines the score.""
+
+First, I need to identify the structure. This appears to be a sentence with a relative clause:
+- Main clause: ""The umpire...""
+- Relative clause: ""who determines the score""
+
+Now let me try to decompose this:
+- The relative clause ""who determines the score"" modifies ""the umpire"", so we have ""the umpire determines the score"" - this is grammatical and plausible.
+- But what about the main clause? We have ""The umpire who determines the score"" - but there's no main verb for the subject ""the umpire"". 
+
+The sentence structure is: ""The umpire [who determines the score]"" - but after the relative clause, there's no verb phrase to complete the main sentence. It's missing a main verb.
+
+This is similar to the example ""The actor that the dog was angry"" where there was a missing verb phrase.
+
+The sentence is incomplete grammatically because it lacks a main verb for the subject ""The umpire"".","False
+
+(Reason: The sentence has an incomplete main clause. While ""the umpire determines the score"" forms a complete and plausible relative clause, the main sentence ""The umpire who determines the score"" lacks a main verb phrase to complete the grammatical structure. The subject ""The umpire"" needs a predicate to form a complete sentence.)",334,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The veterinarian who the,"bones that the tissue that the brushing removes supports indicate treats the injured.
+.","The veterinarian who the bones that the tissue that the brushing removes supports indicate treats the injured.
+.
+
+The operation that the recovery that the condition improves benefits requires the patience. Despite the disabilities, the recovery that the treatment that the specialist recommends improves improves returns the strength.",1,0,0,0,"The veterinarian who the bones that the tissue that the brushing removes supports indicate treats the injured.
+.","Let me carefully decompose this sentence with nested relative clauses:
+
+""The veterinarian who the bones that the tissue that the brushing removes supports indicate treats the injured.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The veterinarian ... treats the injured""
+2. First relative clause: ""who the bones ... indicate"" (modifying ""veterinarian"")
+3. Second relative clause: ""that the tissue ... supports"" (modifying ""bones"")
+4. Third relative clause: ""that the brushing removes"" (modifying ""tissue"")
+
+Now let me decompose into individual clauses:
+- ""The brushing removes the tissue"" → Grammatical and plausible (brushing can remove tissue)
+- ""The tissue supports the bones"" → Grammatical and plausible (tissue can support bones)
+- ""The bones indicate the veterinarian"" → Grammatical but semantically questionable (bones indicating a veterinarian is quite implausible)
+- ""The veterinarian treats the injured"" → Grammatical and plausible
+
+The issue here is that ""the bones indicate the veterinarian"" doesn't make semantic sense. Bones don't typically ""indicate"" a veterinarian in any plausible scenario. This makes the meaning implausible.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The brushing removes the tissue. → Grammatical and plausible
+- The tissue supports the bones. → Grammatical and plausible  
+- The bones indicate the veterinarian. → Grammatical but semantically implausible (bones don't indicate veterinarians in any realistic scenario)
+- The veterinarian treats the injured. → Grammatical and plausible
+
+Since one of the decomposed clauses has implausible meaning, the original sentence receives False.)",416,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The voter who,the election that the day that the ballots count shapes determines receives the vote.,"The voter who the election that the day that the ballots count shapes determines receives the vote.
+
+The ballots that the booths that the voters fill register count the votes. Most voters cast a vote.
+.
+
+The ballots that the canvass that the election that the county that the boundary defines distributes reaches count the votes.",1,0,0,0,The voter who the election that the day that the ballots count shapes determines receives the vote.,"Let me decompose this sentence carefully to analyze its grammatical structure and meaning.
+
+The sentence is: ""The voter who the election that the day that the ballots count shapes determines receives the vote.""
+
+Let me try to break this down:
+
+Main clause: ""The voter... receives the vote""
+- Subject: ""The voter who [relative clause]""
+- Verb: ""receives"" 
+- Object: ""the vote""
+
+Now I need to analyze the relative clause: ""who the election that the day that the ballots count shapes determines""
+
+This seems to be: ""the voter who [someone/something] determines""
+But what determines the voter? Let's see: ""the election that the day that the ballots count shapes determines""
+
+So we have:
+- ""the election... determines [the voter]""
+- ""the day that the ballots count shapes [the election]""
+
+Let me try to decompose all clauses:
+1. ""The voter receives the vote"" - grammatical and plausible
+2. ""The election determines the voter"" - grammatical and plausible (elections can determine who becomes a voter or eligible voter)
+3. ""The day shapes the election"" - grammatical and plausible 
+4. ""The ballots count [something]"" - wait, this doesn't seem right
+
+Let me re-examine: ""the day that the ballots count""
+This could be interpreted as ""the day when the ballots are counted"" but the structure suggests ""the ballots count [something]"" where ""count"" is a verb.
+
+Actually, looking more carefully: ""the day that the ballots count shapes""
+This seems to be saying ""the ballots count shapes"" - which doesn't make grammatical sense. ""Count"" here would need an object, and ""shapes"" doesn't work as an object for ""count.""
+
+Wait, let me try again: ""the day that the ballots count shapes [the election]""
+
+
+I'm misreading the nesting. Let me be more systematic about the relative clause structure: the main clause is ""The voter receives the vote,"" modified by ""who the election determines,"" where ""the election"" is itself modified by ""that the day shapes,"" and ""the day"" is modified by ""that the ballots count."" So the four nested clauses are: the voter receives the vote; the election determines the voter; the day shapes the election; and the ballots count.
+
+The last clause initially seems incomplete—""the ballots count"" needs an object. But if I read ""count"" as an intransitive verb meaning ""to matter"" or ""to be significant,"" then it works: the ballots matter. With this interpretation, all four clauses are grammatically sound and semantically coherent.","Looking at this sentence, I need to decompose the nested relative clauses carefully:
+
+""The voter who the election that the day that the ballots count shapes determines receives the vote.""
+
+Let me break this down into component clauses:
+
+1. ""The voter receives the vote"" - grammatical and plausible
+2. ""The election determines the voter"" - grammatical and plausible (elections can determine voter eligibility/status)
+3. ""The day shapes the election"" - grammatical and plausible (election day can shape the outcome)
+4. ""The ballots count"" - grammatical and plausible (using ""count"" as an intransitive verb meaning ""matter"" or ""are significant"")
+
+Each decomposed clause is grammatically complete and semantically plausible. The nested structure, while complex, maintains proper grammatical relationships throughout.
+
+Output: True",1010,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The waiter who the customer who,the soup satisfies tip thanks the table.,The waiter who the customer who the soup satisfies tip thanks the table.,1,0,0,0,The waiter who the customer who the soup satisfies tip thanks the table.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The waiter who the customer who the soup satisfies tip thanks the table.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The waiter... thanks the table""
+2. First relative clause: ""who the customer... tip"" (modifying ""the waiter"")
+3. Second relative clause: ""who the soup satisfies"" (modifying ""the customer"")
+
+Let me decompose into individual clauses:
+
+1. ""The soup satisfies the customer"" - Grammatical and plausible
+2. ""The customer tip the waiter"" - This has a grammatical issue. ""Tip"" should be ""tips"" for subject-verb agreement. The customer (singular) tips (not tip).
+3. ""The waiter thanks the table"" - Grammatical but semantically strange. Usually people thank other people, not objects like tables.
+
+Wait, let me re-examine the structure more carefully:
+
+""The waiter who the customer who the soup satisfies tip thanks the table""
+
+Actually, let me parse this more carefully:
+- Main subject: ""The waiter""
+- Relative clause modifying ""the waiter"": ""who the customer who the soup satisfies tip""
+- Main verb: ""thanks""
+- Main object: ""the table""
+
+In the relative clause ""who the customer who the soup satisfies tip"":
+- ""who"" refers to the waiter
+- ""the customer who the soup satisfies"" is the subject of this relative clause
+- ""tip"" is the verb
+- The object would be ""who"" (referring to the waiter)
+
+So the decomposed clauses are:
+1. ""The soup satisfies the customer"" - Grammatical and plausible
+2. ""The customer tips the waiter"" - Grammatical and plausible
+
+
+3. ""The waiter thanks the table"" - While grammatically correct, this is semantically implausible since people don't typically thank inanimate objects. This implausibility makes the overall sentence False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The soup satisfies the customer. -> Grammatical and plausible
+- The customer tips the waiter. -> Grammatical and plausible  
+- The waiter thanks the table. -> Grammatical but semantically implausible. People typically thank other people, not inanimate objects like tables.
+Since one of the decomposed clauses has implausible meaning, the original sentence receives False.)",580,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The window-washer who the teacher who,"the daughter loves fixes cleanses the dishes.
+.","The window-washer who the teacher who the daughter loves fixes cleanses the dishes.
+.
+The clothes that the towels that the customers that the pantry that the laundry fills attracts toss clog the closets. She shrugs it off. She folds the sweater.
+The laundry that the cashier that the customers that the convenience saves thank cleanses",1,0,0,0,"The window-washer who the teacher who the daughter loves fixes cleanses the dishes.
+.","Let me break down this sentence and analyze it carefully:
+
+""The window-washer who the teacher who the daughter loves fixes cleanses the dishes.""
+
+Let me decompose this into clauses:
+
+1. Main clause: ""The window-washer ... cleanses the dishes""
+2. Relative clause 1: ""the teacher ... fixes [the window-washer]"" 
+3. Relative clause 2: ""the daughter loves [the teacher]""
+
+So the decomposed clauses are:
+- The daughter loves the teacher. -> Grammatical and plausible
+- The teacher fixes the window-washer. -> Grammatical and plausible (a teacher could fix/repair something for a window-washer)
+- The window-washer cleanses the dishes. -> Grammatical but semantically odd - window-washers typically clean windows, not dishes. However, it's not completely implausible that a window-washer might also clean dishes.
+
+All the clauses are grammatically complete and the meanings, while perhaps unusual, are plausible. The sentence structure is complex but grammatically correct.","Let me decompose this sentence into its constituent clauses:
+
+""The window-washer who the teacher who the daughter loves fixes cleanses the dishes.""
+
+Decomposed clauses:
+- The daughter loves the teacher. → Grammatical and plausible
+- The teacher fixes the window-washer. → Grammatical and plausible  
+- The window-washer cleanses the dishes. → Grammatical and plausible (though unusual, as window-washers typically clean windows, but they could clean dishes too)
+
+All clauses are grammatically complete with proper subject-verb relationships. While the scenario is uncommon (a window-washer cleaning dishes), it's not implausible. The nested relative clause structure is properly formed.
+
+Output: True",419,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The ballad which the singer who,the crowd applauds cherishes recalls the childhood.,"The ballad which the singer who the crowd applauds cherishes recalls the childhood. ""The love that the boy that the violin that the piano features harvests swallows sweetens the morning,"" the tune concludes Stevie the boy.
+
+
+The parents that the memories that the childhood that the nursery informs inspires treasure the moment.
+
+.
+
+ ",12,0,0,0,The ballad which the singer who the crowd applauds cherishes recalls the childhood.,"Let me decompose this sentence into its component clauses to analyze the grammatical structure and meaning:
+
+The main sentence structure is: ""The ballad ... recalls the childhood.""
+
+There are nested relative clauses:
+1. ""The ballad which the singer ... cherishes recalls the childhood""
+2. ""the singer who the crowd applauds cherishes [the ballad]""
+
+Let me break this down step by step:
+
+Main clause: ""The ballad recalls the childhood""
+- Subject: The ballad
+- Verb: recalls 
+- Object: the childhood
+This is grammatical and plausible.
+
+First relative clause: ""which the singer ... cherishes""
+- This modifies ""the ballad""
+- Full clause: ""the singer cherishes the ballad""
+- This is grammatical and plausible.
+
+Second relative clause: ""who the crowd applauds""
+- This modifies ""the singer""  
+- Full clause: ""the crowd applauds the singer""
+- This is grammatical and plausible.
+
+So the decomposed clauses are:
+1. ""The ballad recalls the childhood"" - Grammatical and plausible
+2. ""The singer cherishes the ballad"" - Grammatical and plausible  
+3. ""The crowd applauds the singer"" - Grammatical and plausible
+
+All clauses are complete, grammatical, and semantically plausible. The overall sentence structure is correct with proper nested relative clauses.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+Main clause: ""The ballad recalls the childhood""
+Relative clause 1: ""which the singer cherishes"" (modifying ""the ballad"")
+Relative clause 2: ""who the crowd applauds"" (modifying ""the singer"")
+
+Decomposed clauses:
+- The ballad recalls the childhood. → Grammatical and plausible
+- The singer cherishes the ballad. → Grammatical and plausible  
+- The crowd applauds the singer. → Grammatical and plausible
+
+All clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed with appropriate relative pronouns (""which"" for the ballad, ""who"" for the singer).
+
+Output: True",519,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The biochemist who,studies the chemicals that the samples reveal build the enzymes.,"The biochemist who studies the chemicals that the samples reveal build the enzymes.
+The academia that the discovery that the researchers that the chemistry intrigues publish transforms honors the scholar.
+The result that the experiments reveal inspires the biologists.
+The journals that the discoveries inspire publish the discoveries.
+The life that the samples that the experiments that the",12,0,0,0,The biochemist who studies the chemicals that the samples reveal build the enzymes.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The biochemist who studies the chemicals that the samples reveal build the enzymes.""
+
+Let me break this down into clauses:
+
+1. Main clause: ""The biochemist ... build the enzymes""
+2. Relative clause 1: ""who studies the chemicals"" (modifying ""biochemist"")
+3. Relative clause 2: ""that the samples reveal"" (modifying ""chemicals"")
+
+Now let me reconstruct the full clauses:
+1. ""The biochemist build the enzymes"" - This is grammatically incorrect. It should be ""The biochemist builds the enzymes"" (subject-verb agreement issue)
+2. ""The biochemist studies the chemicals"" - Grammatical and plausible
+3. ""The samples reveal the chemicals"" - Grammatical and plausible
+
+Wait, let me re-analyze this more carefully. The main issue is with the verb agreement in the main clause.
+
+The subject of the main clause is ""The biochemist"" (singular), but the verb is ""build"" (plural form). It should be ""builds"" to agree with the singular subject.
+
+So the sentence has a grammatical error due to subject-verb disagreement, making it False.","False
+
+(Reason: Decomposing the clauses:
+- ""The biochemist builds the enzymes"" - This should be the main clause, but the verb ""build"" doesn't agree with the singular subject ""The biochemist"". It should be ""builds"".
+- ""The biochemist studies the chemicals"" - Grammatical and plausible
+- ""The samples reveal the chemicals"" - Grammatical and plausible
+
+The subject-verb disagreement in the main clause makes this sentence grammatically incorrect, therefore False.)",403,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The bowler who the,cricket that the match that the bats that the bats that the field produces include dodge involves scores hits the wickets.,"The bowler who the cricket that the match that the bats that the bats that the field produces include dodge involves scores hits the wickets. The wickets that the cricketer that the clothes protect wraps the balls.
+
+The balls that the wickets that the boundary that the batsman that the cricket club trains reaches spin off the boundary",12,0,0,0,The bowler who the cricket that the match that the bats that the bats that the field produces include dodge involves scores hits the wickets.,"Let me decompose this complex sentence with nested relative clauses step by step:
+
+The main structure is: ""The bowler hits the wickets""
+And there's a relative clause modifying ""bowler"": ""who the cricket ... scores""
+
+Let me break down all the nested clauses:
+
+1. ""The field produces the bats"" - Grammatical and plausible (a field can produce bats, maybe cricket bats are made there)
+2. ""The bats include the bats"" - This is weird - bats include bats? This doesn't make much sense
+3. ""The bats dodge the match"" - This is implausible. Bats (cricket equipment) cannot dodge a match
+4. ""The match involves the cricket"" - This is a bit odd phrasing but could be plausible (a match involves cricket)
+5. ""The cricket scores the bowler"" - This is implausible. Cricket (the sport/game) cannot score a bowler
+6. ""The bowler hits the wickets"" - Grammatical and plausible
+
+Let me trace through the structure more carefully:
+- ""The bowler who [the cricket that [the match that [the bats that [the bats that the field produces] include] dodge] involves] scores hits the wickets""
+
+Breaking it down:
+- The field produces the bats → OK
+- The bats (that the field produces) include the bats → This is circular and doesn't make sense
+- The match (that the bats include) dodge → Bats cannot dodge, this is implausible
+- The cricket (that the match involves) scores the bowler → Cricket cannot score a bowler, this is implausible  
+- The bowler (who the cricket scores) hits the wickets → Main clause is fine
+
+
+- The core issue is that several of these embedded clauses violate basic semantic constraints - particularly the ones where inanimate objects like bats and cricket are assigned actions they can't perform.","False
+
+(Reason: Decomposing this long sentence into several small clauses:
+- The field produces the bats. → Grammatical and plausible
+- The bats include the bats. → Grammatical but semantically strange/circular - bats including bats doesn't make logical sense
+- The bats dodge the match. → Grammatical but implausible - cricket bats (equipment) cannot dodge a match
+- The match involves the cricket. → Grammatical and plausible  
+- The cricket scores the bowler. → Grammatical but implausible - the sport/game of cricket cannot score a person
+- The bowler hits the wickets. → Grammatical and plausible
+
+Since multiple decomposed clauses contain implausible meanings (bats dodging, cricket scoring a bowler, circular inclusion), the original sentence receives False.)",613,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The dollar which the biochemist who,studies explains supports the theory.,"The dollar which the biochemist who studies explains supports the theory. The chemistry that the samples reveal intrigues the chemists. The discovery that the cores reveal intrigues the astronomers.
+
+The equations that the quartz that the cores that the drill presses enrich reveal explain the motion.
+
+The discovery that the cores reveal intrigues the scientists. The structure",12,0,0,0,The dollar which the biochemist who studies explains supports the theory.,"Let me decompose this sentence into its component clauses:
+
+S: The dollar which the biochemist who studies explains supports the theory.
+
+Let me break this down:
+- Main clause: ""The dollar supports the theory""
+- Relative clause 1: ""the biochemist explains the dollar"" 
+- Relative clause 2: ""the biochemist studies"" (but this seems incomplete)
+
+Wait, let me re-parse this more carefully:
+
+""The dollar which the biochemist who studies explains supports the theory""
+
+- Main subject: ""The dollar""
+- Main verb: ""supports"" 
+- Main object: ""the theory""
+- Relative clause modifying ""dollar"": ""which the biochemist who studies explains""
+
+Now let me break down the relative clause:
+- ""the biochemist who studies explains [the dollar]""
+- Within this, there's another relative clause: ""who studies""
+
+So the clauses are:
+1. ""The dollar supports the theory"" - grammatical and plausible
+2. ""The biochemist explains the dollar"" - grammatical and plausible 
+3. ""The biochemist studies"" - this seems incomplete. ""Studies"" is typically a transitive verb that needs an object. ""The biochemist studies"" by itself is incomplete.
+
+The relative clause ""who studies"" is missing an object. It should be ""who studies [something]"" to be complete.","False
+
+(Reason: Decomposing this sentence into clauses:
+- ""The dollar supports the theory"" -> Grammatical and plausible
+- ""The biochemist explains the dollar"" -> Grammatical and plausible  
+- ""The biochemist studies"" -> Grammatical but incomplete. The verb ""studies"" typically requires an object, so this relative clause lacks the necessary component to be fully grammatical.
+Since one of the relative clauses is incomplete, the original sentence is False.)",424,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The farmer who the,village that the climate that the planet that the carbon that the geologist studies affects affects challenges thanks examines the soil.,"The farmer who the village that the climate that the planet that the carbon that the geologist studies affects affects challenges thanks examines the soil. The climate that the farmers that the water sustains tolerate affects the climate.
+ _____________
+The climate that the planet that the greenhouse that the scientist studies shapes affects unsettles the farmers. ________________",12,0,0,0,The farmer who the village that the climate that the planet that the carbon that the geologist studies affects affects challenges thanks examines the soil.,"Let me decompose this complex sentence step by step:
+
+S: The farmer who the village that the climate that the planet that the carbon that the geologist studies affects affects challenges thanks examines the soil.
+
+Let me break down the nested relative clauses:
+
+1. ""the geologist studies the carbon"" - Grammatical and plausible
+2. ""the carbon affects the planet"" - Grammatical and plausible 
+3. ""the planet affects the climate"" - Grammatical and plausible
+4. ""the climate challenges the village"" - Grammatical and plausible
+5. ""the village thanks the farmer"" - Grammatical and plausible
+6. ""the farmer examines the soil"" - Grammatical and plausible
+
+Let me trace through this more carefully:
+- The carbon that the geologist studies
+- The planet that the carbon (that the geologist studies) affects
+- The climate that the planet (that the carbon that the geologist studies affects) affects
+- The village that the climate (that the planet that the carbon that the geologist studies affects affects) challenges
+- The farmer who the village (that the climate that the planet that the carbon that the geologist studies affects affects challenges) thanks
+- The farmer examines the soil
+
+So the main clause is ""The farmer examines the soil"" and all the relative clauses are properly formed and meaningful.
+
+All the decomposed clauses are grammatically correct and semantically plausible in the real world.","Looking at this complex sentence, I need to decompose the nested relative clauses:
+
+S: The farmer who the village that the climate that the planet that the carbon that the geologist studies affects affects challenges thanks examines the soil.
+
+Decomposing into clauses:
+1. ""The geologist studies the carbon"" → Grammatical and plausible
+2. ""The carbon affects the planet"" → Grammatical and plausible  
+3. ""The planet affects the climate"" → Grammatical and plausible
+4. ""The climate challenges the village"" → Grammatical and plausible
+5. ""The village thanks the farmer"" → Grammatical and plausible
+6. ""The farmer examines the soil"" → Grammatical and plausible
+
+All nested relative clauses are complete with proper verbs, and each decomposed clause is both grammatically correct and semantically plausible in real-world contexts.
+
+Output: True",540,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The fencer who,the champion thanks celebrates the title.,"The fencer who the champion thanks celebrates the title. He watches the athletes win the battle.
+The spectators cheer the winner. The medal honors the champion.
+The medal that the judges award honors the champion.
+The judges award the medals. The judges celebrate the medal. The spectators celebrate the winner. The athletes thank the judges.",12,0,0,0,The fencer who the champion thanks celebrates the title.,"Let me carefully decompose this sentence to check its grammatical structure and meaning.
+
+The sentence is: ""The fencer who the champion thanks celebrates the title.""
+
+Let me break this down into its component clauses:
+
+Main clause: ""The fencer ... celebrates the title""
+Relative clause: ""the champion thanks who"" (where ""who"" refers to ""the fencer"")
+
+So the decomposed clauses are:
+1. ""The fencer celebrates the title"" - This is grammatical and makes sense. A fencer can celebrate a title.
+2. ""The champion thanks the fencer"" - This is also grammatical and makes sense. A champion can thank a fencer.
+
+Both clauses are grammatically complete and semantically plausible. The relative clause ""who the champion thanks"" properly modifies ""the fencer"" and the main clause has a complete subject-verb-object structure.
+
+The overall meaning is that there is a fencer who receives thanks from a champion, and this same fencer celebrates a title. This is perfectly plausible in the context of sports or competition.","True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The fencer celebrates the title"" -> Grammatical and plausible
+- ""The champion thanks the fencer"" -> Grammatical and plausible
+Both clauses are grammatically complete and semantically reasonable. A champion thanking a fencer and a fencer celebrating a title are both plausible scenarios in sports contexts. The relative clause ""who the champion thanks"" properly modifies ""the fencer"" and the sentence structure is complete.)",358,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The jockey who,the court that the feet strike shakes waves the medal.,"The jockey who the court that the feet strike shakes waves the medal.
+The coach hugs the winner.
+The spectators applaud the winner.",12,0,0,0,The jockey who the court that the feet strike shakes waves the medal.,"Let me carefully decompose this sentence to check its grammatical structure and plausibility.
+
+The sentence is: ""The jockey who the court that the feet strike shakes waves the medal.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The jockey waves the medal""
+   - This is grammatical and plausible.
+
+2. There's a relative clause modifying ""jockey"": ""who the court that the feet strike shakes""
+   - This means ""the court shakes the jockey"" 
+   - And there's another relative clause modifying ""court"": ""that the feet strike""
+   - This means ""the feet strike the court""
+
+So the decomposed clauses are:
+- The feet strike the court. -> Grammatical and plausible (feet can strike a court, like in sports)
+- The court shakes the jockey. -> Grammatical but semantically implausible. Courts are typically physical structures (like tennis courts, basketball courts) or legal institutions, and neither would physically shake a jockey.
+- The jockey waves the medal. -> Grammatical and plausible.
+
+Since one of the clauses (the court shakes the jockey) is semantically implausible, this should be False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The feet strike the court. -> Grammatical and plausible
+- The court shakes the jockey. -> Grammatical but semantically implausible. A court (whether a sports court or legal court) cannot physically shake a jockey in any realistic scenario.
+- The jockey waves the medal. -> Grammatical and plausible
+
+Since one of the decomposed clauses is semantically implausible, the original sentence receives False.)",402,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The lawyer who the juror who,the sentence that the lawyers present divides weighs weighs the evidence.,"The lawyer who the juror who the sentence that the lawyers present divides weighs weighs the evidence. The verdict that the jurors deliberate shocks the jurors.
+
+ that the lawyer that the reliability that the sentence that the judge adjusts frees worries reads the verdict. The prosecutor that the defendant thanks signs the acquittal.
+
+
+The courtroom that the silence that the nerves",12,0,0,0,The lawyer who the juror who the sentence that the lawyers present divides weighs weighs the evidence.,"Let me carefully decompose this sentence to check if it's grammatically correct and semantically plausible.
+
+The sentence is: ""The lawyer who the juror who the sentence that the lawyers present divides weighs weighs the evidence.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The lawyer ... weighs the evidence""
+2. First relative clause: ""who the juror ... weighs"" (modifying ""the lawyer"")
+3. Second relative clause: ""who the sentence ... divides"" (modifying ""the juror"") 
+4. Third relative clause: ""that the lawyers present"" (modifying ""the sentence"")
+
+Let me decompose into individual clauses:
+
+1. ""The lawyers present the sentence"" - Grammatical and plausible
+2. ""The sentence divides the juror"" - Grammatical but semantically implausible. A sentence (as in a legal ruling) doesn't literally ""divide"" a juror.
+3. ""The juror weighs the lawyer"" - Grammatical but semantically very implausible. Jurors don't literally ""weigh"" lawyers.
+4. ""The lawyer weighs the evidence"" - Grammatical and plausible.
+
+Since at least two of the decomposed clauses have implausible meanings (a sentence dividing a juror, and a juror weighing a lawyer), this sentence should be labeled False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The lawyers present the sentence. -> Grammatical and plausible
+- The sentence divides the juror. -> Grammatical but semantically implausible: a sentence (legal ruling) cannot literally ""divide"" a juror
+- The juror weighs the lawyer. -> Grammatical but semantically implausible: jurors don't literally ""weigh"" lawyers in any meaningful sense
+- The lawyer weighs the evidence. -> Grammatical and plausible
+
+Since multiple decomposed clauses contain implausible meanings, the original sentence receives False.)",458,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The manuscript which the student who,accepts discusses intrigues the teacher.,"The manuscript which the student who accepts discusses intrigues the teacher. The notes describe the events that the notebook that the student carries reveals. The lecture surprises the student.
+
+The essay that the essay that the student that the curiosity distracts edits describes intrigues the professor. The notebook that the student edits confuses the student. The references reveal the",12,0,0,0,The manuscript which the student who accepts discusses intrigues the teacher.,"Let me decompose this sentence step by step:
+
+The sentence is: ""The manuscript which the student who accepts discusses intrigues the teacher.""
+
+Let me identify the clauses:
+
+1. Main clause: ""The manuscript ... intrigues the teacher""
+2. Relative clause modifying ""manuscript"": ""the student ... discusses which"" (the manuscript)
+3. Relative clause modifying ""student"": ""who accepts""
+
+Let me decompose these:
+- The manuscript intrigues the teacher. -> Grammatical and plausible
+- The student discusses the manuscript. -> Grammatical and plausible  
+- The student accepts (something). -> This is grammatical but incomplete - ""accepts"" is a transitive verb that needs an object. What does the student accept?
+
+Wait, let me re-analyze this more carefully. The structure seems to be:
+""The manuscript [which [the student [who accepts] discusses]] intrigues the teacher.""
+
+So:
+- Main clause: ""The manuscript intrigues the teacher""
+- Relative clause 1: ""which the student discusses"" (modifying ""manuscript"")
+- Relative clause 2: ""who accepts"" (modifying ""student"")
+
+The problem is with ""who accepts"" - this is incomplete because ""accepts"" is a transitive verb that requires an object. What does the student accept? This makes the relative clause incomplete and ungrammatical.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The manuscript intrigues the teacher. -> Grammatical and plausible
+- The student discusses the manuscript. -> Grammatical and plausible  
+- The student accepts. -> This clause is incomplete because ""accepts"" is a transitive verb that requires a direct object. The sentence doesn't specify what the student accepts, making this relative clause grammatically incomplete.
+Since one of the decomposed clauses lacks a necessary component (the direct object for ""accepts""), the original sentence is False.)",440,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The map which the weatherman who,calculates shows the horizon.,"The map which the weatherman who calculates shows the horizon. The channels divide the lake. The lighthouse that the drivers that the bay that the lighthouse leads overlooks welcomes photograph reflects the clouds. The lighthouse that the visitors that the lighthouse that the keeper catalogs warns avoid overlooks the peninsula.
+The lighthouse that the passengers photograph features the lighthouse.
+The",12,0,0,0,The map which the weatherman who calculates shows the horizon.,"Let me decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The map which the weatherman who calculates shows the horizon.""
+
+Let me try to break this down into clauses:
+
+1. Main clause: ""The map ... shows the horizon""
+2. Relative clause: ""which the weatherman who calculates [verb]""
+3. Nested relative clause: ""who calculates""
+
+Wait, let me be more careful about this decomposition.
+
+The structure seems to be:
+- ""The map which the weatherman who calculates shows the horizon""
+
+Let me try to identify the main components:
+- Main subject: ""The map""
+- Main verb: ""shows"" 
+- Main object: ""the horizon""
+
+But wait, this doesn't seem right. Let me re-analyze.
+
+Actually, looking at this more carefully:
+- ""The map"" is the subject
+- ""which"" starts a relative clause
+- ""the weatherman who calculates"" is part of the relative clause
+- But where is the verb for the relative clause starting with ""which""?
+
+Let me try a different parsing:
+""The map which the weatherman who calculates shows the horizon.""
+
+This could be parsed as:
+- Main clause: ""The map ... the horizon"" (but this is incomplete)
+- Relative clause: ""which the weatherman who calculates shows""
+- Nested relative clause: ""who calculates""
+
+Actually, let me try this interpretation:
+- ""The weatherman who calculates shows the horizon"" - this could be a complete clause
+- ""The map which the weatherman who calculates shows"" - this would be the main clause, but it's missing a main verb
+
+Wait, I think I see the issue. Let me try again:
+
+""The map which the weatherman who calculates shows the horizon.""
+
+If I parse this as:
+- Main subject: ""The map""
+- Relative clause: ""which the weatherman who calculates shows""
+- But then ""the horizon"" is left hanging without a clear grammatical role
+
+
+- The core problem is that the main clause needs a verb for ""The map"", yet after the relative clause we're just given ""the horizon"" with no predicate connecting them. The nested clauses ""the weatherman calculates"" and ""the weatherman shows the map"" are individually sound, but the overall sentence structure breaks down because the primary subject lacks a main verb to complete its thought.","False
+
+(Reason: Let me decompose this sentence to analyze its structure:
+- ""The weatherman calculates"" -> Grammatical and plausible
+- ""The weatherman shows the map"" -> Grammatical and plausible
+- However, the main clause structure ""The map ... the horizon"" is incomplete. After the relative clause ""which the weatherman who calculates shows,"" there is no main verb to connect ""The map"" with ""the horizon."" The sentence lacks a necessary verb phrase to make it grammatically complete.)",715,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The nurse who the,patients that the therapy that the specialist that the nurse that the patients thank recommends helps includes helps removes the tumors.,"The nurse who the patients that the therapy that the specialist that the nurse that the patients thank recommends helps includes helps removes the tumors. The treatment that the tests that the patients that the surgery that the patient that the nurses visit treats receives include targets the mutations. The procedure that the doctor reviews improves the kidneys and the immunity.
+ ____________",12,0,0,0,The nurse who the patients that the therapy that the specialist that the nurse that the patients thank recommends helps includes helps removes the tumors.,"Let me decompose this complex sentence with multiple nested relative clauses:
+
+The main structure is: ""The nurse... removes the tumors.""
+
+Now let me work through the nested relative clauses:
+
+1. ""The nurse removes the tumors"" - main clause
+2. ""the patients help the nurse"" - from ""The nurse who the patients... help""
+3. ""the therapy includes the patients"" - from ""the patients that the therapy... includes""
+4. ""the specialist helps the therapy"" - from ""the therapy that the specialist... helps""  
+5. ""the nurse recommends the specialist"" - from ""the specialist that the nurse... recommends""
+6. ""the patients thank the nurse"" - from ""the nurse that the patients thank""
+
+Let me check each clause:
+1. ""The nurse removes the tumors"" - Grammatical and plausible
+2. ""the patients help the nurse"" - Grammatical and plausible
+3. ""the therapy includes the patients"" - Grammatical and plausible
+4. ""the specialist helps the therapy"" - Grammatical and plausible
+5. ""the nurse recommends the specialist"" - Grammatical and plausible
+6. ""the patients thank the nurse"" - Grammatical and plausible
+
+All clauses are grammatically complete and semantically plausible. The sentence structure is complex but complete.","Looking at this complex sentence, I need to decompose the nested relative clauses:
+
+Main clause: ""The nurse removes the tumors""
+
+Decomposed clauses:
+- The nurse removes the tumors → Grammatical and plausible
+- The patients help the nurse → Grammatical and plausible  
+- The therapy includes the patients → Grammatical and plausible
+- The specialist helps the therapy → Grammatical and plausible
+- The nurse recommends the specialist → Grammatical and plausible
+- The patients thank the nurse → Grammatical and plausible
+
+All clauses are grammatically complete with proper subject-verb-object structure, and all meanings are plausible in a medical context.
+
+Output: True",475,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The paralegal who the,deity that the pharaoh that the scroll honors symbolizes guides examines the records.,The paralegal who the deity that the pharaoh that the scroll honors symbolizes guides examines the records. He examines the artifacts. The artifacts reveal the pharaohs. The temples that the pharaohs that the pharaohs that the hieroglyphs that the ceramics depict impresses build impresses the scientists. The findings that,12,0,0,0,The paralegal who the deity that the pharaoh that the scroll honors symbolizes guides examines the records.,"Let me decompose this sentence step by step:
+
+""The paralegal who the deity that the pharaoh that the scroll honors symbolizes guides examines the records.""
+
+Let me break this down into its component clauses:
+
+1. Main clause: ""The paralegal examines the records"" - This is grammatical and plausible.
+
+2. Relative clause modifying ""paralegal"": ""the deity guides the paralegal"" - This is grammatical and plausible (though mythological).
+
+3. Relative clause modifying ""deity"": ""the pharaoh symbolizes the deity"" - This is grammatical and plausible.
+
+4. Relative clause modifying ""pharaoh"": ""the scroll honors the pharaoh"" - This is grammatical and plausible.
+
+So the decomposed clauses are:
+- The scroll honors the pharaoh. → Grammatical and plausible
+- The pharaoh symbolizes the deity. → Grammatical and plausible 
+- The deity guides the paralegal. → Grammatical and plausible (in a mythological context)
+- The paralegal examines the records. → Grammatical and plausible
+
+All clauses are complete, grammatical, and semantically plausible. The nested structure is complex but complete.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The scroll honors the pharaoh. → Grammatical and plausible
+- The pharaoh symbolizes the deity. → Grammatical and plausible
+- The deity guides the paralegal. → Grammatical and plausible (though mythological)
+- The paralegal examines the records. → Grammatical and plausible
+
+All decomposed clauses are grammatically complete and semantically plausible, even if the overall scenario involves mythological elements. The nested relative clause structure is complex but properly formed.)",425,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The pen which the orthodontist who,examines writes the findings.,"The pen which the orthodontist who examines writes the findings.
+
+The findings inspire the researcher. They inform the surgery.
+
+The procedure improves the bones. The cartilage strengthens the knee.
+.
+
+The procedure heals the joint.
+. The cartilage strengthens the knee.
+
+The cartilage protects the joints. Some cartilage",12,0,0,0,The pen which the orthodontist who examines writes the findings.,"Let me carefully analyze this sentence by decomposing it into clauses:
+
+S: The pen which the orthodontist who examines writes the findings.
+
+Let me break this down:
+- Main clause: ""The pen ... writes the findings""
+- Relative clause 1: ""which the orthodontist ... writes"" (modifying ""the pen"")
+- Relative clause 2: ""who examines"" (modifying ""the orthodontist"")
+
+Let me try to decompose this:
+1. ""The pen writes the findings"" - This is grammatically correct but semantically implausible. Pens don't write by themselves; people write with pens.
+2. ""The orthodontist writes the pen"" - This doesn't make sense. You don't write a pen.
+3. ""The orthodontist examines"" - This is incomplete. Who or what does the orthodontist examine?
+
+Wait, let me re-analyze this more carefully:
+
+The structure seems to be:
+""The pen which [the orthodontist who examines] writes the findings""
+
+This means:
+- Main clause: ""The pen writes the findings""
+- Relative clause: ""which the orthodontist who examines writes"" (this modifies ""the pen"")
+- Nested relative clause: ""who examines"" (this modifies ""the orthodontist"")
+
+Breaking it down:
+1. ""The pen writes the findings"" - Semantically implausible (pens don't write by themselves)
+2. ""the orthodontist writes the pen"" - This doesn't make sense
+3. ""the orthodontist examines"" - Incomplete, missing object
+
+Actually, let me try a different parsing:
+""The pen which the orthodontist who examines writes the findings""
+
+
+The nested relative clause ""who examines"" lacks an object, making it syntactically incomplete. Additionally, the core assertion that ""the pen writes the findings"" strains plausibility since pens are instruments rather than agents capable of independent action.","False
+
+(Reason: Decomposing this sentence:
+- Main clause: ""The pen writes the findings"" - While grammatically structured, this is semantically implausible as pens cannot write by themselves.
+- Relative clause: ""which the orthodontist who examines writes"" - This would mean the orthodontist writes the pen, which doesn't make sense.
+- Nested relative clause: ""who examines"" - This is incomplete as it lacks an object. The orthodontist examines what/whom?
+Since there is an incomplete relative clause missing a necessary object, and the overall meaning is implausible, the sentence is False.)",659,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The priest who the telemarketer who,the messages that the messages that the cipher that the inventor produces decodes include reach uncovers the secret.,"The priest who the telemarketer who the messages that the messages that the cipher that the inventor produces decodes include reach uncovers the secret.
+The cipher that the staff memorizes decodes convinces the spy.
+The chips that the recipient that the message reaches decodes satisfy the intelligence.
+The messages that the messages reach the cell.
+",12,0,0,0,The priest who the telemarketer who the messages that the messages that the cipher that the inventor produces decodes include reach uncovers the secret.,"Let me break down this complex sentence with nested relative clauses.
+
+S: The priest who the telemarketer who the messages that the messages that the cipher that the inventor produces decodes include reach uncovers the secret.
+
+Let me work from the innermost clause outward:
+
+1. ""the inventor produces [the cipher]"" - Grammatical and plausible
+2. ""the cipher that the inventor produces decodes [the messages]"" - Grammatical and plausible (a cipher can decode messages)
+3. ""the messages that the cipher that the inventor produces decodes include [the messages]"" - Wait, this seems problematic. We have ""the messages that ... include [the messages]"" - this would mean messages include themselves, which doesn't make sense.
+
+Let me re-parse this more carefully:
+
+""The messages that the messages that the cipher that the inventor produces decodes include""
+
+This structure seems to be:
+- ""the messages that [something] include"" 
+- where [something] is ""the messages that the cipher that the inventor produces decodes""
+
+So we'd have:
+- ""the cipher that the inventor produces decodes [some messages]""
+- ""the messages that [those decoded messages] include""
+
+This is getting confusing. Let me try a different approach and parse step by step:
+
+Main clause: ""The priest ... uncovers the secret""
+First relative clause: ""who the telemarketer ... reach""
+Second relative clause: ""who the messages ... include""
+Third relative clause: ""that the messages ... decodes""
+Fourth relative clause: ""that the cipher ... produces""
+Fifth relative clause: ""that the inventor produces""
+
+Working backwards:
+1. ""the inventor produces [the cipher]"" ✓
+
+
+2. ""the cipher that the inventor produces decodes [the messages]"" ✓
+3. ""the messages that the cipher decodes"" could be contained within ""the messages that include"" them - so we have two message sets where one includes the other. This is grammatically possible but semantically odd. 4. ""the telemarketer who the messages ... reach"" ✓
+5. ""the priest who the telemarketer ... uncovers the secret"" ✓
+
+The real problem emerges at step 3: the notion that messages could include other messages feels implausible and creates a strange recursive structure.","False
+
+(Reason: Decomposing this complex sentence into clauses:
+- The inventor produces the cipher. → Grammatical and plausible
+- The cipher that the inventor produces decodes [some] messages. → Grammatical and plausible  
+- The messages that the cipher decodes include [other] messages. → While grammatically structured correctly, this is semantically implausible. Messages don't typically ""include"" other messages in a meaningful way.
+- The telemarketer who the messages reach [does something]. → Grammatical and plausible
+- The priest who the telemarketer uncovers the secret. → Grammatical and plausible
+
+Since the clause about messages including messages is semantically implausible, the original sentence is False.)",796,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The ranger who,reports the threats.,"The ranger who reports the threats.
+The hikers that the wildlife that the trees that the forest that the valley hides contains shelter fascinates map the trails. The wildlife that the forest that the hikers that the trees shelter inhabit hosts fascinates the biologists.
+The wildlife that the forests that the forest that the forest that the gazelle",12,0,0,0,The ranger who reports the threats.,"Let me analyze this sentence: ""The ranger who reports the threats.""
+
+This sentence has the structure: ""The ranger who reports the threats.""
+
+Let me try to decompose it:
+- Main clause: ""The ranger..."" - but there's no main verb for ""the ranger""
+- Relative clause: ""who reports the threats"" - this is grammatically complete (""who"" refers to ""the ranger"", ""reports"" is the verb, ""the threats"" is the object)
+
+The problem is that the main clause is incomplete. ""The ranger"" is a noun phrase that needs a verb to complete the sentence. The relative clause ""who reports the threats"" modifies ""the ranger"" but doesn't provide the main verb for the sentence.
+
+This is similar to the example ""The actor that the dog was angry"" where there was a missing verb phrase to complete the main clause.
+
+The sentence should be something like ""The ranger who reports the threats is brave"" or ""The ranger who reports the threats arrived yesterday"" - it needs a main verb.","False
+
+(Reason: The sentence lacks a main verb to complete the grammatical structure. While the relative clause ""who reports the threats"" is grammatically complete and modifies ""the ranger,"" the main clause consisting of just ""The ranger"" is incomplete and needs a verb phrase to form a complete sentence. This is similar to the incomplete structure in the example ""The actor that the dog was angry."")",312,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The reporter who the professor who,the dissertation impresses reviews the research.,"The reporter who the professor who the dissertation impresses reviews the research.
+The journal that the journal publishes earns the prize. The honors include the journal.
+The winner earns the prize.
+The journal retracts the article. The journal retracts the article/**/*_.
+The critics that the retractions damage publish the retractions.",12,0,0,0,The reporter who the professor who the dissertation impresses reviews the research.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The reporter who the professor who the dissertation impresses reviews the research.""
+
+Let me break this down step by step:
+
+1. Main clause structure: ""The reporter ... reviews the research""
+2. There's a relative clause modifying ""reporter"": ""who the professor who the dissertation impresses""
+
+Let me decompose the nested relative clauses:
+
+First, let me identify the nested structure:
+- ""The reporter who [the professor who the dissertation impresses] reviews the research""
+
+Breaking it down:
+1. ""The reporter reviews the research"" - This would be the main clause
+2. ""the professor who the dissertation impresses"" - This is a relative clause modifying ""professor""
+3. But wait, let me look at this more carefully...
+
+Actually, let me re-parse this:
+- ""The reporter who the professor who the dissertation impresses reviews the research""
+
+I think the structure is:
+- Main subject: ""The reporter""
+- Relative clause: ""who the professor who the dissertation impresses reviews""
+- But this doesn't make sense because there's ""the research"" at the end
+
+Let me try again:
+""The reporter who the professor who the dissertation impresses reviews the research""
+
+I think this might be missing something. Let me see if I can parse it as:
+- ""The reporter who [the professor who the dissertation impresses] reviews"" + ""the research""
+
+But that leaves ""the research"" hanging without a clear connection.
+
+Actually, let me try a different parsing:
+- Main clause: ""The reporter ... reviews the research""
+- Relative clause modifying reporter: ""who the professor who the dissertation impresses reviews""
+
+So the decomposed clauses would be:
+1. ""The reporter reviews the research"" - grammatical and plausible
+2. ""the professor reviews the reporter"" (from the relative clause)
+
+
+3. ""the dissertation impresses the professor"" (from the nested relative clause)
+
+Now checking this parsing against the original: ""The reporter who the professor who the dissertation impresses reviews the research."" The innermost clause establishes that the dissertation impresses the professor, which then allows the professor to review the reporter, and finally the reporter reviews the research. However, the main clause appears structurally incomplete—there's no clear verb linking the reporter to the research in the surface structure.","False
+
+(Reason: Looking at the sentence structure, I need to decompose the nested relative clauses:
+- ""The dissertation impresses the professor"" → Grammatical and plausible
+- ""The professor reviews the reporter"" (from the relative clause) → Grammatical and plausible
+However, the main clause structure ""The reporter... the research"" is incomplete. There's no verb connecting ""the reporter"" (the main subject) to ""the research."" The sentence lacks the necessary verb phrase to complete the main clause, making it grammatically incomplete. Therefore, the sentence is False.)",745,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The sociologist who the,population that the region that the identity that the origins shape defines supports supports debates the causes.,"The sociologist who the population that the region that the identity that the origins shape defines supports supports debates the causes. He examines the causes.
+The findings that the research that the biologists that the organisms that the geneticist studies populate publish inform policy. They influence the debates.
+The findings that the biologists publish inform policy.",12,0,0,0,The sociologist who the population that the region that the identity that the origins shape defines supports supports debates the causes.,"Let me carefully decompose this sentence into its constituent clauses:
+
+S: The sociologist who the population that the region that the identity that the origins shape defines supports supports debates the causes.
+
+Let me break this down step by step:
+
+1. Main clause: ""The sociologist debates the causes""
+2. Relative clause modifying ""sociologist"": ""the population supports the sociologist""
+3. Relative clause modifying ""population"": ""the region supports the population"" 
+4. Relative clause modifying ""region"": ""the identity defines the region""
+5. Relative clause modifying ""identity"": ""the origins shape the identity""
+
+So the decomposed clauses are:
+- The origins shape the identity → Grammatical and plausible
+- The identity defines the region → Grammatical and plausible
+- The region supports the population → Grammatical and plausible
+- The population supports the sociologist → Grammatical and plausible
+- The sociologist debates the causes → Grammatical and plausible
+
+All of these clauses are grammatically correct and semantically plausible. The nested structure is complete with all necessary components present.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+S: The sociologist who the population that the region that the identity that the origins shape defines supports supports debates the causes.
+
+Decomposing into constituent clauses:
+- The origins shape the identity → Grammatical and plausible
+- The identity defines the region → Grammatical and plausible  
+- The region supports the population → Grammatical and plausible
+- The population supports the sociologist → Grammatical and plausible
+- The sociologist debates the causes → Grammatical and plausible
+
+All decomposed clauses are grammatically complete with proper subject-verb-object structure. Each clause is also semantically plausible in real-world contexts. The nested relative clause structure is properly formed with each ""that/who"" clause having a complete verb phrase.
+
+Output: True",453,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The soldier who the student who,the parents thank drives the convoy.,"The soldier who the student who the parents thank drives the convoy.
+""The father that the widow that the relatives that the wedding gathers congratulate hugs pays the respects,"" said Ali. ""The family that the condolences that the family that the tragedy saddens shares comfort thanks the medics.""",12,0,0,0,The soldier who the student who the parents thank drives the convoy.,"Let me decompose this sentence step by step to analyze its grammatical structure and meaning.
+
+The sentence is: ""The soldier who the student who the parents thank drives the convoy.""
+
+Let me break this down:
+
+1. Main clause: ""The soldier ... drives the convoy""
+2. There's a relative clause ""who the student who the parents thank"" modifying ""the soldier""
+
+Let me further decompose:
+- ""The parents thank the student"" - This is grammatical and plausible
+- ""The student ... the soldier"" - But wait, I need to see what verb connects the student to the soldier
+
+Looking at the structure more carefully:
+""The soldier who [the student who the parents thank] drives the convoy""
+
+Wait, I think I'm parsing this wrong. Let me try again:
+
+""The soldier who the student who the parents thank drives the convoy""
+
+This could be parsed as:
+- Main clause: ""The soldier drives the convoy""
+- Relative clause: ""who the student who the parents thank [verb missing]""
+
+But that doesn't work because there's no verb to complete the relative clause about the soldier.
+
+Let me try a different parsing:
+""The soldier who [the student who the parents thank] drives the convoy""
+
+This would mean:
+- ""The parents thank the student"" - grammatical and plausible
+- ""The student drives the soldier"" - but this doesn't make sense grammatically in this context
+- Main clause would be missing
+
+Actually, let me parse it as:
+""The soldier who the student who the parents thank drives the convoy""
+
+Breaking it down:
+1. ""The parents thank the student"" - grammatical and plausible
+2. ""The student drives the convoy"" - grammatical and plausible  
+3. ""The soldier who the student drives"" - this would need ""the soldier"" as object of ""drives"", but then there's no main verb for the whole sentence.
+
+
+Reconsidering the structure, I see the sentence might be attempting ""The soldier [who the student who the parents thank drives] the convoy"" - meaning the parents thank the student, the student drives the soldier, but the main clause lacks a verb connecting the soldier to the convoy. The construction appears fundamentally incomplete or malformed.","Looking at this sentence, let me decompose it step by step:
+
+S: The soldier who the student who the parents thank drives the convoy.
+
+Decomposing the clauses:
+- ""The parents thank the student"" → Grammatical and plausible
+- ""The student drives the soldier"" → Grammatical but semantically implausible (students don't typically drive soldiers as vehicles)
+- The main clause structure: ""The soldier ... the convoy"" → Missing a main verb to complete the sentence
+
+The sentence lacks a main verb to connect ""The soldier"" with ""the convoy"" and complete the overall sentence structure. Additionally, the meaning ""the student drives the soldier"" is implausible.
+
+Output: False",731,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The trap which the soldier who,"dodges escapes surprises the spy.
+
+.
+
+.","The trap which the soldier who dodges escapes surprises the spy.
+
+.
+
+.",12,0,0,0,"The trap which the soldier who dodges escapes surprises the spy.
+
+.
+
+.","Let me carefully decompose this sentence and analyze its grammatical structure and semantic plausibility.
+
+The sentence is: ""The trap which the soldier who dodges escapes surprises the spy.""
+
+Let me break this down into its component clauses:
+
+1. Main clause: ""The trap surprises the spy""
+2. Relative clause modifying ""trap"": ""the soldier escapes which (the trap)""
+3. Relative clause modifying ""soldier"": ""who dodges""
+
+So the decomposed clauses are:
+- The soldier dodges. -> Grammatical and plausible
+- The soldier escapes the trap. -> Grammatical and plausible
+- The trap surprises the spy. -> Grammatical and plausible
+
+Let me check the structure more carefully:
+- ""The trap"" is the main subject
+- ""which the soldier who dodges escapes"" is a relative clause modifying ""trap""
+- Within that relative clause, ""the soldier who dodges"" is the subject, and ""escapes"" is the verb, with ""which"" (referring to ""trap"") as the object
+- ""surprises the spy"" is the main predicate
+
+All the clauses are grammatically complete and semantically plausible. A soldier can dodge, a soldier can escape a trap, and a trap can surprise a spy.","Looking at this sentence, I need to decompose the nested relative clauses:
+
+""The trap which the soldier who dodges escapes surprises the spy.""
+
+Decomposed clauses:
+- The soldier dodges. → Grammatical and plausible
+- The soldier escapes the trap. → Grammatical and plausible  
+- The trap surprises the spy. → Grammatical and plausible
+
+The structure is:
+- Main clause: ""The trap surprises the spy""
+- Relative clause modifying ""trap"": ""which the soldier who dodges escapes""
+- Nested relative clause modifying ""soldier"": ""who dodges""
+
+All clauses are grammatically complete with proper subjects and verbs. The meaning is plausible - a soldier can dodge, escape from a trap, and a trap can surprise a spy.
+
+Output: True",489,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The umpire who,calls the runs frustrate the batters.,"The umpire who calls the runs frustrate the batters.
+
+The bases that the bases that the bases that the bases lack fill shelter the basesmen.
+.
+
+The bases that the ball that the bases that the ball travels reach shelter carry the runners. However the ball travels damage the players.
+ that the bases that�",12,0,0,0,The umpire who calls the runs frustrate the batters.,"Let me carefully analyze this sentence by decomposing it into its clauses:
+
+""The umpire who calls the runs frustrate the batters.""
+
+First, let me identify the main clause and the relative clause:
+- Main clause: ""The umpire ... frustrate the batters""
+- Relative clause: ""who calls the runs""
+
+Now let me decompose:
+1. ""The umpire calls the runs"" - This is grammatical and plausible (umpires do call runs in baseball)
+2. ""The umpire frustrate the batters"" - Wait, this has a subject-verb disagreement. ""The umpire"" is singular, but ""frustrate"" is plural. It should be ""The umpire frustrates the batters.""
+
+So the sentence has a grammatical error - the verb doesn't agree with its subject. The singular subject ""umpire"" requires the singular verb ""frustrates,"" not the plural ""frustrate.""
+
+Therefore, this sentence is grammatically incorrect.","False
+
+(Reason: Decomposing the sentence into clauses:
+- ""The umpire calls the runs"" -> Grammatical and plausible
+- ""The umpire frustrate the batters"" -> This clause has a subject-verb agreement error. The singular subject ""umpire"" requires the singular verb ""frustrates,"" not the plural ""frustrate.""
+Since there is a grammatical error in subject-verb agreement, the sentence is False.)",334,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The veterinarian who the,injuries concern orders the tests.,"The veterinarian who the injuries concern orders the tests.
+
+The wound that the tests that the oncologist that the patient trusts performs reveal concerns the family.
+
+The rash that the rash that the rash that the oncology reports includes troubles the doctor.
+
+The rash that the rash that the rash tests includes irritates the",12,0,0,0,The veterinarian who the injuries concern orders the tests.,"Let me decompose this sentence step by step:
+
+The sentence is: ""The veterinarian who the injuries concern orders the tests.""
+
+Let me identify the main clause and the relative clause:
+- Main clause: ""The veterinarian orders the tests""
+- Relative clause: ""who the injuries concern""
+
+Now let me check if both clauses are grammatical and plausible:
+
+1. ""The veterinarian orders the tests"" - This is grammatical and plausible. A veterinarian can order tests.
+
+2. ""The injuries concern the veterinarian"" (reordering the relative clause) - This is also grammatical and plausible. Injuries can concern a veterinarian.
+
+Both clauses are complete, grammatical, and semantically plausible. The relative clause properly modifies ""the veterinarian"" and the overall sentence structure is correct.","True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The veterinarian orders the tests"" -> Grammatical and plausible
+- ""The injuries concern the veterinarian"" -> Grammatical and plausible (injuries can reasonably concern a veterinarian)
+Both clauses are grammatically complete and semantically plausible, making the original sentence True.)",287,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The voter who,the candidate that the campaign that the donors fund seeks elects thanks the poll worker.,"The voter who the candidate that the campaign that the donors fund seeks elects thanks the poll worker.
+
+The campaign that the election that the votes determine energizes the volunteers. Instead of spending the time canvasses the country.",12,0,0,0,The voter who the candidate that the campaign that the donors fund seeks elects thanks the poll worker.,"Let me decompose this sentence step by step to analyze the nested relative clauses:
+
+S: The voter who the candidate that the campaign that the donors fund seeks elects thanks the poll worker.
+
+Let me break this down:
+- Main clause: ""The voter ... thanks the poll worker""
+- First relative clause: ""who the candidate ... elects"" (modifying ""voter"")
+- Second relative clause: ""that the campaign ... seeks"" (modifying ""candidate"") 
+- Third relative clause: ""that the donors fund"" (modifying ""campaign"")
+
+Now let me extract the individual clauses:
+1. ""The donors fund the campaign"" - Grammatical and plausible
+2. ""The campaign seeks the candidate"" - Grammatical and plausible
+3. ""The candidate elects the voter"" - Grammatical but semantically odd (candidates don't elect voters, voters elect candidates)
+4. ""The voter thanks the poll worker"" - Grammatical and plausible
+
+The third clause ""The candidate elects the voter"" is semantically implausible. In real world scenarios, voters elect candidates, not the other way around. This makes the sentence semantically incorrect.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The donors fund the campaign. -> Grammatical and plausible
+- The campaign seeks the candidate. -> Grammatical and plausible  
+- The candidate elects the voter. -> Grammatical but semantically implausible: in real world scenarios, voters elect candidates, not the other way around
+- The voter thanks the poll worker. -> Grammatical and plausible
+
+Since one of the decomposed clauses is semantically implausible, the original sentence receives False.)",389,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The waiter who the customer who,the dessert pleases pays returns the samples.,"The waiter who the customer who the dessert pleases pays returns the samples. The tourists tip the host. After the meal, the table hosts the family.
+
+The tourists that the cuisine impresses recommend the spot.",12,0,0,0,The waiter who the customer who the dessert pleases pays returns the samples.,"Let me decompose this sentence step by step:
+
+""The waiter who the customer who the dessert pleases pays returns the samples.""
+
+I need to identify the relative clauses and break this down:
+
+1. Main clause: ""The waiter ... returns the samples""
+2. First relative clause: ""the customer ... pays [the waiter]""
+3. Second relative clause: ""the dessert pleases [the customer]""
+
+Let me check each clause:
+
+1. ""The waiter returns the samples"" - This is grammatical and plausible
+2. ""The customer pays the waiter"" - This is grammatical and plausible  
+3. ""The dessert pleases the customer"" - This is grammatical and plausible
+
+Now let me check if the nested structure is complete:
+- ""The waiter who [the customer who the dessert pleases] pays returns the samples""
+- The customer is modified by ""who the dessert pleases"" 
+- The waiter is modified by ""who the customer pays""
+- The main verb is ""returns""
+
+All the relative clauses are complete and have proper verbs. The meaning is also plausible - a dessert can please a customer, a customer can pay a waiter, and a waiter can return samples.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The waiter returns the samples. -> Grammatical and plausible
+- The customer pays the waiter. -> Grammatical and plausible  
+- The dessert pleases the customer. -> Grammatical and plausible
+
+All relative clauses are complete with proper verbs, and the nested structure is grammatically sound. The scenario where a dessert pleases a customer, the customer pays the waiter, and the waiter returns samples is plausible in a restaurant context.)",416,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The window-washer who the teacher who,the child trusts applies cleans the dishes.,"The window-washer who the teacher who the child trusts applies cleans the dishes.
+
+The maintenance that the appliances that the basement that the stains overwhelm needs include the iron.
+
+The cashier that the rent hires cleanses the registers. Meanwhile the cashier that the tenants call fixes the machinery. When the rent that the lender that the tenants dispute covers",12,0,0,0,The window-washer who the teacher who the child trusts applies cleans the dishes.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning:
+
+""The window-washer who the teacher who the child trusts applies cleans the dishes.""
+
+I need to break this down into clauses:
+
+1. Main clause: ""The window-washer ... cleans the dishes""
+2. First relative clause: ""who the teacher ... applies"" (modifying ""window-washer"")
+3. Second relative clause: ""who the child trusts"" (modifying ""teacher"")
+
+Let me decompose step by step:
+
+- ""The child trusts the teacher"" -> Grammatical and plausible
+- ""The teacher applies the window-washer"" -> This is grammatically structured correctly, but semantically very strange. How does a teacher ""apply"" a window-washer? This doesn't make sense in the real world.
+- ""The window-washer cleans the dishes"" -> Grammatical but semantically questionable - window-washers typically clean windows, not dishes.
+
+The second decomposed clause ""The teacher applies the window-washer"" is highly implausible semantically. You don't ""apply"" a person like you would apply a substance or a method.
+
+According to the instructions, I should output False if any part of the sentence meaning is implausible.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The child trusts the teacher. -> Grammatical and plausible
+- The teacher applies the window-washer. -> Grammatical but semantically implausible. You cannot ""apply"" a person like you would apply a substance or method.
+- The window-washer cleans the dishes. -> Grammatical but questionable since window-washers typically clean windows, not dishes.
+Since at least one clause has implausible meaning, the original sentence receives False.)",414,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The ballad which the singer who,the audience applauds chops reaches the faraway.,"The ballad which the singer who the audience applauds chops reaches the faraway.
+
+The dancers that the tune entertains spin the partners. Eventually the lines that the listeners that the rhythm that the pianist masters moves clap fill the theater. The concerto that the audience that the bass fills loves produces the hits.
+
+The ballad",123,0,0,0,The ballad which the singer who the audience applauds chops reaches the faraway.,"Let me decompose this sentence step by step to check if it's grammatically correct and semantically plausible.
+
+The sentence is: ""The ballad which the singer who the audience applauds chops reaches the faraway.""
+
+Let me identify the main clause and relative clauses:
+- Main clause: ""The ballad... reaches the faraway""
+- First relative clause: ""which the singer... chops"" (modifying ""the ballad"")
+- Second relative clause: ""who the audience applauds"" (modifying ""the singer"")
+
+Now let me decompose into simple clauses:
+1. ""The audience applauds the singer"" - Grammatical and plausible
+2. ""The singer chops the ballad"" - Grammatical but semantically very strange. How can you ""chop"" a ballad? A ballad is a song/poem, not a physical object that can be chopped.
+3. ""The ballad reaches the faraway"" - Grammatical but semantically questionable. ""The faraway"" is not a standard noun phrase, and it's unclear what it means for a ballad to ""reach"" something.
+
+The sentence has all necessary grammatical components, but the meaning is highly implausible in multiple places. According to the guidelines, if any part of the sentence meaning is implausible, I should output False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The audience applauds the singer. -> Grammatical and plausible
+- The singer chops the ballad. -> Grammatical but semantically implausible. A ballad is a song/poem, not a physical object that can be ""chopped.""
+- The ballad reaches the faraway. -> Grammatical but semantically questionable. ""The faraway"" is an unusual noun phrase, and it's unclear what it means for a ballad to ""reach"" something in this context.
+
+Since multiple parts of the sentence meaning are implausible, the original sentence receives False.)",453,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The biochemist who,studies the enzymes that the cells produce fuel the metabolism.,"The biochemist who studies the enzymes that the cells produce fuel the metabolism.
+
+The metabolism that the enzymes that the chromosomes that the mutations that the geneticists analyze form guide regulates the cells. But the cells that the mutations that the mutations destroy destroy divide frustrate the processes. The mutations that the mutations that the chromosomes that the mutation that",123,0,0,0,The biochemist who studies the enzymes that the cells produce fuel the metabolism.,"Let me carefully analyze this sentence by decomposing it into smaller clauses.
+
+The sentence is: ""The biochemist who studies the enzymes that the cells produce fuel the metabolism.""
+
+Let me break this down:
+
+1. Main clause: ""The biochemist ... fuel the metabolism""
+2. Relative clause 1: ""who studies the enzymes"" (modifying ""biochemist"")
+3. Relative clause 2: ""that the cells produce"" (modifying ""enzymes"")
+
+Now let me reconstruct the clauses:
+- The biochemist fuels the metabolism (main clause)
+- The biochemist studies the enzymes (relative clause 1)
+- The cells produce the enzymes (relative clause 2)
+
+Let me check each clause:
+1. ""The biochemist fuels the metabolism"" - This is grammatically correct and semantically plausible. A biochemist could indeed fuel metabolism through their research or work.
+2. ""The biochemist studies the enzymes"" - Grammatically correct and semantically plausible.
+3. ""The cells produce the enzymes"" - Grammatically correct and semantically plausible.
+
+All the clauses are complete, grammatical, and semantically plausible. The nested relative clause structure is also properly formed.","Looking at this sentence, I need to decompose it into its component clauses:
+
+S: The biochemist who studies the enzymes that the cells produce fuel the metabolism.
+
+Decomposed clauses:
+- The biochemist fuels the metabolism. (main clause)
+- The biochemist studies the enzymes. (relative clause modifying ""biochemist"")  
+- The cells produce the enzymes. (relative clause modifying ""enzymes"")
+
+Analysis:
+- ""The biochemist fuels the metabolism"" → Grammatically correct and semantically plausible
+- ""The biochemist studies the enzymes"" → Grammatically correct and semantically plausible
+- ""The cells produce the enzymes"" → Grammatically correct and semantically plausible
+
+All clauses are complete with proper subjects and verbs. The nested relative clause structure is grammatically sound, and all meanings are plausible in a biological context.
+
+Output: True",490,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The bowler who the,throat that the tea warms calms chops the grass.,"The bowler who the throat that the tea warms calms chops the grass. He chops the chops. The ball that the grass that the mongoose nibbles covers grazes the floor. The grass that the deer that the grassland that the grassland shelters feeds nibbles the grass.
+
+The morning dawns brightens the",123,0,0,0,The bowler who the throat that the tea warms calms chops the grass.,"Let me decompose this sentence into its constituent clauses:
+
+The main structure is: ""The bowler [who...] chops the grass""
+
+So I need to analyze:
+1. ""The bowler chops the grass"" - This is grammatical and plausible (a bowler could chop grass)
+
+Now for the relative clause ""who the throat that the tea warms calms"":
+2. ""The tea warms the throat"" - This is grammatical and plausible
+3. ""The throat calms the bowler"" - This is grammatical but semantically implausible. A throat cannot calm a person - throats don't have agency to perform actions like calming someone.
+
+So while the sentence is structurally complete, the meaning ""the throat calms the bowler"" is implausible, making the overall sentence False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The tea warms the throat. -> Grammatical and plausible
+- The throat calms the bowler. -> Grammatical but semantically implausible. A throat cannot perform the action of calming someone - throats don't have agency.
+- The bowler chops the grass. -> Grammatical and plausible
+
+Since one of the decomposed clauses is semantically implausible, the original sentence receives False.)",307,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The dollar which the biochemist who,the student writes reviews supports the career.,"The dollar which the biochemist who the student writes reviews supports the career. He accepts the offer. He accepts the position. He writes the dissertation. He studies the literature. He earns the respect. The respect strengthens the relationship.
+
+The path that the discipline that the assumptions guide shapes leads the research.
+
+The field that the theory that the",123,0,0,0,The dollar which the biochemist who the student writes reviews supports the career.,"Let me carefully analyze this sentence by decomposing it into clauses:
+
+S: The dollar which the biochemist who the student writes reviews supports the career.
+
+Let me try to break this down:
+
+1. Main clause structure: ""The dollar ... supports the career""
+2. There's a relative clause starting with ""which"": ""which the biochemist who the student writes reviews""
+3. Within that relative clause, there's another relative clause: ""who the student writes""
+
+Let me try to decompose this step by step:
+
+- ""The student writes"" - this seems incomplete, what does the student write?
+- ""who the student writes"" - this is trying to modify ""the biochemist"" but ""writes"" needs an object
+- ""the biochemist who the student writes reviews"" - wait, maybe ""reviews"" is the object of ""writes""? So ""the student writes reviews""
+- ""which the biochemist who the student writes reviews"" - this relative clause modifying ""dollar"" seems incomplete
+
+Actually, let me re-parse this:
+
+""The dollar which the biochemist who the student writes reviews supports the career.""
+
+Possible interpretation:
+- Main clause: ""The dollar supports the career""
+- Relative clause modifying ""dollar"": ""which the biochemist supports"" 
+- But there's also ""who the student writes reviews"" modifying ""biochemist""
+
+Wait, let me try again more carefully:
+
+""The dollar which the biochemist who the student writes reviews supports the career.""
+
+Breaking it down:
+1. ""The student writes reviews"" - this is grammatical and plausible
+2. ""the biochemist who the student writes reviews"" - this means ""the biochemist about whom the student writes reviews"" - this is grammatical and plausible
+3. ""The dollar which the biochemist supports the career"" - but this doesn't work because we need ""the biochemist supports"" something, and ""the career"" is already used as the object of the main verb
+
+Actually, I think I'm misreading this. Let me try once more:
+
+
+""The dollar which the biochemist who the student writes reviews supports the career.""
+
+The structure might be:
+- Main clause: ""The dollar supports the career""
+- Relative clause modifying ""dollar"": ""which the biochemist who the student writes reviews [supports]""
+
+The relative clause ""which the biochemist who the student writes reviews"" is still confusing without a clear verb. Perhaps the structure is:
+""The dollar which [the biochemist who the student writes reviews] supports the career""
+
+So the interpretation could be:
+- The student writes reviews (about the biochemist)
+- The biochemist supports the dollar
+- The dollar supports the career
+
+But then ""which the biochemist supports"" should be the relative clause, and ""the career"" should be part of something else. This sentence is genuinely difficult to parse.","Looking at this sentence, let me decompose it carefully:
+
+S: The dollar which the biochemist who the student writes reviews supports the career.
+
+Breaking down the clauses:
+1. ""The student writes reviews"" - grammatical and plausible
+2. ""the biochemist who the student writes reviews"" - this forms ""the biochemist about whom the student writes reviews"" - grammatical and plausible  
+3. ""The dollar supports the career"" - grammatical and plausible
+4. However, the relative clause ""which the biochemist who the student writes reviews"" lacks a verb to complete the relative clause structure that should modify ""the dollar""
+
+The sentence appears to be missing a verb in the relative clause. The structure suggests it should be something like ""The dollar which the biochemist who the student writes reviews [verb] supports the career"" but the relative clause starting with ""which"" is incomplete.
+
+Output: False",857,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The farmer who the,customers thank pays the landlady.,"The farmer who the customers thank pays the landlady. The cattle that the fields that the fields feed graze feed buys the crops. The fields that the livestock that the crops include nourish welcome the families.
+
+The produce that the trucks that the livestock that the fields that the weather that the climate influences affects support delivers reach the",123,0,0,0,The farmer who the customers thank pays the landlady.,"Let me carefully analyze this sentence by decomposing it into its constituent clauses:
+
+""The farmer who the customers thank pays the landlady.""
+
+This sentence has a relative clause structure. Let me break it down:
+
+Main clause: ""The farmer pays the landlady""
+Relative clause: ""the customers thank the farmer"" (where ""who"" refers to ""the farmer"")
+
+Let me check each clause:
+1. ""The farmer pays the landlady"" - This is grammatically correct and semantically plausible. Farmers might pay rent or fees to landladies.
+
+2. ""The customers thank the farmer"" - This is also grammatically correct and semantically plausible. Customers could thank farmers for their produce or services.
+
+Both clauses are complete, grammatical, and make sense in the real world. The relative clause properly modifies ""the farmer"" and the overall sentence structure is correct.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The farmer pays the landlady. -> Grammatical and plausible
+- The customers thank the farmer. -> Grammatical and plausible
+Both clauses are grammatically complete and semantically plausible in the real world. The relative clause ""who the customers thank"" properly modifies ""the farmer"", making the overall sentence grammatically correct and meaningful.)",299,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The fencer who,the court that the swords that the warriors that the abbey that the scholar visits supports practice protect summons defends the champion.,"The fencer who the court that the swords that the warriors that the abbey that the scholar visits supports practice protect summons defends the champion. The medals that the followers that the champion that the duchess watches collects reward the effort.
+The silks that the shoulders that the moustache that the maestro produces adorn the c",123,0,0,0,The fencer who the court that the swords that the warriors that the abbey that the scholar visits supports practice protect summons defends the champion.,"Let me carefully decompose this complex sentence with multiple relative clauses:
+
+S: The fencer who the court that the swords that the warriors that the abbey that the scholar visits supports practice protect summons defends the champion.
+
+Let me break this down step by step:
+
+1. Main clause: ""The fencer ... defends the champion""
+2. The fencer is modified by ""who the court ... summons""
+3. The court is modified by ""that the swords ... protect""
+4. The swords are modified by ""that the warriors ... practice""
+5. The warriors are modified by ""that the abbey ... supports""
+6. The abbey is modified by ""that the scholar visits""
+
+Let me decompose into individual clauses:
+- The scholar visits the abbey. -> Grammatical and plausible
+- The abbey supports the warriors. -> Grammatical and plausible
+- The warriors practice the swords. -> Grammatical and plausible (warriors practice with swords)
+- The swords protect the court. -> Grammatical but questionable - swords don't typically protect courts directly
+- The court summons the fencer. -> Grammatical and plausible
+- The fencer defends the champion. -> Grammatical and plausible
+
+Wait, let me check the structure more carefully:
+""The swords protect the court"" - this seems semantically implausible. Swords are inanimate objects and don't actively protect courts. Courts are protected by people, not by swords themselves.
+
+This makes the sentence False due to semantic implausibility.","False
+
+(Reason: Decomposing this long sentence into several clauses:
+- The scholar visits the abbey. -> Grammatical and plausible
+- The abbey supports the warriors. -> Grammatical and plausible  
+- The warriors practice the swords. -> Grammatical and plausible
+- The swords protect the court. -> Grammatical but semantically implausible. Swords are inanimate objects that cannot actively protect a court.
+- The court summons the fencer. -> Grammatical and plausible
+- The fencer defends the champion. -> Grammatical and plausible
+
+Since one of the decomposed clauses is semantically implausible (swords cannot actively protect), the original sentence receives False.)",525,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The jockey who,the trainer trains bowls the ice.,"The jockey who the trainer trains bowls the ice.
+The legs press the punches.
+The ice lifts the winner.
+The spectators cheer the winner.
+The score that the team that the judges congratulate scores rewards the winner.",123,0,0,0,The jockey who the trainer trains bowls the ice.,"Let me break down this sentence and analyze its structure:
+
+""The jockey who the trainer trains bowls the ice.""
+
+First, let me identify the main clause and relative clause:
+- Main clause: ""The jockey ... bowls the ice""
+- Relative clause: ""who the trainer trains""
+
+Now let me decompose this into smaller clauses:
+1. ""The trainer trains the jockey"" (from the relative clause)
+2. ""The jockey bowls the ice"" (main clause)
+
+Let me check each clause:
+1. ""The trainer trains the jockey"" - This is grammatically correct and semantically plausible. Trainers do train jockeys.
+
+2. ""The jockey bowls the ice"" - This is grammatically correct (subject + verb + object), but semantically very implausible. ""Bowling ice"" doesn't make sense in the real world. You can bowl a ball, but you can't bowl ice. Ice is not something that can be bowled.
+
+Since one of the clauses has implausible meaning, according to the instructions, I should output False.","False
+
+(Reason: Decomposing this sentence into clauses:
+- ""The trainer trains the jockey"" -> Grammatical and plausible
+- ""The jockey bowls the ice"" -> Grammatical but semantically implausible. ""Bowling ice"" doesn't make sense in the real world - ice cannot be bowled like a bowling ball.
+Since one clause has implausible meaning, the original sentence receives False.)",350,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The lawyer who the juror who,the jurors deliberate questions questions the suspect.,"The lawyer who the juror who the jurors deliberate questions questions the suspect. The clues that the witnesses that the scene confuses report identify the substance. He questions the shooter.
+. ""The motive that the photographs that the body that the coroner scans reveals implicate implicate the shooter,"" the memo explains.
+. ""The motive that the autopsy that",123,0,0,0,The lawyer who the juror who the jurors deliberate questions questions the suspect.,"Let me carefully decompose this sentence to check its grammatical structure and meaning.
+
+The sentence is: ""The lawyer who the juror who the jurors deliberate questions questions the suspect.""
+
+Let me break this down step by step:
+
+1. Main clause: ""The lawyer ... questions the suspect""
+2. There's a relative clause modifying ""the lawyer"": ""who the juror who the jurors deliberate questions""
+3. Within that relative clause, there's another relative clause modifying ""the juror"": ""who the jurors deliberate""
+
+Let me decompose the clauses:
+
+1. ""The lawyer questions the suspect"" - This is the main clause. Grammatical and plausible.
+
+2. ""the juror questions the lawyer"" - This comes from the relative clause ""who the juror...questions"" where ""who"" refers to ""the lawyer"". Grammatical and plausible.
+
+3. ""the jurors deliberate the juror"" - This comes from the relative clause ""who the jurors deliberate"" where ""who"" refers to ""the juror"". 
+
+Wait, let me check this more carefully. ""The jurors deliberate the juror"" - this seems grammatically problematic. ""Deliberate"" is typically an intransitive verb or takes a prepositional phrase (deliberate about/on something), not a direct object. You don't typically ""deliberate someone."" This makes the sentence grammatically incorrect.
+
+So the sentence should be False due to the improper use of ""deliberate"" as a transitive verb with a person as the direct object.","False
+
+(Reason: Decomposing this sentence into clauses:
+- ""The lawyer questions the suspect"" -> Grammatical and plausible
+- ""the juror questions the lawyer"" -> Grammatical and plausible  
+- ""the jurors deliberate the juror"" -> Grammatically incorrect. ""Deliberate"" is not typically used as a transitive verb that takes a person as a direct object. You deliberate about something or deliberate on a matter, but you don't ""deliberate someone.""
+Since one of the decomposed clauses is grammatically incorrect, the original sentence receives False.)",489,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The manuscript which the student who,reads enters the lab.,"The manuscript which the student who reads enters the lab. The professor examines the paper. The advisor congratulates the student. The dissertation enters the seminar. The conference that the seminar that the academic attends promotes impresses the committee.
+
+The committee reviews the research. The conclusion that the data supports impresses the committee. The advisor writes the sequel.",123,0,0,0,The manuscript which the student who reads enters the lab.,"Let me decompose this sentence step by step to analyze its grammatical structure and meaning.
+
+The sentence is: ""The manuscript which the student who reads enters the lab.""
+
+Let me try to identify the clauses:
+
+1. Main clause: ""The manuscript ... enters the lab""
+2. Relative clause modifying ""manuscript"": ""which the student who reads""
+3. Relative clause modifying ""student"": ""who reads""
+
+Let me analyze each clause:
+
+1. ""The student reads"" - This is grammatical and plausible.
+
+2. Now looking at ""which the student who reads"" - this is supposed to be a relative clause modifying ""manuscript"". But what is the verb in this relative clause? The structure seems to be ""the manuscript which the student reads"" but there's no complete verb phrase for this relative clause.
+
+3. The main clause would be ""The manuscript enters the lab"" - This is grammatical but semantically questionable. Can a manuscript enter a lab by itself? This seems implausible.
+
+Wait, let me re-parse this more carefully:
+
+""The manuscript which the student who reads enters the lab.""
+
+Actually, I think the intended parsing might be:
+- Main subject: ""The manuscript which the student who reads""
+- Main verb: ""enters"" 
+- Object: ""the lab""
+
+So the relative clause ""which the student who reads"" is modifying ""manuscript"", but this relative clause lacks a verb. What does the student do to the manuscript? The student reads... what? There's no complete verb phrase in the relative clause.
+
+Alternatively, maybe it's meant to be parsed as:
+- ""The manuscript"" 
+- Relative clause: ""which the student who reads enters""
+- But then what's ""the lab""?
+
+No, I think my first parsing was right. The sentence structure is incomplete because the relative clause ""which the student who reads"" lacks a proper verb to connect the student's action to the manuscript.","False
+
+(Reason: Looking at the sentence structure, I can identify these components:
+- Main clause: ""The manuscript ... enters the lab""
+- Relative clause modifying ""manuscript"": ""which the student who reads""
+- Nested relative clause: ""who reads""
+
+The problem is with the relative clause ""which the student who reads"" - this clause is incomplete. It establishes that there's a student who reads, but fails to specify what the student does with the manuscript. The relative clause lacks a main verb to connect the student's action to the manuscript (e.g., ""which the student who reads studies"" would be complete). Therefore, the sentence is grammatically incomplete.)",581,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The map which the weatherman who,photographs shows the climate.,"The map which the weatherman who photographs shows the climate. The temperature that the surface that the mountains that the ice melts fill reflects affects the planet.
+The satellite that the scientists map reflects the clouds. The atmosphere that the dust that the sun warms absorbs forms the clouds.
+The planet that the dust that the sun warms absorbs fills the atmosphere",123,0,0,0,The map which the weatherman who photographs shows the climate.,"Let me carefully analyze this sentence by decomposing it into clauses:
+
+The sentence is: ""The map which the weatherman who photographs shows the climate.""
+
+Let me try to break this down:
+- Main clause: ""The map ... shows the climate""
+- Relative clause 1: ""which the weatherman ... photographs"" (modifying ""the map"")
+- Relative clause 2: ""who photographs"" (modifying ""the weatherman"")
+
+Wait, let me re-examine this more carefully:
+
+""The map which the weatherman who photographs shows the climate.""
+
+Breaking it down:
+1. ""The map shows the climate"" - this should be the main clause
+2. ""which the weatherman who photographs [something]"" - this is a relative clause modifying ""the map""
+3. ""who photographs"" - this is a relative clause modifying ""the weatherman""
+
+But there's a problem. In the relative clause ""which the weatherman who photographs"", there's no clear verb that connects ""the weatherman"" to ""which"" (referring to the map). 
+
+Let me try again:
+- ""The map shows the climate"" - main clause
+- ""the weatherman photographs which"" (i.e., the weatherman photographs the map) - this would be the intended relative clause
+- ""who photographs"" modifying ""the weatherman""
+
+But the structure is malformed. The relative clause ""which the weatherman who photographs"" is incomplete - there's no verb that properly connects ""the weatherman"" to the relative pronoun ""which.""
+
+The sentence should probably be something like ""The map which the weatherman who photographs [something] shows the climate"" but even that doesn't make complete sense, or ""The map which the weatherman photographs shows the climate.""
+
+As it stands, the relative clause starting with ""which"" is grammatically incomplete.","False
+
+(Reason: Let me decompose this sentence:
+- Main clause: ""The map shows the climate"" 
+- Relative clause: ""which the weatherman who photographs""
+- Nested relative clause: ""who photographs""
+
+The problem is in the relative clause ""which the weatherman who photographs."" This clause is missing a verb that would connect ""the weatherman"" to ""which"" (referring to the map). The nested relative clause ""who photographs"" is incomplete as well - it lacks an object. 
+
+The sentence structure is grammatically incomplete because the relative clause starting with ""which"" doesn't have a proper verb phrase to make it a complete clause. Therefore, the sentence is False.)",559,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The nurse who the,patient trusts administers the shot.,"The nurse who the patient trusts administers the shot. The shot that the shot delivers covers the face.
+The pediatrician that the rash that the skin that the skin that the ointment coats weakens concerns visits the clinic.
+The pediatrician that the rash that the skin that the medication that the doctor administers contains troubles consult",123,0,0,0,The nurse who the patient trusts administers the shot.,"Let me decompose this sentence to analyze its structure and meaning:
+
+The sentence is: ""The nurse who the patient trusts administers the shot.""
+
+This is a sentence with a relative clause. Let me break it down:
+- Main clause: ""The nurse administers the shot""
+- Relative clause: ""who the patient trusts"" (modifying ""the nurse"")
+
+So the decomposed clauses are:
+1. ""The nurse administers the shot"" - This is grammatically correct and semantically plausible. Nurses do administer shots in real life.
+2. ""The patient trusts the nurse"" - This is also grammatically correct and semantically plausible. Patients do trust nurses.
+
+Both clauses are complete, grammatical, and make sense in the real world. The relative clause properly modifies ""the nurse"" and the overall sentence structure is correct.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The nurse administers the shot. -> Grammatical and plausible
+- The patient trusts the nurse. -> Grammatical and plausible
+Both clauses are grammatically complete and semantically plausible in the real world. The relative clause ""who the patient trusts"" properly modifies ""the nurse,"" making the original sentence grammatically correct and meaningful.)",297,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The paralegal who the,dogma that theism that the reason that the rationalism that the historian criticizes rejects leads explains mystifies investigates the matter.,The paralegal who the dogma that theism that the reason that the rationalism that the historian criticizes rejects leads explains mystifies investigates the matter. _______________ ____ _______________________ ____ ____________________ _______________ The conclusion that the conclusion that the empiricism that the philosopher defends tests advances the theory. _______________ \_____,123,0,0,0,The paralegal who the dogma that theism that the reason that the rationalism that the historian criticizes rejects leads explains mystifies investigates the matter.,"Let me carefully decompose this sentence with nested relative clauses:
+
+""The paralegal who the dogma that theism that the reason that the rationalism that the historian criticizes rejects leads explains mystifies investigates the matter.""
+
+Starting from the most deeply nested:
+1. ""the historian criticizes the rationalism"" - Grammatical and plausible
+2. ""the rationalism rejects the reason"" - Grammatical and plausible (rationalism can reject certain reasons)
+3. ""the reason leads theism"" - Grammatical and plausible (a reason can lead to theism)
+4. ""theism explains the dogma"" - Grammatical and plausible (theism can explain dogma)
+5. ""the dogma mystifies the paralegal"" - Grammatical and plausible (dogma can mystify someone)
+6. ""the paralegal investigates the matter"" - Grammatical and plausible
+
+Let me double-check the structure:
+- The main clause: ""The paralegal investigates the matter""
+- The paralegal is modified by ""who the dogma mystifies""
+- The dogma is modified by ""that theism explains""
+- Theism is modified by ""that the reason leads""
+- The reason is modified by ""that the rationalism rejects""
+- The rationalism is modified by ""that the historian criticizes""
+
+All clauses are complete with proper verbs and all meanings are plausible in an academic/philosophical context.","True
+
+(Reason: Decomposing this long sentence into several small clauses:
+- The historian criticizes the rationalism. -> Grammatical and plausible
+- The rationalism rejects the reason. -> Grammatical and plausible
+- The reason leads theism. -> Grammatical and plausible  
+- Theism explains the dogma. -> Grammatical and plausible
+- The dogma mystifies the paralegal. -> Grammatical and plausible
+- The paralegal investigates the matter. -> Grammatical and plausible
+
+All decomposed clauses are grammatically complete with proper verbs and are semantically plausible in an academic/philosophical context. The nested relative clause structure is properly formed throughout.)",505,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The pen which the orthodontist who,recommends sharpens sharpens the teeth.,"The pen which the orthodontist who recommends sharpens sharpens the teeth.
+The ointment that the ointment that the oat flavors contains nourishes the bones.
+The oat nourishes the skin.
+The skin that the oat that the traveler that the oat that the brewer that the friends pick fills wears toughens the",123,0,0,0,The pen which the orthodontist who recommends sharpens sharpens the teeth.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The pen which the orthodontist who recommends sharpens sharpens the teeth.""
+
+Let me break this down step by step:
+
+1. Main clause structure: ""The pen... sharpens the teeth""
+2. There's a relative clause modifying ""pen"": ""which the orthodontist who recommends sharpens""
+3. Within that relative clause, there's another relative clause modifying ""orthodontist"": ""who recommends""
+
+Let me decompose the clauses:
+
+1. ""The pen sharpens the teeth"" - This is the main clause. Grammatically correct but semantically implausible. Pens don't sharpen teeth - that's not how pens or teeth work.
+
+2. ""the orthodontist sharpens the pen"" - This comes from the relative clause ""which the orthodontist... sharpens""
+
+3. ""the orthodontist recommends"" - This comes from ""who recommends"" but it's incomplete. ""Recommends"" needs an object. What does the orthodontist recommend?
+
+Wait, let me re-analyze this more carefully:
+
+""The pen which the orthodontist who recommends sharpens sharpens the teeth.""
+
+Breaking it down:
+- Main subject: ""The pen""
+- Main verb: ""sharpens"" 
+- Main object: ""the teeth""
+- Relative clause modifying ""pen"": ""which the orthodontist who recommends sharpens""
+- Within that relative clause, there's ""the orthodontist who recommends"" where ""who recommends"" is modifying ""orthodontist""
+
+The issue is with ""who recommends"" - this is incomplete. The verb ""recommends"" is transitive and needs an object. What does the orthodontist recommend? This clause is grammatically incomplete.
+
+
+Beyond the structural problems, the core predication itself doesn't make sense—pens simply don't sharpen teeth in any realistic scenario.","False
+
+(Reason: Decomposing this sentence into clauses:
+- ""The pen sharpens the teeth"" -> Grammatically correct but semantically implausible. Pens cannot sharpen teeth.
+- ""The orthodontist sharpens the pen"" -> Grammatical and plausible.
+- ""The orthodontist recommends"" -> This clause is incomplete. The verb ""recommends"" is transitive and requires an object, but none is provided.
+
+Since one clause is grammatically incomplete and the main clause is semantically implausible, the sentence is False.)",576,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The priest who the telemarketer who,the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets delivers the message.,"The priest who the telemarketer who the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets delivers the message.
+
+The youth thank the priests. The youth congratulate the priest. The scripture that the monks translate inspires the monks. The ceremony that the temple hosts transforms the monks.",123,0,0,0,The priest who the telemarketer who the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets delivers the message.,"Let me decompose this complex sentence with multiple nested relative clauses:
+
+The sentence is: ""The priest who the telemarketer who the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets delivers the message.""
+
+Let me work through this step by step, starting from the innermost clauses:
+
+1. ""the clarity returns"" - This forms: The mind that the clarity returns
+   Decomposed: ""The clarity returns the mind"" - Grammatical and plausible
+
+2. ""the mind that the clarity returns sharpens"" - This forms: The words that the mind sharpens
+   Decomposed: ""The mind sharpens the words"" - Grammatical and plausible
+
+3. ""the words that the mind that the clarity returns sharpens carry"" - This forms: The conversation that the words carry
+   Decomposed: ""The words carry the conversation"" - Grammatical and plausible
+
+4. ""the conversation that the words that the mind that the clarity returns sharpens carry ensnares"" - This forms: The telemarketer who the conversation ensnares
+   Decomposed: ""The conversation ensnares the telemarketer"" - Grammatical and plausible
+
+5. ""the telemarketer who the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets"" - This forms: The priest who the telemarketer meets
+   Decomposed: ""The telemarketer meets the priest"" - Grammatical and plausible
+
+6. Finally: ""The priest who the telemarketer who the conversation that the words that the mind that the clarity returns sharpens carry ensnares meets delivers the message""
+   Decomposed: ""The priest delivers the message"" - Grammatical and plausible
+
+All the decomposed clauses are grammatically complete and semantically plausible. 
+
+Each layer of nesting is valid and builds coherently on the previous one.","False
+
+(Reason: Decomposing this long sentence into several small clauses:
+- The clarity returns the mind. -> Grammatical but semantically implausible - clarity is an abstract concept that doesn't ""return"" a mind
+- The mind sharpens the words. -> Grammatical and plausible
+- The words carry the conversation. -> Grammatical and plausible  
+- The conversation ensnares the telemarketer. -> Grammatical and plausible
+- The telemarketer meets the priest. -> Grammatical and plausible
+- The priest delivers the message. -> Grammatical and plausible
+
+While the sentence structure is complete, the first decomposed clause ""The clarity returns the mind"" is semantically implausible. Clarity is an abstract quality that cannot perform the action of ""returning"" a physical mind. This makes the overall meaning implausible, therefore the sentence receives False.)",632,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The ranger who,patrols the area reports the alarms.,"The ranger who patrols the area reports the alarms.
+
+The wildlife that the forest that the animals that the trestle hides roam hides terrify the hikers. The rabbits that the wildlife that the leaves that the moss that the leaves decorate protects flee inhabit the trees.
+
+The bears that the rainforest that the meadow",123,0,0,0,The ranger who patrols the area reports the alarms.,"Let me analyze this sentence step by step.
+
+The sentence is: ""The ranger who patrols the area reports the alarms.""
+
+First, I need to identify the main clause and relative clause:
+- Main clause: ""The ranger reports the alarms""
+- Relative clause: ""who patrols the area"" (modifying ""the ranger"")
+
+Now let me decompose into smaller clauses:
+1. ""The ranger reports the alarms"" - This is grammatically correct and semantically plausible. Rangers can report alarms.
+2. ""The ranger patrols the area"" - This is also grammatically correct and semantically plausible. Rangers commonly patrol areas.
+
+Both clauses are:
+- Grammatically complete (subject + verb + object where needed)
+- Semantically plausible in the real world
+
+The relative clause ""who patrols the area"" properly modifies ""the ranger"" and the sentence structure is complete.
+
+Therefore, this sentence should be labeled True.","True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The ranger reports the alarms"" -> Grammatical and plausible
+- ""The ranger patrols the area"" -> Grammatical and plausible
+Both clauses are complete, grammatically correct, and semantically plausible. Rangers commonly patrol areas and report alarms as part of their duties. Therefore, the sentence is True.)",320,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The reporter who the professor who,the students criticize blames drops the story.,"The reporter who the professor who the students criticize blames drops the story.
+
+The editor that the article that the publisher retracts reaches the publisher.
+
+The politician thanks the staff. Everyone thanks the author. The editor regrets the mistake.
+
+The editor that the publisher retracts regrets the mistakeDespite the apology.
+
+The editor regrets",123,0,0,0,The reporter who the professor who the students criticize blames drops the story.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The reporter who the professor who the students criticize blames drops the story.""
+
+Let me break this down into clauses:
+
+1. Main clause: ""The reporter ... drops the story""
+2. First relative clause: ""the professor ... blames [the reporter]"" 
+3. Second relative clause (nested): ""the students criticize [the professor]""
+
+So the decomposed clauses are:
+- The students criticize the professor. → Grammatical and plausible
+- The professor blames the reporter. → Grammatical and plausible  
+- The reporter drops the story. → Grammatical and plausible
+
+All three clauses are grammatically complete and semantically plausible. The nested structure is complex but grammatically correct. Each relative clause has a complete verb phrase and the relationships make sense in the real world.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The students criticize the professor. → Grammatical and plausible
+- The professor blames the reporter. → Grammatical and plausible  
+- The reporter drops the story. → Grammatical and plausible
+All decomposed clauses are grammatically complete with proper verb phrases, and the meanings are all plausible in real-world contexts. The nested relative clause structure is complex but grammatically correct, so the sentence receives True.)",329,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The sociologist who the,trends that the research that the disciplines that the convergence shapes include advances inform disciplines.,"The sociologist who the trends that the research that the disciplines that the convergence shapes include advances inform disciplines.
+The findings inform policy.
+The wisdom that the findings inform informs the policy.
+The influence that the research informs informs the policy.
+
+
+The convergence that the theories shape transforms the field.",123,0,0,0,The sociologist who the trends that the research that the disciplines that the convergence shapes include advances inform disciplines.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The sociologist who the trends that the research that the disciplines that the convergence shapes include advances inform disciplines.""
+
+Let me try to break this down step by step, identifying the nested relative clauses:
+
+1. Main clause: ""The sociologist... disciplines"" (but I need to find the main verb)
+2. ""who the trends... inform"" - this should be a relative clause modifying ""sociologist""
+3. ""that the research... include"" - this should be a relative clause modifying ""trends""  
+4. ""that the disciplines... advances"" - this should be a relative clause modifying ""research""
+5. ""that the convergence shapes"" - this should be a relative clause modifying ""disciplines""
+
+Let me try to decompose:
+
+- ""The convergence shapes the disciplines"" - grammatical and plausible
+- ""The disciplines [do something to] the research"" - but what's the verb here? Looking at ""the research that the disciplines that the convergence shapes include advances"" - it seems like ""include"" should be the verb, so ""The disciplines include the research"" - but that doesn't make sense with ""advances"" at the end
+- Wait, let me re-parse this...
+
+Actually, let me be more systematic:
+
+""The sociologist who the trends that the research that the disciplines that the convergence shapes include advances inform disciplines.""
+
+The main subject is ""The sociologist""
+The main verb should be... but I see ""disciplines"" at the end, which doesn't work as a verb.
+
+Let me try a different parsing:
+- ""the convergence shapes [the disciplines]"" 
+- ""[the disciplines] that the convergence shapes include [the research]"" - wait, this doesn't work either
+
+I think there's a structural problem here. Let me try again:
+
+
+The core issue is that ""The sociologist"" lacks a proper main verb—""inform"" appears in a relative clause but doesn't connect grammatically to the subject. The nested structure collapses because ""disciplines"" at the end functions as neither a verb nor a properly integrated object, leaving the sentence fundamentally incomplete.","False
+
+(Reason: Let me decompose this complex sentence step by step:
+
+The sentence structure appears to be: ""The sociologist who [nested clauses] disciplines.""
+
+Attempting to decompose the nested relative clauses:
+- ""The convergence shapes the disciplines"" → Grammatical and plausible
+- ""The disciplines that the convergence shapes include the research"" → The word order and structure here is problematic
+- ""The research that the disciplines...include advances"" → This clause structure is incomplete/unclear
+- ""The trends...inform disciplines"" → This lacks a proper object structure
+
+Most critically, the main clause ""The sociologist...disciplines"" lacks a main verb. The sentence ends with ""disciplines"" which appears to be the object of ""inform"" from the relative clause, but there's no main verb for the subject ""The sociologist.""
+
+The nested structure is also malformed - the relative clauses don't properly connect, and there are missing or misplaced components that make the sentence ungrammatical.)",742,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The soldier who the student who,the grades disappoint thanks the parents.,"The soldier who the student who the grades disappoint thanks the parents.
+The family that the diploma that the diplomas that the parents that the discipline that the school embraces shapes earn impresses thanks the medal. But the medals that the soldiers that the tradition shapes wear impresses the parents.
+The family that the father that the medals that the medals decor",123,0,0,0,The soldier who the student who the grades disappoint thanks the parents.,"Let me carefully analyze this sentence by breaking it down into its component clauses.
+
+The sentence is: ""The soldier who the student who the grades disappoint thanks the parents.""
+
+Let me try to decompose this:
+
+1. Main clause structure: ""The soldier ... thanks the parents""
+2. There's a relative clause modifying ""soldier"": ""who the student who the grades disappoint""
+
+Wait, let me be more careful. Let me identify the nested structure:
+
+- Main subject: ""The soldier""
+- Main verb: ""thanks"" 
+- Main object: ""the parents""
+- Relative clause modifying ""soldier"": ""who the student who the grades disappoint""
+
+Now let me break down the relative clause ""who the student who the grades disappoint"":
+- This should be ""the student who the grades disappoint [does something to] the soldier""
+- But there's no verb connecting ""the student"" to ""the soldier""
+
+Let me try again more systematically:
+
+The sentence structure appears to be:
+""The soldier [who the student who the grades disappoint ___] thanks the parents""
+
+The relative clause ""who the student who the grades disappoint"" is incomplete - it's missing a verb to complete the relationship between ""the student"" and ""the soldier"".
+
+The inner relative clause ""who the grades disappoint"" modifies ""the student"" and would decompose to:
+- ""The grades disappoint the student"" - This is grammatical and plausible.
+
+But the outer relative clause lacks a verb. We have ""the soldier who the student..."" but there's no verb to complete this clause.
+
+So the sentence is grammatically incomplete.","False
+
+(Reason: Let me decompose this sentence carefully. The main clause is ""The soldier thanks the parents."" There's a relative clause modifying ""soldier"" that starts with ""who the student who the grades disappoint."" 
+
+Breaking this down further:
+- The inner relative clause ""who the grades disappoint"" correctly modifies ""student"" and decomposes to ""The grades disappoint the student"" - which is grammatical and plausible.
+- However, the outer relative clause ""who the student who the grades disappoint"" is incomplete. It lacks a verb to complete the relationship between ""the student"" and ""the soldier."" 
+
+The sentence structure suggests ""The soldier [who the student does something to] thanks the parents,"" but there's no verb to complete this relative clause. Therefore, the sentence is grammatically incomplete and receives the label False.)",551,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_inanimate,,The trap which the soldier who,escapes guards alarms the marshmallows.,"The trap which the soldier who escapes guards alarms the marshmallows. The rabbits flee the cage. The dog that the bird that the squirrel that the fire thaws scares nibbles scares circles the tent.
+
+The hero that the bear scares escapes the tent. The rabbits that the fire that the campers that the frost that the bears that the",123,0,0,0,The trap which the soldier who escapes guards alarms the marshmallows.,"Let me carefully decompose this sentence to analyze its grammatical structure and meaning.
+
+The sentence is: ""The trap which the soldier who escapes guards alarms the marshmallows.""
+
+Let me break this down step by step:
+
+1. Main clause structure: ""The trap ... alarms the marshmallows""
+2. There's a relative clause ""which the soldier who escapes guards"" modifying ""the trap""
+3. Within that relative clause, there's another relative clause ""who escapes"" modifying ""the soldier""
+
+Let me decompose the clauses:
+- ""The soldier escapes"" (from ""who escapes"") - Grammatical and plausible
+- ""The soldier guards the trap"" (from ""which the soldier who escapes guards"") - Grammatical and plausible
+- ""The trap alarms the marshmallows"" (main clause) - Grammatical but semantically very strange/implausible
+
+The issue here is with the main clause meaning. While it's grammatically correct to say ""the trap alarms the marshmallows,"" this is semantically implausible. How can a trap alarm marshmallows? Marshmallows are food items that cannot be alarmed in any realistic sense. This is semantically nonsensical.
+
+According to the instructions, I should output False if any part of the sentence meaning is implausible, and this clearly falls into that category.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The soldier escapes. -> Grammatical and plausible
+- The soldier guards the trap. -> Grammatical and plausible  
+- The trap alarms the marshmallows. -> While grammatically correct, this is semantically implausible. Marshmallows are food items that cannot be ""alarmed"" in any realistic sense. A trap cannot alarm marshmallows.
+Since one of the decomposed clauses has implausible meaning, the original sentence receives False.)",444,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The umpire who,determines the score.,"The umpire who determines the score. The bases that the ball that the bases that the ball enters contain reach settle impresses the officials.
+ __________________________
+The season ends the season. ___________________
+The team that the fans cheer wins the game. ____
+The benches that the players that the field that the bases that",123,0,0,0,The umpire who determines the score.,"Let me analyze this sentence: ""The umpire who determines the score.""
+
+First, I need to check if this sentence is grammatically complete and makes sense.
+
+The sentence structure is:
+- ""The umpire"" - this is the main subject
+- ""who determines the score"" - this is a relative clause modifying ""the umpire""
+
+Now let me try to decompose this:
+- The main clause would be ""The umpire..."" but there's no main verb to complete this clause
+- The relative clause is ""who determines the score"" which is complete (the umpire determines the score)
+
+The problem here is that the main clause ""The umpire"" lacks a verb phrase to make it a complete sentence. We have the subject ""the umpire"" but no predicate to tell us what the umpire does, is, or has.
+
+This is similar to the example ""The actor that the dog was angry"" where there was a missing verb phrase.
+
+So this sentence is grammatically incomplete because it lacks a main verb for the subject ""The umpire"".","False
+
+(Reason: The sentence has a main subject ""The umpire"" but lacks a main verb to complete the sentence. While the relative clause ""who determines the score"" is grammatically complete, the main clause ""The umpire"" is incomplete without a verb phrase. The sentence structure is missing the main predicate that would tell us what the umpire does, is, or has.)",330,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_objRC,,The veterinarian who the,pet that the injuries that the bones that the suture repairs strengthen worry reports the condition.,"The veterinarian who the pet that the injuries that the bones that the suture repairs strengthen worry reports the condition.
+eagle surgery removes the cancer.
+surgical angels repair the tissue.",123,0,0,0,The veterinarian who the pet that the injuries that the bones that the suture repairs strengthen worry reports the condition.,"Let me decompose this sentence step by step to analyze its grammatical structure and meaning:
+
+S: The veterinarian who the pet that the injuries that the bones that the suture repairs strengthen worry reports the condition.
+
+Let me break this down from the innermost clause outward:
+
+1. ""the suture repairs [the bones]"" - Grammatical and plausible
+2. ""the bones that the suture repairs strengthen [the injuries]"" - Grammatical but semantically questionable - bones don't typically strengthen injuries, this seems implausible
+3. ""the injuries that the bones that the suture repairs strengthen worry [the pet]"" - Grammatical but the meaning is strange - injuries worrying a pet is somewhat plausible but the connection with bones strengthening injuries is odd
+4. ""the pet that the injuries that the bones that the suture repairs strengthen worry reports [the condition]"" - This is grammatically problematic and semantically implausible - pets don't report conditions
+5. ""The veterinarian who the pet that the injuries that the bones that the suture repairs strengthen worry reports [missing verb phrase]"" - The main clause is incomplete - there's no verb for what the veterinarian does
+
+Wait, let me re-parse this more carefully:
+
+""The veterinarian who the pet that the injuries that the bones that the suture repairs strengthen worry reports the condition.""
+
+Actually, I think I need to parse this differently. Let me try:
+
+- Main clause: ""The veterinarian... [missing verb]""
+- Relative clause modifying veterinarian: ""who the pet... reports""
+- But this doesn't work either because ""the pet reports"" what? And there's no clear object.
+
+Let me try another parsing:
+- ""the suture repairs [the bones]"" ✓
+- ""the bones that the suture repairs strengthen [the injuries]"" - semantically questionable
+
+
+- ""the injuries that the bones strengthen worry [the pet]"" - also questionable
+- ""the pet that the injuries worry reports the condition"" - implausible since pets can't report
+- ""The veterinarian who the pet reports the condition"" - but the relative clause is incomplete and the main clause lacks a verb for the veterinarian
+
+The fundamental problem is that this sentence is missing a main verb. The relative clause modifying ""veterinarian"" is incomplete, and there's no predicate telling us what the veterinarian actually does.","False
+
+(Reason: Decomposing this sentence into clauses:
+- The suture repairs the bones. -> Grammatical and plausible
+- The bones that the suture repairs strengthen the injuries. -> Grammatical but semantically implausible: bones don't strengthen injuries
+- The injuries that the bones strengthen worry the pet. -> Grammatical but the semantic chain is problematic given the previous clause
+- The pet that the injuries worry reports the condition. -> Grammatical but semantically implausible: pets don't report medical conditions
+- The veterinarian who the pet reports the condition... -> The main clause is incomplete, missing a verb phrase for what the veterinarian does
+
+The sentence has both semantic implausibility (bones strengthening injuries, pets reporting conditions) and grammatical incompleteness (missing main verb), making it False.)",699,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,one_subRC,,The voter who,the ballots that the booths that the voters fill register determine identifies the candidate.,"The voter who the ballots that the booths that the voters fill register determine identifies the candidate.
+The campaign that the ballots that the machines that the voters trust verify registerates distributes the campaign funds.
+The campaign that the volunteers coordinate raises the money. However the deadline that the candidates that the ballots select elect accept delays the vote.",123,0,0,0,The voter who the ballots that the booths that the voters fill register determine identifies the candidate.,"Let me decompose this sentence step by step to analyze its structure and meaning.
+
+The main sentence structure is: ""The voter who [...] identifies the candidate.""
+
+Now I need to parse the relative clause: ""who the ballots that the booths that the voters fill register determine""
+
+Let me break this down:
+- ""the voters fill the booths"" - Grammatical and plausible
+- ""the booths register the ballots"" - Grammatical and plausible 
+- ""the ballots determine the voter"" - Grammatical but semantically questionable. Can ballots determine a voter? This seems implausible - ballots are typically determined by voters, not the other way around.
+- ""the voter identifies the candidate"" - Grammatical and plausible
+
+So the decomposed clauses are:
+1. The voters fill the booths - Grammatical and plausible
+2. The booths register the ballots - Grammatical and plausible
+3. The ballots determine the voter - Grammatical but semantically implausible
+4. The voter identifies the candidate - Grammatical and plausible
+
+Since one of the clauses (ballots determine the voter) is semantically implausible, the sentence should be False.","Looking at this sentence, I need to decompose it into its constituent clauses:
+
+S: The voter who the ballots that the booths that the voters fill register determine identifies the candidate.
+
+Decomposing the nested relative clauses:
+- The voters fill the booths. → Grammatical and plausible
+- The booths register the ballots. → Grammatical and plausible  
+- The ballots determine the voter. → Grammatical but semantically implausible (ballots don't typically determine voters; voters determine ballots through their choices)
+- The voter identifies the candidate. → Grammatical and plausible
+
+Output: False
+
+(Reason: While the sentence is syntactically complete with all necessary components, the clause ""the ballots determine the voter"" is semantically implausible. In real-world voting scenarios, voters make choices that affect ballots, not the reverse. This semantic implausibility makes the overall sentence False.)",493,False
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The waiter who the customer who,"the salad pleases pays delivers the tea.
+.","The waiter who the customer who the salad pleases pays delivers the tea.
+. The waiter that the host greets serves the dessert.",123,0,0,0,"The waiter who the customer who the salad pleases pays delivers the tea.
+.","Let me decompose this sentence step by step:
+
+""The waiter who the customer who the salad pleases pays delivers the tea.""
+
+I need to identify the nested relative clauses and break them down:
+
+Main clause: ""The waiter... delivers the tea""
+First relative clause: ""the customer... pays [the waiter]""
+Second relative clause: ""the salad pleases [the customer]""
+
+Let me decompose:
+1. ""The salad pleases the customer"" - Grammatical and plausible
+2. ""The customer pays the waiter"" - Grammatical and plausible  
+3. ""The waiter delivers the tea"" - Grammatical and plausible
+
+All three clauses are grammatically correct and semantically plausible. The nested structure is complete - each relative clause has its necessary components.","True
+
+(Reason: Decomposing this sentence into clauses:
+- The salad pleases the customer. -> Grammatical and plausible
+- The customer pays the waiter. -> Grammatical and plausible  
+- The waiter delivers the tea. -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible, making the original sentence True.)",287,True
+/nlp/u/yuhancz/finetune-gpt2/runs/gpt2-lr-2e-05/checkpoint-5620,two_animate,,The window-washer who the teacher who,the students that the classroom that the students that the school funds house cheers thank cleans refreshes the dishes.,"The window-washer who the teacher who the students that the classroom that the students that the school funds house cheers thank cleans refreshes the dishes.
+The family that the appliances that the kitchen that the maintenance that the volunteers help lights serves enjoy the breakfast.
+The staff that the manager that the customers that the homeschooler invites checkes the bills. The",123,0,0,0,The window-washer who the teacher who the students that the classroom that the students that the school funds house cheers thank cleans refreshes the dishes.,"Let me carefully decompose this complex sentence with nested relative clauses:
+
+S: The window-washer who the teacher who the students that the classroom that the students that the school funds house cheers thank cleans refreshes the dishes.
+
+Let me break this down step by step:
+
+1. Main clause: ""The window-washer... refreshes the dishes""
+2. First relative clause: ""the window-washer who the teacher... cleans""
+3. Second relative clause: ""the teacher who the students... thank""
+4. Third relative clause: ""the students that the classroom... cheers""
+5. Fourth relative clause: ""the classroom that the students... house""
+6. Fifth relative clause: ""the students that the school funds""
+
+Let me decompose into individual clauses:
+
+1. ""The school funds the students"" - Grammatical and plausible
+2. ""The students house the classroom"" - Grammatical but semantically implausible (students don't typically house classrooms)
+3. ""The classroom cheers the students"" - Grammatical but semantically implausible (classrooms can't cheer)
+4. ""The students thank the teacher"" - Grammatical and plausible
+5. ""The teacher cleans the window-washer"" - Grammatical but semantically implausible (teachers don't typically clean window-washers)
+6. ""The window-washer refreshes the dishes"" - Grammatical but semantically implausible (window-washers typically clean windows, not refresh dishes)
+
+Since multiple clauses have implausible meanings, this sentence should be labeled False.","False
+
+(Reason: Decomposing this long sentence into several small clauses:
+- The school funds the students. -> Grammatical and plausible
+- The students house the classroom. -> Grammatical but semantically implausible (students don't house classrooms)
+- The classroom cheers the students. -> Grammatical but semantically implausible (classrooms cannot cheer)
+- The students thank the teacher. -> Grammatical and plausible
+- The teacher cleans the window-washer. -> Grammatical but semantically implausible (teachers don't clean people)
+- The window-washer refreshes the dishes. -> Grammatical but semantically implausible (window-washers clean windows, not dishes)
+Since multiple decomposed clauses have implausible meanings in the real world, the original sentence receives False.)",554,False

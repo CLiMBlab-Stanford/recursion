@@ -1,0 +1,66 @@
+phase,theme,depth,order,preamble
+1,40,0,1,The department celebrated
+1,78,0,2,The parents supported
+1,7,0,3,The officers planned
+1,42,0,4,The professor praised
+1,86,0,5,The meal satisfied
+1,21,1,6,The suite that the staff
+1,23,1,7,The routine that the class
+1,29,1,8,The visitors that the chapel
+1,27,1,9,The award that the film
+1,37,1,10,The horse that the tamer
+1,56,2,11,The produce that the customers that the market
+1,66,2,12,The victory that the crew that the chief
+1,19,2,13,The traveler that the scorpion that the bush
+1,20,2,14,The meadow that the deer that the stream
+1,41,2,15,The talent that the project that the mentor
+1,2,3,16,The budget that the board that the report that the employee
+1,58,3,17,The journey that the wind that the sails that the crew
+1,25,3,18,The cafe that the crowd that the event that the manager
+1,31,3,19,The scenes that the tourists that the crafts that the stalls
+1,22,3,20,The toddlers that the sandbox that the birds that the slide
+2,28,0,21,The manager closed
+2,68,0,22,The gate opened to
+2,96,1,23,The community that the culture
+2,12,1,24,The groceries that the bags
+2,73,1,25,The display that the visitor
+2,14,4,26,The staff that the children that the refreshments that the lounge that the travelers
+2,3,4,27,The parrots that the elephants that the water that the penguins that the children
+2,92,4,28,The ground that the herd that the meerkat that the snake that the bush
+2,83,4,29,The crowd that the pub that the owner that the critic that the meal
+2,38,4,30,The teacher that the picture that the preschooler that the storybook that the caretaker
+2,33,5,31,The exhibit that the visitor that the sculpture that the gallery that the critic that the model
+2,98,5,32,The book that the historian that the artifacts that the museum that the tourists that the landscape
+2,85,5,33,The tourists that the birds that the garden that the couple that the spa that the parents
+2,84,5,34,The guests that the entrance that the bouncer that the waitress that the patrons that the bartender
+2,70,5,35,The cabinet that the minister that the official that the journalist that the city that the traveler
+2,99,6,36,The island that the tourists that the drinks that the waiter that the dessert that the chef that the seafood
+2,24,6,37,The bread that the cook that the pantry that the ingredients that the kitchen that the staff that the manager
+2,88,6,38,The path that the moonlight that the lake that the landscape that the artist that the view that the guests
+2,80,6,39,The visitor that the moment that the photographer that the exhibition that the critic that the sculpture that the crowd
+2,13,6,40,The professor that the researcher that the anomaly that the data that the equipment that the technician that the alarm
+3,36,0,41,The commentators praised
+3,54,0,42,The stops included
+3,39,1,43,The classroom that the staff
+3,15,1,44,The merger that the meeting
+3,6,1,45,The customers that the baskets
+3,0,7,46,The school that the parents that the results that the papers that the teachers that the knowledge that the minds that the exam
+3,67,7,47,The lawyer that the rookie that the sergeant that the guard that the accomplice that the evidence that the thief that the witness
+3,69,7,48,The appeal that the prisoner that the bailiff that the prosecutor that the verdict that the jury that the crime that the witness
+3,95,7,49,The audience that the mascot that the child that the gift that the customer that the merchandise that the store that the crowd
+3,57,7,50,The success that the team that the guide that the climber that the rescue that the mission that the base that the soldier
+3,53,8,51,The station that the riders that the newspaper that the travelers that the seats that the commuters that the train that the platform that the passengers
+3,63,8,52,The herbs that the garden that the brother that the abbot that the scripture that the candle that the altar that the floor that the novice
+3,62,8,53,The retreat that the commander that the pressure that the defenses that the assault that the gate that the soldiers that the walls that the thieves
+3,82,8,54,The gala that the venue that the critic that the performer that the crowd that the musician that the event that the manager that the waitress
+3,47,8,55,The cat that the bats that the insects that the cobwebs that the corners that the child that the story that the writer that the books
+3,64,9,56,The path that the plot that the tombstone that the grass that the soil that the bones that the suit that the body that the coffin that the grave
+3,81,9,57,The books that the shelf that the trophy that the judges that the performance that the audience that the speaker that the crowd that the event that the hall
+3,75,9,58,The shed that the builder that the blueprint that the designer that the client that the project that the techniques that the apprentice that the tools that the table
+3,90,9,59,The children that the waterfall that the adventurers that the trail that the hikers that the meal that the group that the fire that the family that the tent
+3,9,9,60,The framework that the beams that the crane that the equipment that the structure that the foundation that the crew that the foreman that the engineer that the blueprint
+3,30,10,61,The novice that the scripture that the candle that the altar that the congregation that the priest that the offering that the pilgrim that the statue that the temple that the monk
+3,76,10,62,The director that the staff that the illness that the treatment that the specialist that the family that the pain that the medication that the nurse that the patient that the doctor
+3,93,10,63,The mountains that the wildlife that the fire that the forest that the lava that the scientists that the authorities that the town that the villagers that the island that the eruption
+3,5,10,64,The court that the prosecutor that the evidence that the investigator that the defendant that the verdict that the jury that the crime that the witness that the lawyer that the judge
+3,59,10,65,The public that the findings that the scientists that the discovery that the crew that the treasure that the wreck that the trench that the ocean that the submarine that the captain

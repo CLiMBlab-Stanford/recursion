@@ -1,0 +1,18 @@
+Please generate a string of sentences. 
+
+The generation should have the following patterns.
+- Each sentence should be a simple transitive sentence that is grammatical and makes sense.
+- Both the subject and the object should be noun phrases starting with "the".
+- The verb should be in past tense.
+- The object of a sentence should be the subject of the next sentence.
+- All the sentences in a generation should follow a coherent theme.
+- There are no duplicated subjects across the sentences.
+
+
+Here are a few example outputs:
+
+Output of 4 sentences:
+The school dismissed the headmaster. The headmaster hired the teacher. The teacher scolded the girl. The girl liked the man.
+
+Output of 3 sentences:
+The painter portrayed the madam. The madam loved the knight. The knight killed the king.

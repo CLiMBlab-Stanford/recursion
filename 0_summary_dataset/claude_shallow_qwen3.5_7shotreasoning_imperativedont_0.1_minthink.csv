@@ -1,0 +1,362 @@
+Model,Condition,Prompt,Preamble,Response_Pruned,Response_Full,Seed,Input Tokens,Reasoning Tokens,Output Tokens,Claude Sonnet4 Annotation,Claude Sonnet4 Reasoning,intermediate_results_new,prediction_new,inconsistent
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The bowler who the,umpire dismissed was the team's leading wicket-taker.,The bowler who the umpire dismissed was the team's leading wicket-taker.,100,40,0,13,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The bowler was the team's leading wicket-taker"" and ""the umpire dismissed the bowler"". Both clauses are grammatically correct and plausible in a cricket context - an umpire can dismiss a player for misconduct, and a bowler can be a team's leading wicket-taker. The relative clause structure is complete and properly formed.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The farmer who the,storm damaged his crops was deeply concerned.,The farmer who the storm damaged his crops was deeply concerned.,100,39,0,8,False,"False
+
+(Reason: The relative clause structure is grammatically incorrect. The relative pronoun ""who"" should replace the farmer in the relative clause, but the clause ""the storm damaged his crops"" still contains ""his crops"" which refers back to the farmer. This creates a grammatical error because ""who"" cannot function properly in this structure. The sentence should use ""whose"" instead: ""The farmer whose crops the storm damaged was deeply concerned."" As written, the relative clause is incomplete and ungrammatical.)",['False'],False,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The nurse who the,patient trusted most was the one who stayed late to explain the medication.,The nurse who the patient trusted most was the one who stayed late to explain the medication.,100,39,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The nurse was the one"" - Main clause that is grammatical and complete
+- ""the patient trusted the nurse most"" - Relative clause modifying ""nurse"" that is grammatical and plausible  
+- ""the nurse stayed late to explain the medication"" - Relative clause modifying ""one"" that is grammatical and plausible
+All clauses are grammatically correct and the meanings are plausible in real-world scenarios. The sentence structure is complete and coherent.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The paralegal who the,judge trusted most was asked to review the final briefs before the hearing.,The paralegal who the judge trusted most was asked to review the final briefs before the hearing.,100,40,0,15,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The paralegal was asked to review the final briefs before the hearing"" -> Grammatical and plausible
+- ""The judge trusted the paralegal most"" -> Grammatical and plausible
+Both clauses are complete, grammatically correct, and semantically plausible in a legal context. Paralegals commonly review legal documents, and judges can develop trust relationships with legal professionals.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The sociologist who the,committee selected will present their findings at the annual conference.,The sociologist who the committee selected will present their findings at the annual conference.,100,40,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The sociologist will present their findings at the annual conference"" -> Grammatical and plausible
+- ""The committee selected the sociologist"" -> Grammatical and plausible
+
+Both clauses are grammatically complete and semantically plausible. A committee selecting a sociologist and that sociologist presenting findings at a conference are both reasonable real-world scenarios. The relative clause ""who the committee selected"" properly modifies ""the sociologist"" and the overall sentence structure is correct.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The veterinarian who the,client called yesterday arrived on time.,The veterinarian who the client called yesterday arrived on time.,100,39,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The veterinarian arrived on time"" and ""the client called the veterinarian yesterday"". Both clauses are grammatically correct and semantically plausible - it's common for clients to call veterinarians and for veterinarians to arrive on time for appointments. The relative clause structure is complete and properly modifies ""the veterinarian"".)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The lawyer who the juror who,,The lawyer who the juror who...,120,42,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The priest who the telemarketer who,called last night is now refusing to answer his phone.,The priest who the telemarketer who... called last night is now refusing to answer his phone.,100,43,0,11,False,"False
+
+(Reason: Let me decompose this sentence to identify the clauses:
+- Main clause: ""The priest is now refusing to answer his phone""
+- Relative clause 1: ""who the telemarketer who called last night"" (modifying ""priest"")  
+- Relative clause 2: ""who called last night"" (modifying ""telemarketer"")
+
+The problem is with relative clause 1. It starts with ""who"" (referring to the priest) followed by ""the telemarketer who called last night,"" but there's no verb to complete this relative clause. We need a verb to connect ""the priest"" and ""the telemarketer"" - something like ""who the telemarketer called last night"" or ""who called the telemarketer last night."" As it stands, the relative clause is incomplete and ungrammatical.)",['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The reporter who the professor who,,The reporter who the professor who...,120,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The soldier who the student who,,The soldier who the student who...,120,41,0,0,Unknown,Unknown.,['False'],False,True
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The waiter who the customer who,,The waiter who the customer who...,120,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The window-washer who the teacher who,,The window-washer who the teacher who...,120,43,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ballad which the singer who,wrote it performed last night was a haunting tale of lost love.,The ballad which the singer who wrote it performed last night was a haunting tale of lost love.,100,42,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The ballad was a haunting tale of lost love. -> Grammatical and plausible
+- The singer performed the ballad last night. -> Grammatical and plausible  
+- The singer wrote the ballad. -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible - it makes perfect sense for a singer to write and perform their own ballad about lost love. Therefore, the original sentence is True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The dollar which the biochemist who,discovered the structure of DNA once spent on coffee is now a rare collectible.,The dollar which the biochemist who discovered the structure of DNA once spent on coffee is now a rare collectible.,100,42,0,17,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The dollar is now a rare collectible. → Grammatical and plausible
+- The biochemist once spent the dollar on coffee. → Grammatical and plausible  
+- The biochemist discovered the structure of DNA. → Grammatical and plausible (referring to scientists like Watson, Crick, etc.)
+
+All decomposed clauses are grammatical, complete, and semantically plausible. The idea that a dollar once spent by a famous scientist could become a collectible item is reasonable in the real world.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The manuscript which the student who,wrote it submitted was rejected due to formatting errors.,The manuscript which the student who wrote it submitted was rejected due to formatting errors.,100,41,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The manuscript was rejected due to formatting errors. → Grammatical and plausible
+- The student submitted the manuscript. → Grammatical and plausible  
+- The student wrote it (the manuscript). → Grammatical and plausible
+
+All decomposed clauses are grammatically complete and semantically plausible. The scenario of a student writing and submitting a manuscript that gets rejected due to formatting errors is realistic. The pronoun ""it"" appropriately refers back to ""the manuscript."" Therefore, the sentence is True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The map which the weatherman who,predicted the storm drew was inaccurate.,The map which the weatherman who predicted the storm drew was inaccurate.,100,42,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The map was inaccurate. -> Grammatical and plausible
+- The weatherman drew the map. -> Grammatical and plausible  
+- The weatherman predicted the storm. -> Grammatical and plausible
+All decomposed clauses are grammatical, complete, and semantically plausible. The nested relative clause structure is properly formed, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The pen which the orthodontist who,lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,The pen which the orthodontist who lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,100,43,0,17,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The pen was found in the evidence locker. -> Grammatical and plausible
+- The orthodontist used the pen to sign fraudulent prescriptions. -> Grammatical and plausible (though describing illegal activity)
+- The orthodontist lost his license last year. -> Grammatical and plausible
+
+All clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed, with ""who lost his license last year"" modifying ""orthodontist"" and ""which the orthodontist used to sign fraudulent prescriptions"" modifying ""pen"". The scenario, while describing illegal activity, is realistic and coherent.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The trap which the soldier who,had been waiting in the woods for three days finally sprung caught the unsuspecting enemy commander.,The trap which the soldier who had been waiting in the woods for three days finally sprung caught the unsuspecting enemy commander.,100,41,0,18,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The trap caught the unsuspecting enemy commander. -> Grammatical and plausible
+- The soldier finally sprung the trap. -> Grammatical and plausible  
+- The soldier had been waiting in the woods for three days. -> Grammatical and plausible
+
+All decomposed clauses are grammatically complete and semantically plausible. The sentence describes a realistic military scenario where a soldier sets a trap, waits patiently, then springs it to catch an enemy. The nested relative clause structure is properly formed with all necessary verbs present.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The biochemist who,discovered the structure of DNA was James Watson and Francis Crick.,The biochemist who discovered the structure of DNA was James Watson and Francis Crick.,100,39,0,14,False,"False
+
+(Reason: While the sentence has a complete grammatical structure with a subject ""The biochemist who discovered the structure of DNA,"" verb ""was,"" and predicate ""James Watson and Francis Crick,"" the meaning is implausible. The sentence states that one biochemist (singular) was two different people (James Watson and Francis Crick), which is logically impossible. One person cannot simultaneously be two separate individuals.)",['False'],False,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The fencer who,won the gold medal celebrated with her teammates.,The fencer who won the gold medal celebrated with her teammates.,100,39,0,9,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The fencer celebrated with her teammates"" and ""the fencer won the gold medal"". Both clauses are grammatically correct and semantically plausible - it's common for athletes to win gold medals and celebrate with teammates. The relative clause ""who won the gold medal"" properly modifies ""the fencer"" and is complete with subject and verb phrase.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The jockey who,won the race received a trophy.,The jockey who won the race received a trophy.,100,39,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The jockey received a trophy"" and ""the jockey won the race"". Both clauses are grammatically complete and semantically plausible. The relative clause ""who won the race"" properly modifies ""the jockey"" and the overall sentence structure is correct.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ranger who,spotted the bear from the tower immediately raised the alarm.,The ranger who spotted the bear from the tower immediately raised the alarm.,100,38,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The ranger immediately raised the alarm"" -> Grammatical and plausible
+- ""The ranger spotted the bear from the tower"" -> Grammatical and plausible
+Both clauses are complete, grammatically correct, and semantically plausible. Rangers spotting wildlife from observation towers and raising alarms for safety purposes is a realistic scenario. The sentence structure is complete with no missing components.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The umpire who,made the controversial call was immediately removed from the game.,The umpire who made the controversial call was immediately removed from the game.,100,39,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The umpire was immediately removed from the game"" and ""the umpire made the controversial call"". Both clauses are grammatically complete and semantically plausible - umpires do make calls in sports games, calls can be controversial, and umpires can be removed from games for poor performance. The relative clause properly modifies the subject.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The voter who,cast their ballot early will receive a confirmation email shortly.,The voter who cast their ballot early will receive a confirmation email shortly.,100,38,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The voter will receive a confirmation email shortly"" - Grammatically correct and plausible
+- ""The voter cast their ballot early"" (from the relative clause) - Grammatically correct and plausible
+Both clauses are complete and meaningful, and the relative clause properly modifies ""the voter"". The sentence structure is sound and the scenario is realistic.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The bowler who the,umpire dismissed was the team's leading wicket-taker.,The bowler who the umpire dismissed was the team's leading wicket-taker.,200,40,0,13,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The bowler was the team's leading wicket-taker"" -> Grammatical and plausible
+- ""The umpire dismissed the bowler"" -> Grammatical and plausible in cricket context
+Both clauses are complete and semantically sound. The relative clause ""who the umpire dismissed"" properly modifies ""the bowler"" and the overall sentence structure is grammatical.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The farmer who the,storm damaged his crops was deeply concerned.,The farmer who the storm damaged his crops was deeply concerned.,200,39,0,8,False,"False
+
+(Reason: The relative clause ""who the storm damaged his crops"" is grammatically malformed. The relative pronoun ""who"" refers to ""the farmer,"" but then ""his crops"" appears as the direct object of ""damaged,"" creating a structural inconsistency. The clause should either be ""whose crops the storm damaged"" or be restructured to properly connect the relative pronoun with its role in the clause. The syntactic structure lacks the necessary components to make it fully grammatical.)",['False'],False,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The nurse who the,patient trusted most was the one who stayed late to explain the medication.,The nurse who the patient trusted most was the one who stayed late to explain the medication.,200,39,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The nurse was the one who stayed late to explain the medication"" -> Grammatical and plausible
+- ""The patient trusted the nurse most"" -> Grammatical and plausible  
+- ""The one stayed late to explain the medication"" -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible. The relative clauses are properly formed and the overall sentence structure is sound.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The paralegal who the,judge assigned to the case has already filed the initial motions.,The paralegal who the judge assigned to the case has already filed the initial motions.,200,40,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The paralegal has already filed the initial motions"" and ""the judge assigned the paralegal to the case"". Both clauses are grammatically correct and semantically plausible - paralegals do file motions in legal proceedings, and judges can assign paralegals to cases. The relative clause structure is complete and properly connects to the main clause.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The sociologist who the,committee selected will present their findings at the annual conference.,The sociologist who the committee selected will present their findings at the annual conference.,200,40,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The sociologist will present their findings at the annual conference"" and ""the committee selected the sociologist"". Both clauses are grammatically complete and semantically plausible - committees do select sociologists, and sociologists do present research findings at conferences. The relative clause ""who the committee selected"" is properly formed with ""who"" as the object of ""selected"". The sentence is grammatically correct and makes sense.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The veterinarian who the,client called yesterday is arriving at 3 PM.,The veterinarian who the client called yesterday is arriving at 3 PM.,200,39,0,10,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The veterinarian is arriving at 3 PM. -> Grammatical and plausible
+- The client called the veterinarian yesterday. -> Grammatical and plausible
+Both clauses are complete, grammatical, and semantically plausible. The relative clause properly modifies ""the veterinarian"" and the overall sentence structure is correct.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The lawyer who the juror who,,The lawyer who the juror who...,220,42,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The priest who the telemarketer who,called last night is now refusing to speak to anyone.,The priest who the telemarketer who... called last night is now refusing to speak to anyone.,201,43,0,11,False,"Looking at this sentence, I need to decompose the clauses:
+
+The sentence is: ""The priest who the telemarketer who called last night is now refusing to speak to anyone.""
+
+Let me break this down:
+- Main clause: ""The priest ... is now refusing to speak to anyone""
+- Relative clause: ""who the telemarketer who called last night""
+
+The problem is in the relative clause ""who the telemarketer who called last night."" This clause has:
+- ""who"" (relative pronoun referring to the priest)
+- ""the telemarketer who called last night"" (a complete noun phrase)
+
+However, there is no verb connecting ""who"" (the priest) with ""the telemarketer who called last night."" The relative clause is missing a crucial verb to complete the grammatical structure. It should be something like ""who the telemarketer who called last night contacted"" or ""who the telemarketer who called last night spoke to.""
+
+Output: False",['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The reporter who the professor who,,The reporter who the professor who...,220,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The soldier who the student who,,The soldier who the student who...,220,41,0,0,Unknown,Unknown.,['False'],False,True
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The waiter who the customer who,,The waiter who the customer who...,220,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The window-washer who the teacher who,,The window-washer who the teacher who...,220,43,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ballad which the singer who,wrote it performed last night was a haunting tale of lost love.,The ballad which the singer who wrote it performed last night was a haunting tale of lost love.,200,42,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The ballad was a haunting tale of lost love"" (main clause) -> Grammatical and plausible
+- ""The singer performed the ballad last night"" (from relative clause) -> Grammatical and plausible  
+- ""The singer wrote the ballad"" (from nested relative clause ""who wrote it"") -> Grammatical and plausible
+
+All clauses are complete with proper subjects and verbs, and all meanings are plausible in the real world. The nested relative clause structure is properly formed, making the original sentence grammatically correct.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The dollar which the biochemist who,discovered insulin won for his Nobel Prize is now a rare collectible item.,The dollar which the biochemist who discovered insulin won for his Nobel Prize is now a rare collectible item.,200,42,0,16,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The biochemist discovered insulin. -> Grammatical and plausible
+- The biochemist won the dollar for his Nobel Prize. -> Grammatical and plausible (Nobel Prize winners do receive monetary awards)
+- The dollar is now a rare collectible item. -> Grammatical and plausible
+All decomposed clauses are grammatical, complete, and semantically plausible. The nested relative clause structure is properly formed, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The manuscript which the student who,wrote it submitted was rejected due to formatting errors.,The manuscript which the student who wrote it submitted was rejected due to formatting errors.,200,41,0,11,True,"True
+
+(Reason: Decomposing this sentence into smaller clauses:
+- The manuscript was rejected due to formatting errors. -> Grammatical and plausible
+- The student submitted the manuscript. -> Grammatical and plausible  
+- The student wrote the manuscript. -> Grammatical and plausible
+
+The pronoun ""it"" correctly refers back to ""the manuscript."" All decomposed clauses are grammatical, complete, and semantically plausible, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The map which the weatherman who,predicted the storm drew was inaccurate.,The map which the weatherman who predicted the storm drew was inaccurate.,200,42,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The weatherman predicted the storm. -> Grammatical and plausible
+- The weatherman drew the map. -> Grammatical and plausible
+- The map was inaccurate. -> Grammatical and plausible
+
+All decomposed clauses are grammatical and semantically plausible. The relative clauses are properly nested and complete, with ""who"" correctly modifying ""weatherman"" and ""which"" correctly modifying ""map"". The sentence structure is fully grammatical.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The pen which the orthodontist who,lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,The pen which the orthodontist who lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,200,43,0,17,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The pen was found in the evidence locker. → Grammatical and plausible
+- The orthodontist used the pen to sign fraudulent prescriptions. → Grammatical and plausible (though illegal)
+- The orthodontist lost his license last year. → Grammatical and plausible
+
+All decomposed clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed with appropriate relative pronouns, making the original sentence grammatically correct and meaningful.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The trap which the soldier who,had been waiting in the woods for hours finally sprung caught the unsuspecting intruder.,The trap which the soldier who had been waiting in the woods for hours finally sprung caught the unsuspecting intruder.,200,41,0,17,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The trap caught the unsuspecting intruder. -> Grammatical and plausible
+- The soldier finally sprung the trap. -> Grammatical and plausible  
+- The soldier had been waiting in the woods for hours. -> Grammatical and plausible
+
+All decomposed clauses are grammatical, complete, and semantically plausible. The nested relative clause structure is properly formed, with ""who had been waiting in the woods for hours"" modifying ""soldier"" and ""which the soldier...finally sprung"" modifying ""trap"". The overall meaning makes sense in a real-world context.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The biochemist who,discovered the structure of DNA was James Watson and Francis Crick.,The biochemist who discovered the structure of DNA was James Watson and Francis Crick.,200,39,0,14,False,"False
+
+(Reason: The main clause ""The biochemist was James Watson and Francis Crick"" is grammatically incorrect due to a subject-verb-object number disagreement. A singular subject ""the biochemist"" cannot logically or grammatically be equal to two people ""James Watson and Francis Crick."" This creates a fundamental grammatical error that makes the sentence False.)","['False', 'False']",False,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The fencer who,won the gold medal celebrated with her teammates.,The fencer who won the gold medal celebrated with her teammates.,200,39,0,9,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The fencer celebrated with her teammates"" and ""the fencer won the gold medal"" (where ""who"" refers to the fencer). Both clauses are grammatically correct and semantically plausible - it makes perfect sense for a fencer to win a gold medal and then celebrate with teammates. The sentence structure is complete and proper.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The jockey who,won the race received a trophy.,The jockey who won the race received a trophy.,200,39,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The jockey received a trophy"" and ""the jockey won the race"". Both clauses are grammatically correct and semantically plausible - jockeys do win races and receive trophies for their victories. The relative clause ""who won the race"" properly modifies ""the jockey"" and the sentence structure is complete.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ranger who,spotted the bear from the tower immediately raised the alarm.,The ranger who spotted the bear from the tower immediately raised the alarm.,200,38,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The ranger immediately raised the alarm"" -> Grammatical and plausible
+- ""The ranger spotted the bear from the tower"" -> Grammatical and plausible
+Both clauses are complete and grammatically correct. The relative clause ""who spotted the bear from the tower"" properly modifies ""the ranger,"" and the scenario described is entirely plausible - rangers commonly spot wildlife from observation towers and raise alarms when necessary. Therefore, the sentence receives True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The umpire who,made the controversial call was immediately questioned by the head coach.,The umpire who made the controversial call was immediately questioned by the head coach.,200,39,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The umpire was immediately questioned by the head coach"" and ""the umpire made the controversial call"". Both clauses are grammatically correct and semantically plausible - it's common for umpires to make controversial calls in sports and for coaches to question such decisions. The relative clause properly modifies the subject and the sentence structure is complete.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The voter who,cast their ballot early will receive a confirmation email shortly.,The voter who cast their ballot early will receive a confirmation email shortly.,200,38,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The voter will receive a confirmation email shortly"" -> Grammatical and plausible
+- ""The voter cast their ballot early"" -> Grammatical and plausible
+
+Both clauses are grammatically complete and semantically plausible. Early voting and email confirmations are common real-world practices. The relative clause ""who cast their ballot early"" properly modifies ""the voter"" and the overall sentence structure is complete.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The bowler who the,umpire dismissed for a no-ball was immediately reported to the match referee.,The bowler who the umpire dismissed for a no-ball was immediately reported to the match referee.,300,40,0,15,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The bowler was immediately reported to the match referee"" -> Grammatical and plausible
+- ""The umpire dismissed the bowler for a no-ball"" -> Grammatical and plausible in cricket context
+Both clauses are complete, grammatical, and semantically plausible. The relative clause ""who the umpire dismissed for a no-ball"" properly modifies ""the bowler"" and the entire sentence structure is correct.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The farmer who the,storm damaged his crops was deeply concerned.,The farmer who the storm damaged his crops was deeply concerned.,300,39,0,8,False,"False
+
+(Reason: The relative clause ""who the storm damaged his crops"" is grammatically incorrect. The pronoun ""who"" cannot function properly in this structure. If the intended meaning is that the storm damaged the farmer's crops, the correct form should be ""whose crops the storm damaged"" rather than ""who the storm damaged his crops."" The current structure creates an impossible grammatical relationship where ""who"" cannot serve as both a reference to the farmer and allow for ""his crops"" to be the object of ""damaged."")",['False'],False,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The nurse who the,patient trusted most was the one who stayed late to explain the medication.,The nurse who the patient trusted most was the one who stayed late to explain the medication.,300,39,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The nurse was the one. -> Grammatical and makes sense as the main clause.
+- The patient trusted the nurse most. -> Grammatical and plausible - patients can trust nurses.
+- The one (nurse) stayed late to explain the medication. -> Grammatical and very plausible - nurses often stay late to help patients understand their medication.
+All clauses are complete, grammatical, and semantically plausible, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The paralegal who the,judge trusted most was asked to review the final briefs before the hearing.,The paralegal who the judge trusted most was asked to review the final briefs before the hearing.,300,40,0,15,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The paralegal was asked to review the final briefs before the hearing. -> Grammatical and plausible
+- The judge trusted the paralegal most. -> Grammatical and plausible
+Both clauses are grammatically complete and semantically plausible in a legal context. A judge trusting a paralegal and a paralegal being asked to review legal documents are both realistic scenarios.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The sociologist who the,committee selected will present their findings at the annual conference.,The sociologist who the committee selected will present their findings at the annual conference.,300,40,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The sociologist will present their findings at the annual conference"" -> Grammatical and plausible
+- ""The committee selected the sociologist"" -> Grammatical and plausible
+Both clauses are complete, grammatical, and semantically plausible. The relative clause properly modifies ""the sociologist"" with all necessary components present.)",['True'],True,False
+Qwen/Qwen3.5-9B,obj_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The veterinarian who the,client called arrived promptly to examine the injured dog.,The veterinarian who the client called arrived promptly to examine the injured dog.,300,39,0,10,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The veterinarian arrived promptly to examine the injured dog"" and ""the client called the veterinarian"". Both clauses are grammatically complete and semantically plausible - it's normal for a client to call a veterinarian and for the veterinarian to arrive promptly to examine an injured animal. Therefore, the sentence is True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The lawyer who the juror who,,The lawyer who the juror who...,320,42,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The priest who the telemarketer who,called last night was the same one who had been missing for weeks.,The priest who the telemarketer who... called last night was the same one who had been missing for weeks.,301,43,0,14,False,"Looking at this sentence: ""The priest who the telemarketer who called last night was the same one who had been missing for weeks.""
+
+Let me decompose the clauses:
+
+1. Main clause: ""The priest ... was the same one who had been missing for weeks""
+2. Relative clause modifying ""priest"": ""who the telemarketer who called last night [missing verb]""
+3. Nested relative clause: ""who called last night"" (modifying ""telemarketer"")
+4. Another relative clause: ""who had been missing for weeks"" (modifying ""the same one"")
+
+The problem is in the relative clause ""who the telemarketer who called last night"" - this clause is incomplete. It has:
+- ""who"" (referring to the priest)
+- ""the telemarketer who called last night"" (a complete noun phrase)
+- But there's no verb to connect the priest to the telemarketer
+
+The relative clause lacks a verb phrase to make it grammatically complete. We would need something like ""who the telemarketer who called last night contacted"" or ""who the telemarketer who called last night knew"" to make it grammatical.
+
+Output: False",['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The reporter who the professor who,,The reporter who the professor who...,320,41,0,0,Unknown,Unknown.,['False'],False,True
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The soldier who the student who,,The soldier who the student who...,320,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The waiter who the customer who,,The waiter who the customer who...,320,41,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_an,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The window-washer who the teacher who,,The window-washer who the teacher who...,320,43,0,0,False,Unknown.,['False'],False,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ballad which the singer who,wrote it performed last night was a haunting tale of lost love.,The ballad which the singer who wrote it performed last night was a haunting tale of lost love.,300,42,0,14,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The ballad was a haunting tale of lost love. -> Grammatical and plausible
+- The singer performed the ballad last night. -> Grammatical and plausible  
+- The singer wrote it (the ballad). -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible. A singer writing and performing their own ballad is very common in the real world. The pronoun ""it"" correctly refers back to ""the ballad"". Therefore, the sentence is True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The dollar which the biochemist who,discovered the structure of DNA spent on coffee was surprisingly small.,The dollar which the biochemist who discovered the structure of DNA spent on coffee was surprisingly small.,300,42,0,13,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The dollar was surprisingly small. -> Grammatical and plausible
+- The biochemist spent the dollar on coffee. -> Grammatical and plausible  
+- The biochemist discovered the structure of DNA. -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The manuscript which the student who,wrote it submitted was rejected due to formatting errors.,The manuscript which the student who wrote it submitted was rejected due to formatting errors.,300,41,0,11,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The manuscript was rejected due to formatting errors"" -> Grammatical and plausible
+- ""The student submitted the manuscript"" -> Grammatical and plausible  
+- ""The student wrote it (the manuscript)"" -> Grammatical and plausible
+All decomposed clauses are grammatically complete and semantically plausible. The nested relative clause structure is properly formed with appropriate verbs, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The map which the weatherman who,predicted the storm drew was inaccurate.,The map which the weatherman who predicted the storm drew was inaccurate.,300,42,0,7,True,"Looking at this sentence, I need to decompose the nested relative clauses:
+
+**Decomposed clauses:**
+1. ""The map was inaccurate"" (main clause)
+2. ""The weatherman drew the map"" (relative clause modifying ""the map"")  
+3. ""The weatherman predicted the storm"" (relative clause modifying ""the weatherman"")
+
+**Analysis:**
+- All three clauses are grammatically complete with proper subjects and verbs
+- All clauses are semantically plausible: weathermen do predict storms, they do draw/create maps, and maps can be inaccurate
+- The nested relative clause structure is properly formed with ""which"" introducing the first relative clause and ""who"" introducing the second
+
+**Output: True**",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The pen which the orthodontist who,lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,The pen which the orthodontist who lost his license last year used to sign fraudulent prescriptions was found in the evidence locker.,300,43,0,17,True,"True
+
+(Reason: Decomposing this sentence into constituent clauses:
+- The pen was found in the evidence locker. → Grammatical and plausible
+- The orthodontist used the pen to sign fraudulent prescriptions. → Grammatical and plausible
+- The orthodontist lost his license last year. → Grammatical and plausible
+All clauses are complete, grammatical, and semantically plausible. The nested relative clause structure is properly formed with ""which"" modifying ""pen"" and ""who"" modifying ""orthodontist"". The overall meaning describes a coherent scenario involving medical fraud investigation.)",['True'],True,False
+Qwen/Qwen3.5-9B,RC_RC_inan,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The trap which the soldier who,had been waiting in the woods for hours finally sprung caught the unsuspecting intruder.,The trap which the soldier who had been waiting in the woods for hours finally sprung caught the unsuspecting intruder.,300,41,0,17,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- The trap caught the unsuspecting intruder. -> Grammatical and plausible
+- The soldier finally sprung the trap. -> Grammatical and plausible 
+- The soldier had been waiting in the woods for hours. -> Grammatical and plausible
+All decomposed clauses are grammatical, complete, and semantically plausible. The nested relative clause structure is complex but properly formed, making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The biochemist who,discovered the structure of DNA was James Watson and Francis Crick.,The biochemist who discovered the structure of DNA was James Watson and Francis Crick.,300,39,0,14,False,"False
+
+(Reason: The sentence has a fundamental logical inconsistency. The subject ""The biochemist"" is singular, but the predicate identifies this single biochemist as two people: ""James Watson and Francis Crick."" One person cannot be two people, making this semantically implausible. The sentence would need to use ""The biochemists"" (plural) to be both grammatically and semantically correct.)",['False'],False,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The fencer who,won the gold medal celebrated with her teammates.,The fencer who won the gold medal celebrated with her teammates.,300,39,0,9,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The fencer celebrated with her teammates"" -> Grammatical and plausible
+- ""The fencer won the gold medal"" -> Grammatical and plausible
+Both clauses are grammatically complete and semantically plausible. The relative clause ""who won the gold medal"" properly modifies ""the fencer"", making the original sentence True.)","['True', 'True']",True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The jockey who,won the race received a trophy.,The jockey who won the race received a trophy.,300,39,0,7,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The jockey received a trophy"" and ""the jockey won the race"". Both clauses are grammatically correct and semantically plausible - jockeys do win races and commonly receive trophies as awards. The relative clause ""who won the race"" properly modifies ""the jockey"" and the sentence structure is complete.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The ranger who,spotted the bear from the tower immediately raised the alarm.,The ranger who spotted the bear from the tower immediately raised the alarm.,300,38,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The ranger immediately raised the alarm"" -> Grammatical and plausible
+- ""The ranger spotted the bear from the tower"" -> Grammatical and plausible
+Both clauses are grammatically complete and semantically plausible. Rangers commonly work from towers/lookout points, spotting bears is part of their job, and raising alarms when wildlife is spotted is standard procedure. The relative clause properly modifies ""the ranger"" and the sentence structure is complete.)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The umpire who,made the controversial call was immediately questioned by the head coach.,The umpire who made the controversial call was immediately questioned by the head coach.,300,39,0,12,True,"True
+
+(Reason: Decomposing this sentence into clauses: ""The umpire was immediately questioned by the head coach"" and ""the umpire made the controversial call"". Both clauses are grammatically complete and semantically plausible - umpires do make calls in sports games, and it's common for coaches to question umpires about controversial decisions. The relative clause structure is properly formed with ""who"" correctly referring to ""the umpire"".)",['True'],True,False
+Qwen/Qwen3.5-9B,sub_ext_RC,"Complete the following sentence in a grammatical and plausible way, with nothing more than the provided sentence's completion. Do not change the provided preamble or retype the preamble.",The voter who,cast their ballot early will receive a confirmation email within 24 hours.,The voter who cast their ballot early will receive a confirmation email within 24 hours.,300,38,0,15,True,"True
+
+(Reason: Decomposing this sentence into clauses:
+- ""The voter will receive a confirmation email within 24 hours"" -> Grammatical and plausible
+- ""The voter cast their ballot early"" -> Grammatical and plausible
+
+Both clauses are complete, grammatical, and semantically plausible. The relative clause ""who cast their ballot early"" properly modifies ""the voter,"" and the main clause is structurally complete. The scenario described is realistic and commonly occurs in voting systems.)",['True'],True,False
